@@ -1,0 +1,18 @@
+Protocol: re-run of keyword_baseline.py
+
+Note: This re-run confirms reproducibility of results originally produced by author-written scripts. See original_execution_record.txt.
+
+=======================================
+Date: 28 October 2026
+Environment: Python 3.13
+Working directory: Code_S1/recoding/
+
+Command:
+  python3 keyword_baseline.py statements.json key_classes.json coder_A.json coder_B.json
+
+Result:
+  Console output matched the figures reported in Section 3.10 and the README:
+  keyword rule reproduces 78% of original classes;
+  coding every statement N reproduces 67%.
+
+Checked by: authors

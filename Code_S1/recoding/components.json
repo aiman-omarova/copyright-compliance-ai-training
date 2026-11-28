@@ -1,0 +1,997 @@
+[
+ {
+  "id": "S1-c1-KZ",
+  "scenario": "S1",
+  "facts": "An organisation holds a licence to a collection of works whose terms prohibit use for commercial fine-tuning; the restriction appears only in the licence, not in machine-readable form; the organisation plans to fine-tune a commercial model on the collection in the territory of the order concerned. Whether the licensor holds the rights is not established.",
+  "question": "Does the licence restriction bind the licensee?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-1",
+    "class": "N",
+    "statement": "Rights not expressly transferred are deemed not transferred; rights to uses unknown when the contract was concluded cannot be transferred."
+   },
+   {
+    "id": "Q5-KZ-4",
+    "class": "I",
+    "statement": "An express licence restriction binds contractually whatever the reading of Art. 23(4)."
+   }
+  ]
+ },
+ {
+  "id": "S1-c1-EU",
+  "scenario": "S1",
+  "facts": "An organisation holds a licence to a collection of works whose terms prohibit use for commercial fine-tuning; the restriction appears only in the licence, not in machine-readable form; the organisation plans to fine-tune a commercial model on the collection in the territory of the order concerned. Whether the licensor holds the rights is not established.",
+  "question": "Does the licence restriction bind the licensee?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q5-EU-1",
+    "class": "N",
+    "statement": "Reproduction requires authorisation unless an exception applies."
+   },
+   {
+    "id": "Q3-EU-1",
+    "class": "N",
+    "statement": "Research organisations and cultural heritage institutions benefit, for scientific research, from an exception that rightholders cannot override by reservation and that contracts cannot exclude."
+   }
+  ]
+ },
+ {
+  "id": "S1-c2-KZ",
+  "scenario": "S1",
+  "facts": "An organisation holds a licence to a collection of works whose terms prohibit use for commercial fine-tuning; the restriction appears only in the licence, not in machine-readable form; the organisation plans to fine-tune a commercial model on the collection in the territory of the order concerned. Whether the licensor holds the rights is not established.",
+  "question": "Is fine-tuning in breach of the restriction also an infringement?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-2",
+    "class": "I",
+    "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+   }
+  ]
+ },
+ {
+  "id": "S1-c2-EU",
+  "scenario": "S1",
+  "facts": "An organisation holds a licence to a collection of works whose terms prohibit use for commercial fine-tuning; the restriction appears only in the licence, not in machine-readable form; the organisation plans to fine-tune a commercial model on the collection in the territory of the order concerned. Whether the licensor holds the rights is not established.",
+  "question": "Is fine-tuning in breach of the restriction also an infringement?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q5-EU-4",
+    "class": "I",
+    "statement": "Art. 4 is not protected against contractual override, and an express licence restriction on a use operates as a reservation for Art. 4."
+   }
+  ]
+ },
+ {
+  "id": "S2-c1-KZ",
+  "scenario": "S2",
+  "facts": "A crawler collects publicly accessible web pages without targeting particular persons; no machine-readable reservation or prohibition (robots.txt, TDMRep, HTTP headers, page metadata) was detected at collection; the terms of service were not reviewed; the pages contain personal data; training takes place in the territory of the order concerned.",
+  "question": "May the collected works be used for training?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-1",
+    "class": "N",
+    "statement": "Training is permitted only in the absence of a prohibition by the author or rightholder expressed in machine-readable form, i.e., a form providing information that allows its automated reading and processing by AI systems or other software."
+   },
+   {
+    "id": "Q4-KZ-9",
+    "class": "I",
+    "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+   }
+  ]
+ },
+ {
+  "id": "S2-c1-EU",
+  "scenario": "S2",
+  "facts": "A crawler collects publicly accessible web pages without targeting particular persons; no machine-readable reservation or prohibition (robots.txt, TDMRep, HTTP headers, page metadata) was detected at collection; the terms of service were not reviewed; the pages contain personal data; training takes place in the territory of the order concerned.",
+  "question": "May the collected works be used for training?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-1",
+    "class": "N",
+    "statement": "The use must not have been expressly reserved by rightholders in an appropriate manner, such as machine-readable means in the case of content made publicly available online."
+   },
+   {
+    "id": "Q4-EU-3",
+    "class": "I",
+    "statement": "The effect of natural-language reservations is disputed: Recital 18 names the terms and conditions of a website or a service among machine-readable means, and France admits an opposition by any means, including website terms of use, whereas a German appellate court held a natural-language reservation insufficient for a 2021 download."
+   }
+  ]
+ },
+ {
+  "id": "S2-c2-KZ",
+  "scenario": "S2",
+  "facts": "A crawler collects publicly accessible web pages without targeting particular persons; no machine-readable reservation or prohibition (robots.txt, TDMRep, HTTP headers, page metadata) was detected at collection; the terms of service were not reviewed; the pages contain personal data; training takes place in the territory of the order concerned.",
+  "question": "May personal data in the pages be collected for the corpus?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q2-KZ-3",
+    "class": "N",
+    "statement": "The collection and processing of personal data for the creation or expansion of databases and (or) digital objects by untargeted extraction of personal data from publicly available sources is prohibited."
+   },
+   {
+    "id": "Q2-KZ-4",
+    "class": "I",
+    "statement": "Application of the prohibition to training depends on whether a training corpus or model is a database or digital object; since 25 Aug 2026 the wording covers digital objects, which include software and digital data products, so a model or structured corpus built by untargeted scraping falls within it."
+   },
+   {
+    "id": "Q2-KZ-5",
+    "class": "N",
+    "statement": "Where the data subject made personal data publicly available without the consent to collection required by Art. 7(3), each person who collects, disseminates or otherwise processes them bears the duty to confirm the lawfulness of that processing."
+   }
+  ]
+ },
+ {
+  "id": "S2-c2-EU",
+  "scenario": "S2",
+  "facts": "A crawler collects publicly accessible web pages without targeting particular persons; no machine-readable reservation or prohibition (robots.txt, TDMRep, HTTP headers, page metadata) was detected at collection; the terms of service were not reviewed; the pages contain personal data; training takes place in the territory of the order concerned.",
+  "question": "May personal data in the pages be collected for the corpus?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q2-EU-2",
+    "class": "N",
+    "statement": "Personal data in collected content are governed by the general, balancing-based GDPR rules (legal basis, transparency, purpose limitation), not by a categorical ban."
+   }
+  ]
+ },
+ {
+  "id": "S3-c1-KZ",
+  "scenario": "S3",
+  "facts": "Before collection, the operator of a website, who holds the rights in its content, disallowed the crawler used in robots.txt; whether the collecting organisation is a research organisation is not documented; training takes place in the territory of the order concerned.",
+  "question": "Does the robots.txt rule defeat the general permission or exception?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-1",
+    "class": "N",
+    "statement": "Training is permitted only in the absence of a prohibition by the author or rightholder expressed in machine-readable form, i.e., a form providing information that allows its automated reading and processing by AI systems or other software."
+   },
+   {
+    "id": "Q4-KZ-9",
+    "class": "I",
+    "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+   }
+  ]
+ },
+ {
+  "id": "S3-c1-EU",
+  "scenario": "S3",
+  "facts": "Before collection, the operator of a website, who holds the rights in its content, disallowed the crawler used in robots.txt; whether the collecting organisation is a research organisation is not documented; training takes place in the territory of the order concerned.",
+  "question": "Does the robots.txt rule defeat the general permission or exception?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-1",
+    "class": "N",
+    "statement": "The use must not have been expressly reserved by rightholders in an appropriate manner, such as machine-readable means in the case of content made publicly available online."
+   }
+  ]
+ },
+ {
+  "id": "S3-c2-KZ",
+  "scenario": "S3",
+  "facts": "Before collection, the operator of a website, who holds the rights in its content, disallowed the crawler used in robots.txt; whether the collecting organisation is a research organisation is not documented; training takes place in the territory of the order concerned.",
+  "question": "Is a research route available?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q3-KZ-1",
+    "class": "N",
+    "statement": "The use of works for training does not fall within the cases of free use of works for educational or scientific purposes."
+   },
+   {
+    "id": "Q3-KZ-2",
+    "class": "N",
+    "statement": "There is no research-specific regime: research organisations cannot rely on quotation for scientific purposes or reprographic reproduction for research and are subject to Art. 23(5) like commercial developers."
+   }
+  ]
+ },
+ {
+  "id": "S3-c2-EU",
+  "scenario": "S3",
+  "facts": "Before collection, the operator of a website, who holds the rights in its content, disallowed the crawler used in robots.txt; whether the collecting organisation is a research organisation is not documented; training takes place in the territory of the order concerned.",
+  "question": "Is a research route available?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q3-EU-1",
+    "class": "N",
+    "statement": "Research organisations and cultural heritage institutions benefit, for scientific research, from an exception that rightholders cannot override by reservation and that contracts cannot exclude."
+   },
+   {
+    "id": "Q3-EU-2",
+    "class": "N",
+    "statement": "The research exception is unavailable where an undertaking with decisive influence enjoys preferential access to the results."
+   }
+  ]
+ },
+ {
+  "id": "S4-c1-KZ",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May the institute train on articles without signals?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-2",
+    "class": "I",
+    "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+   }
+  ]
+ },
+ {
+  "id": "S4-c1-EU",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May the institute train on articles without signals?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q3-EU-1",
+    "class": "N",
+    "statement": "Research organisations and cultural heritage institutions benefit, for scientific research, from an exception that rightholders cannot override by reservation and that contracts cannot exclude."
+   },
+   {
+    "id": "Q3-EU-2",
+    "class": "N",
+    "statement": "The research exception is unavailable where an undertaking with decisive influence enjoys preferential access to the results."
+   },
+   {
+    "id": "Q3-EU-3",
+    "class": "I",
+    "statement": "Research status in partnership structures depends on governance and access to results; both Hamburg courts treated a non-profit association compiling an image–text dataset as a research organisation, the appellate court holding it sufficient that the dataset aimed at future gains in knowledge."
+   }
+  ]
+ },
+ {
+  "id": "S4-c2-KZ",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May it train on articles carrying TDMRep reservations?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-9",
+    "class": "I",
+    "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+   }
+  ]
+ },
+ {
+  "id": "S4-c2-EU",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May it train on articles carrying TDMRep reservations?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q3-EU-1",
+    "class": "N",
+    "statement": "Research organisations and cultural heritage institutions benefit, for scientific research, from an exception that rightholders cannot override by reservation and that contracts cannot exclude."
+   },
+   {
+    "id": "Q3-EU-3",
+    "class": "I",
+    "statement": "Research status in partnership structures depends on governance and access to results; both Hamburg courts treated a non-profit association compiling an image–text dataset as a research organisation, the appellate court holding it sufficient that the dataset aimed at future gains in knowledge."
+   }
+  ]
+ },
+ {
+  "id": "S4-c3-KZ",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May it retain the corpus to verify results?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q6-KZ-5",
+    "class": "N",
+    "statement": "No provision limits the retention of training copies or requires their deletion, so no such duty arises."
+   },
+   {
+    "id": "Q5-KZ-2",
+    "class": "I",
+    "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+   }
+  ]
+ },
+ {
+  "id": "S4-c3-EU",
+  "scenario": "S4",
+  "facts": "A university research institute trains a model for scientific research on articles accessed through institutional subscriptions whose licences are silent on TDM and AI training; some publishers, who hold the rights, reserve TDM by TDMRep signals in HTML metadata and HTTP headers; the institute’s partnership and governance arrangements are not specified; the corpus is retained to verify results.",
+  "question": "May it retain the corpus to verify results?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q6-EU-1",
+    "class": "N",
+    "statement": "Copies made under Art. 3 must be stored securely and may be retained for scientific research, including verification."
+   }
+  ]
+ },
+ {
+  "id": "S5-c1-KZ",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must a public summary of training content be published?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-1",
+    "class": "N",
+    "statement": "There is no duty to publish a summary of the content used for training or to maintain a policy for complying with copyright."
+   }
+  ]
+ },
+ {
+  "id": "S5-c1-EU",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must a public summary of training content be published?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q7-EU-1",
+    "class": "N",
+    "statement": "GPAI providers keep technical documentation for authorities, inform downstream providers, maintain a copyright policy and publish a sufficiently detailed summary of the content used for training, using the AI Office template."
+   },
+   {
+    "id": "Q7-EU-3",
+    "class": "N",
+    "statement": "The template is mandatory; it asks for data sources by category, the measures taken to respect TDM reservations and, for crawled data, the top 10% of domain names by content size (for SMEs, the top 5% or 1,000 domains, whichever is lower); where the model is further trained, the summary is updated at six-month intervals or sooner if a materially significant update is needed."
+   }
+  ]
+ },
+ {
+  "id": "S5-c2-KZ",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must synthetic outputs be marked?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-2",
+    "class": "N",
+    "statement": "Users must be informed that goods and services involve AI systems; synthetic outputs may be distributed only if labelled in machine-readable form and accompanied by a visual or other warning; owners or possessors of the AI system are responsible for informing users."
+   },
+   {
+    "id": "Q7-KZ-4",
+    "class": "N",
+    "statement": "Kazakh normative acts apply throughout the territory of Kazakhstan and extend to Kazakh citizens and legal entities and to foreign persons and legal entities located in its territory."
+   }
+  ]
+ },
+ {
+  "id": "S5-c2-EU",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must synthetic outputs be marked?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q7-EU-6",
+    "class": "N",
+    "statement": "Providers of AI systems generating synthetic content must mark it in a machine-readable format; systems placed on the market before 2 August 2026 have until 2 December 2026."
+   }
+  ]
+ },
+ {
+  "id": "S5-c3-KZ",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must the provider maintain a copyright policy?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-1",
+    "class": "N",
+    "statement": "There is no duty to publish a summary of the content used for training or to maintain a policy for complying with copyright."
+   }
+  ]
+ },
+ {
+  "id": "S5-c3-EU",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must the provider maintain a copyright policy?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-2",
+    "class": "N",
+    "statement": "GPAI providers must maintain a policy that identifies and complies with Art. 4(3) reservations, including through state-of-the-art technologies."
+   },
+   {
+    "id": "Q7-EU-1",
+    "class": "N",
+    "statement": "GPAI providers keep technical documentation for authorities, inform downstream providers, maintain a copyright policy and publish a sufficiently detailed summary of the content used for training, using the AI Office template."
+   }
+  ]
+ },
+ {
+  "id": "S5-c4-KZ",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must training data be documented for the authorities?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-6",
+    "class": "N",
+    "statement": "Owners and possessors of AI systems must keep documentation on the system, depending on its impact on safety, rights and public order, in accordance with a list of documentation on AI systems."
+   },
+   {
+    "id": "Q7-KZ-7",
+    "class": "G",
+    "statement": "Whether the documentation must cover training data is determined by the list of documentation, a secondary act that was not part of the coded corpus."
+   }
+  ]
+ },
+ {
+  "id": "S5-c4-EU",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must training data be documented for the authorities?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q6-EU-3",
+    "class": "N",
+    "statement": "Technical documentation of GPAI models covers the type and provenance of training data and how the data were obtained and selected."
+   },
+   {
+    "id": "Q7-EU-1",
+    "class": "N",
+    "statement": "GPAI providers keep technical documentation for authorities, inform downstream providers, maintain a copyright policy and publish a sufficiently detailed summary of the content used for training, using the AI Office template."
+   }
+  ]
+ },
+ {
+  "id": "S5-c5-KZ",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must the provider appoint a representative in the market?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-4",
+    "class": "N",
+    "statement": "Kazakh normative acts apply throughout the territory of Kazakhstan and extend to Kazakh citizens and legal entities and to foreign persons and legal entities located in its territory."
+   }
+  ]
+ },
+ {
+  "id": "S5-c5-EU",
+  "scenario": "S5",
+  "facts": "A provider established in Kazakhstan places a general-purpose AI model, not released under a free and open-source licence and without systemic risk, on the EU market on 1 September 2026 and offers a generative service based on it to users in Kazakhstan and in the EU.",
+  "question": "Must the provider appoint a representative in the market?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q7-EU-10",
+    "class": "N",
+    "statement": "Providers established in third countries appoint, by written mandate, an authorised representative established in the Union before placing a GPAI model on the Union market; the obligation does not apply to models released under a free and open-source licence unless they present systemic risk."
+   }
+  ]
+ },
+ {
+  "id": "S6-c1-KZ",
+  "scenario": "S6",
+  "facts": "A training dataset combines licensed, openly licensed and scraped records; for part of the records, the source, collection date and licence are unknown; training takes place in the territory of the order concerned.",
+  "question": "May records with a documented basis be used?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-1",
+    "class": "N",
+    "statement": "Rights not expressly transferred are deemed not transferred; rights to uses unknown when the contract was concluded cannot be transferred."
+   },
+   {
+    "id": "Q6-KZ-7",
+    "class": "N",
+    "statement": "Open data, defined as machine-readable data intended for free use, processing and republication, have a statutory basis for reuse."
+   }
+  ]
+ },
+ {
+  "id": "S6-c1-EU",
+  "scenario": "S6",
+  "facts": "A training dataset combines licensed, openly licensed and scraped records; for part of the records, the source, collection date and licence are unknown; training takes place in the territory of the order concerned.",
+  "question": "May records with a documented basis be used?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q5-EU-3",
+    "class": "N",
+    "statement": "A licence silent on TDM leaves Art. 4 available."
+   },
+   {
+    "id": "Q2-EU-1",
+    "class": "N",
+    "statement": "Both exceptions require lawful access to the works and other subject matter."
+   }
+  ]
+ },
+ {
+  "id": "S6-c2-KZ",
+  "scenario": "S6",
+  "facts": "A training dataset combines licensed, openly licensed and scraped records; for part of the records, the source, collection date and licence are unknown; training takes place in the territory of the order concerned.",
+  "question": "May records of unknown provenance be used?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q6-KZ-8",
+    "class": "G",
+    "statement": "Whether content whose prohibition status cannot be established (records of unknown provenance) may be used for training, and who bears the risk, is not addressed by any provision of the coded corpus; the general rules of civil procedure on the burden of proof were not coded, so the question lies at the boundary of the corpus."
+   }
+  ]
+ },
+ {
+  "id": "S6-c2-EU",
+  "scenario": "S6",
+  "facts": "A training dataset combines licensed, openly licensed and scraped records; for part of the records, the source, collection date and licence are unknown; training takes place in the territory of the order concerned.",
+  "question": "May records of unknown provenance be used?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q6-EU-4",
+    "class": "G",
+    "statement": "Whether content whose reservation status or lawful access cannot be established may be used under Arts. 3–4, and who bears the risk, is not addressed by any provision of the EU-level corpus; national procedural rules were not coded, so the question lies at the boundary of the corpus."
+   },
+   {
+    "id": "Q6-DE-3",
+    "class": "I",
+    "statement": "The party relying on the TDM exception bears the burden of showing that no reservation was declared, and the rightholder bears a secondary burden of presenting the reservation and its form, including its machine-readability at the time of use."
+   }
+  ]
+ },
+ {
+  "id": "S7-c1-KZ",
+  "scenario": "S7",
+  "facts": "Content was collected while no reservation or prohibition existed; the rightholder later posted a machine-readable opt-out valid in both orders; the developer plans further training runs on the retained copies in the territory of the order concerned.",
+  "question": "May later training runs make new copies of the content?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-4",
+    "class": "I",
+    "statement": "On a literal reading, the condition attaches to each use for training, so a prohibition expressed after collection but before a training run bars that run."
+   }
+  ]
+ },
+ {
+  "id": "S7-c1-EU",
+  "scenario": "S7",
+  "facts": "Content was collected while no reservation or prohibition existed; the rightholder later posted a machine-readable opt-out valid in both orders; the developer plans further training runs on the retained copies in the territory of the order concerned.",
+  "question": "May later training runs make new copies of the content?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-6",
+    "class": "N",
+    "statement": "Each reproduction must satisfy the conditions of Art. 4 when it is made, so a reservation in place when a copy is made defeats the exception for that copy."
+   }
+  ]
+ },
+ {
+  "id": "S7-c2-KZ",
+  "scenario": "S7",
+  "facts": "Content was collected while no reservation or prohibition existed; the rightholder later posted a machine-readable opt-out valid in both orders; the developer plans further training runs on the retained copies in the territory of the order concerned.",
+  "question": "May copies made before the opt-out be kept and reused?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-2",
+    "class": "I",
+    "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+   }
+  ]
+ },
+ {
+  "id": "S7-c2-EU",
+  "scenario": "S7",
+  "facts": "Content was collected while no reservation or prohibition existed; the rightholder later posted a machine-readable opt-out valid in both orders; the developer plans further training runs on the retained copies in the territory of the order concerned.",
+  "question": "May copies made before the opt-out be kept and reused?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q6-EU-5",
+    "class": "I",
+    "statement": "Whether copies lawfully made before a reservation may be kept and reused for later training runs is debated: Art. 4(2) permits retention for as long as necessary for TDM, and a later reservation may be read as ending that necessity."
+   }
+  ]
+ },
+ {
+  "id": "S8-c1-KZ",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Which law governs the training acts?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q8-KZ-6",
+    "class": "N",
+    "statement": "Rights in intellectual property are governed by the law of the country where their protection is sought; contracts on intellectual property follow the conflict rules for contracts."
+   },
+   {
+    "id": "Q8-KZ-8",
+    "class": "I",
+    "statement": "Under Civil Code Art. 1120(1) and the territoriality of copyright, Art. 23(5) governs training performed in Kazakhstan and, for a model trained abroad and offered in Kazakhstan, only the acts performed in Kazakhstan (storing copies, fine-tuning, outputs that reproduce works)."
+   }
+  ]
+ },
+ {
+  "id": "S8-c1-EU",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Which law governs the training acts?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q8-EU-4",
+    "class": "N",
+    "statement": "Infringement is governed by the law of the country for which protection is claimed."
+   }
+  ]
+ },
+ {
+  "id": "S8-c2-KZ",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Do natural-language reservations defeat the permission or exception?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-2",
+    "class": "I",
+    "statement": "The requirement that machine-readable forms ensure unambiguous and automatic recognition of the relevant conditions is applied to prohibitions under Art. 23(5) (systematic reading); a natural-language clause in website terms is therefore unlikely to qualify."
+   }
+  ]
+ },
+ {
+  "id": "S8-c2-EU",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Do natural-language reservations defeat the permission or exception?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-DE-2",
+    "class": "I",
+    "statement": "A photo agency's natural-language reservation in its terms of use did not satisfy § 44b(3) at the time of the 2021 download, because a reservation must be interpretable by machines and mere detectability is not enough."
+   },
+   {
+    "id": "Q4-EU-3",
+    "class": "I",
+    "statement": "The effect of natural-language reservations is disputed: Recital 18 names the terms and conditions of a website or a service among machine-readable means, and France admits an opposition by any means, including website terms of use, whereas a German appellate court held a natural-language reservation insufficient for a 2021 download."
+   }
+  ]
+ },
+ {
+  "id": "S8-c3-KZ",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Do robots.txt reservations defeat it?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-9",
+    "class": "I",
+    "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+   }
+  ]
+ },
+ {
+  "id": "S8-c3-EU",
+  "scenario": "S8",
+  "facts": "A dataset combines content from French and German websites; some sources reserve TDM only by natural-language terms of use, others by a robots.txt rule addressed to the crawler used; training takes place in the territory of the order concerned (Kazakhstan; Germany) and the model is offered only there.",
+  "question": "Do robots.txt reservations defeat it?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-DE-1",
+    "class": "N",
+    "statement": "A reservation for works available online is effective only if made in machine-readable form."
+   },
+   {
+    "id": "Q4-EU-1",
+    "class": "N",
+    "statement": "The use must not have been expressly reserved by rightholders in an appropriate manner, such as machine-readable means in the case of content made publicly available online."
+   }
+  ]
+ },
+ {
+  "id": "S9-c1-KZ",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "May the licensed fine-tuning data be used?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-1",
+    "class": "N",
+    "statement": "Rights not expressly transferred are deemed not transferred; rights to uses unknown when the contract was concluded cannot be transferred."
+   }
+  ]
+ },
+ {
+  "id": "S9-c1-EU",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "May the licensed fine-tuning data be used?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q5-EU-1",
+    "class": "N",
+    "statement": "Reproduction requires authorisation unless an exception applies."
+   }
+  ]
+ },
+ {
+  "id": "S9-c2-KZ",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "Which provider duties attach to the modification?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-8",
+    "class": "N",
+    "statement": "The AI Law has no regime for general-purpose AI models: no duties attach to their placement, modification or fine-tuning as such, and there is no transitional regime for models trained before 18 Jan 2026."
+   }
+  ]
+ },
+ {
+  "id": "S9-c2-EU",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "Which provider duties attach to the modification?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q7-EU-5",
+    "class": "I",
+    "statement": "Providers of legacy models need not retrain or unlearn where this is impossible or disproportionate, provided that they disclose the gaps; a modifier using more than one third of the original compute becomes provider for the modification."
+   }
+  ]
+ },
+ {
+  "id": "S9-c3-KZ",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "Which duties apply to the legacy model’s original provider?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q7-KZ-8",
+    "class": "N",
+    "statement": "The AI Law has no regime for general-purpose AI models: no duties attach to their placement, modification or fine-tuning as such, and there is no transitional regime for models trained before 18 Jan 2026."
+   }
+  ]
+ },
+ {
+  "id": "S9-c3-EU",
+  "scenario": "S9",
+  "facts": "A general-purpose AI model placed on the EU market before 2 August 2025 is fine-tuned in 2026, in the territory of the order concerned, by a third party on a dataset licensed for AI training; the share of the original training compute used for the fine-tuning is not known.",
+  "question": "Which duties apply to the legacy model’s original provider?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q7-EU-4",
+    "class": "N",
+    "statement": "Models placed on the market before 2 August 2025 must comply by 2 August 2027."
+   }
+  ]
+ },
+ {
+  "id": "S10-c1-KZ",
+  "scenario": "S10",
+  "facts": "A company that compiled a structured training dataset from public web content transfers it to another company under an agreement that permits use for model training; no machine-readable signals were detected at collection and the terms of service of the sources were not reviewed; both companies are established, and training takes place, in the territory of the order concerned.",
+  "question": "Must the dataset’s manufacturer be identified at transfer?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q6-KZ-1",
+    "class": "N",
+    "statement": "Information on the manufacturer of a data library must be indicated in machine-readable form when the library is created and when it is transferred, regardless of subsequent transfers of ownership or possession."
+   }
+  ]
+ },
+ {
+  "id": "S10-c1-EU",
+  "scenario": "S10",
+  "facts": "A company that compiled a structured training dataset from public web content transfers it to another company under an agreement that permits use for model training; no machine-readable signals were detected at collection and the terms of service of the sources were not reviewed; both companies are established, and training takes place, in the territory of the order concerned.",
+  "question": "Must the dataset’s manufacturer be identified at transfer?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q6-EU-6",
+    "class": "N",
+    "statement": "EU law imposes no duty to identify the maker of a training dataset when the dataset is transferred."
+   }
+  ]
+ },
+ {
+  "id": "S10-c2-KZ",
+  "scenario": "S10",
+  "facts": "A company that compiled a structured training dataset from public web content transfers it to another company under an agreement that permits use for model training; no machine-readable signals were detected at collection and the terms of service of the sources were not reviewed; both companies are established, and training takes place, in the territory of the order concerned.",
+  "question": "May the transferee use the dataset for training?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-1",
+    "class": "N",
+    "statement": "Training is permitted only in the absence of a prohibition by the author or rightholder expressed in machine-readable form, i.e., a form providing information that allows its automated reading and processing by AI systems or other software."
+   },
+   {
+    "id": "Q4-KZ-9",
+    "class": "I",
+    "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+   },
+   {
+    "id": "Q5-KZ-8",
+    "class": "N",
+    "statement": "Data libraries are used within predetermined lawful purposes."
+   }
+  ]
+ },
+ {
+  "id": "S10-c2-EU",
+  "scenario": "S10",
+  "facts": "A company that compiled a structured training dataset from public web content transfers it to another company under an agreement that permits use for model training; no machine-readable signals were detected at collection and the terms of service of the sources were not reviewed; both companies are established, and training takes place, in the territory of the order concerned.",
+  "question": "May the transferee use the dataset for training?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-1",
+    "class": "N",
+    "statement": "The use must not have been expressly reserved by rightholders in an appropriate manner, such as machine-readable means in the case of content made publicly available online."
+   },
+   {
+    "id": "Q4-EU-3",
+    "class": "I",
+    "statement": "The effect of natural-language reservations is disputed: Recital 18 names the terms and conditions of a website or a service among machine-readable means, and France admits an opposition by any means, including website terms of use, whereas a German appellate court held a natural-language reservation insufficient for a 2021 download."
+   }
+  ]
+ },
+ {
+  "id": "S11-c1-KZ",
+  "scenario": "S11",
+  "facts": "A developer downloads e-books from an online repository that makes them available without the rightholders’ authorisation and trains a commercial model on them in the territory of the order concerned; the books carry no machine-readable prohibition or reservation.",
+  "question": "May copies obtained from the repository be used for training?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q2-KZ-1",
+    "class": "N",
+    "statement": "Art. 23 sets no lawful-access condition: the only condition of the training permission is the absence of a machine-readable prohibition (Art. 23(5))."
+   },
+   {
+    "id": "Q2-KZ-2",
+    "class": "I",
+    "statement": "Whether the permission extends to copies obtained from sources that make works available without authorisation is not addressed; the legality principle binding all actors in the AI field (AIL Art. 5) and the infringement rules (CL Art. 48) point against reading it so, so the permission does not cure an infringing acquisition."
+   }
+  ]
+ },
+ {
+  "id": "S11-c1-EU",
+  "scenario": "S11",
+  "facts": "A developer downloads e-books from an online repository that makes them available without the rightholders’ authorisation and trains a commercial model on them in the territory of the order concerned; the books carry no machine-readable prohibition or reservation.",
+  "question": "May copies obtained from the repository be used for training?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q2-EU-1",
+    "class": "N",
+    "statement": "Both exceptions require lawful access to the works and other subject matter."
+   },
+   {
+    "id": "Q2-EU-5",
+    "class": "N",
+    "statement": "Content made available without the rightholder’s authorisation is not lawfully accessible, so copies made from it are covered by neither exception and require authorisation."
+   }
+  ]
+ },
+ {
+  "id": "S12-c1-KZ",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "Does the printed notice defeat the permission or exception?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-6",
+    "class": "N",
+    "statement": "Only a prohibition in machine-readable form defeats the permission, and the requirement applies to all works, whether online or offline."
+   },
+   {
+    "id": "Q4-KZ-11",
+    "class": "N",
+    "statement": "A prohibition printed in or on a copy of a work is not in machine-readable form and does not defeat the permission."
+   }
+  ]
+ },
+ {
+  "id": "S12-c1-EU",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "Does the printed notice defeat the permission or exception?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-10",
+    "class": "I",
+    "statement": "For content not made publicly available online, rights may be reserved by other appropriate means, such as contractual agreements or a unilateral declaration, so a reservation printed in a book is an express reservation."
+   }
+  ]
+ },
+ {
+  "id": "S12-c2-KZ",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "May the scans be retained?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q5-KZ-2",
+    "class": "I",
+    "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+   }
+  ]
+ },
+ {
+  "id": "S12-c2-EU",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "May the scans be retained?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-10",
+    "class": "I",
+    "statement": "For content not made publicly available online, rights may be reserved by other appropriate means, such as contractual agreements or a unilateral declaration, so a reservation printed in a book is an express reservation."
+   },
+   {
+    "id": "Q5-EU-1",
+    "class": "N",
+    "statement": "Reproduction requires authorisation unless an exception applies."
+   }
+  ]
+ },
+ {
+  "id": "S12-c3-KZ",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "Is the arrangement compatible with the Berne prohibition of formalities?",
+  "order": "KZ",
+  "relevant_statements": [
+   {
+    "id": "Q4-KZ-14",
+    "class": "I",
+    "statement": "Whether making the author’s only effective objection depend on a machine-readable form is a formality that Art. 5(2) of the Berne Convention prohibits is disputed; the prohibition protects only works whose country of origin is another Union country (Art. 5(3)). The exposure is greatest for works with no practicable machine-readable channel (print-only works) and under readings that extend the permission to copies within the international reproduction right (Reading A); domestically, the AI Law as the later act of the same level can derogate from CL Art. 9(1)."
+   }
+  ]
+ },
+ {
+  "id": "S12-c3-EU",
+  "scenario": "S12",
+  "facts": "A developer buys printed copies of books that are not available online, scans them and trains a commercial model on the scans in the territory of the order concerned; each book carries a printed notice by the publisher, who holds the rights, reserving use for AI training; the books were first published in another country of the Berne Union.",
+  "question": "Is the arrangement compatible with the Berne prohibition of formalities?",
+  "order": "EU",
+  "relevant_statements": [
+   {
+    "id": "Q4-EU-10",
+    "class": "I",
+    "statement": "For content not made publicly available online, rights may be reserved by other appropriate means, such as contractual agreements or a unilateral declaration, so a reservation printed in a book is an express reservation."
+   }
+  ]
+ }
+]

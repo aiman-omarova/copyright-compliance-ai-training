@@ -1,0 +1,102 @@
+Author execution and verification record
+========================================
+
+This record documents the original performance of the substantive research
+tasks by the authors and the subsequent consistency checks.
+
+Current manuscript author list (26 November 2026): Aiman B. Omarova, Sholpan B. Malikova, Gulmira Galievna Nurahmetova, Dinara Tursynkulova, Beknur Yerzhanuly Abdirazak
+Original author list recorded for the historical execution record: Sholpan B. Malikova, Aiman B. Omarova, Serik B. Malikov, Ainash A. Seitzhan
+
+1. Original performance (creation)
+----------------------------------
+Primary legal coding, codebook development, scenario design, decision-table
+construction, script writing and analytical work were performed by the authors
+in the course of the study. Code development and initial testing of analysis
+scripts occurred prior to 26 October 2026; the final pilot runs used archival
+data collected on 26–27 October 2026.
+
+- All 127 statements and 60 component outcomes were coded by the authors
+  from the primary legal texts (Tables S2a, S2b, S3, S3b).
+- The codebook rules (including Rule A) and the log of
+  conflicting readings (Table S4) were developed by the authors.
+- Scripts in pilot/ and corpus/ were written by the authors (development and testing prior to 26 October 2026; final runs after archival data collection).
+- The consistency review that identified five defects in the earlier decision
+  table was performed by the authors.
+- Final decisions on all classes, outcomes and adjudications are the authors’.
+
+Rule S was added by the authors after the re-coding of 26–27 October 2026; it codifies treatment already applied and changes no class.
+
+The primary CSV files listed in section 4 below are the authors’ work product
+from this stage.
+
+2. Consistency sample (28 October 2026)
+---------------------------------------
+On 28 October 2026 the authors re-applied the written rules to a consistency
+sample drawn from the already-completed Table S2b.
+
+Sampling: every 6th statement (22 items) plus the adjudicated class change
+Q4-KZ-5 (not already in the every-6th set). Q2-EU-5 was already included
+in the every-6th set. Total unique items checked: 23.
+
+Item       | Published class | Re-checked class | Match
+-----------|-----------------|------------------|------
+Q1-KZ-1    | N               | N                | Yes
+Q1-EU-1    | N               | N                | Yes
+Q2-KZ-4    | I               | I                | Yes
+Q2-EU-5    | I               | I                | Yes
+Q3-EU-1    | N               | N                | Yes
+Q3-FR-2    | N               | N                | Yes
+Q4-KZ-5    | N               | N                | Yes
+Q4-KZ-6    | N               | N                | Yes
+Q4-KZ-12   | I               | I                | Yes
+Q4-EU-4    | V               | V                | Yes
+Q4-EU-10   | I               | I                | Yes
+Q5-KZ-3    | I               | I                | Yes
+Q5-KZ-9    | N               | N                | Yes
+Q5-EU-2    | N               | N                | Yes
+Q6-KZ-3    | I               | I                | Yes
+Q6-KZ-9    | N               | N                | Yes
+Q6-EU-6    | N               | N                | Yes
+Q7-KZ-1    | N               | N                | Yes
+Q7-KZ-7    | G               | G                | Yes
+Q7-EU-5    | I               | I                | Yes
+Q8-KZ-1    | N               | N                | Yes
+Q8-KZ-7    | N               | N                | Yes
+Q8-EU-5    | I               | I                | Yes
+
+Result: 23/23 matched the published class.
+
+3. Script consistency re-runs (28 October 2026)
+-----------------------------------------------
+The scripts originally written and run by the authors were re-executed
+to confirm reproducibility of the stored results.
+Protocols: verification_protocols/
+
+4. Primary materials (author work product)
+------------------------------------------
+These files are the authors’ work (final published versions) and are
+reproducible from the documented rules and public sources.
+Table S2a includes Rule S and Table S2b includes the class changes
+decided in Stage 3:
+- csv/TableS1_legal_source_register.csv
+- csv/TableS2a_codebook.csv (final version, includes Rule S)
+- csv/TableS2b_coded_answers.csv (final version, includes adjudicated classes)
+- csv/TableS3_scenario_sheets.csv
+- csv/TableS3b_scenario_components.csv
+- csv/TableS4_conflicting_readings_log.csv
+- csv/TableS5_pilot_signal_snapshot.csv
+- csv/TableS7_hazard_analysis.csv
+- csv/TableS8_traceability.csv
+- csv/TableS9_common_pile_gates.csv
+- Code_S1/pilot/pilot_rows.csv
+- Code_S1/pilot/decision_table_draft.csv
+
+Only csv/TableS6_reproducibility_check.csv and recoding/coder_A.json,
+coder_B.json contain outputs of the two re-coders of the secondary
+rule-reproducibility check (Section 3.10 of the article).
+
+5. Adjudication
+---------------
+Class changes (Q2-EU-5 N→I; Q4-KZ-5 I→N) and two outcome changes were
+decided by the authors against the written rules. Final codes in Table S2b
+are author decisions.

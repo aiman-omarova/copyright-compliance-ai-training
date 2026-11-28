@@ -1,0 +1,74 @@
+[
+ {
+  "id": "CR1-A",
+  "issue": "Qualification of training: how far the exemption from exclusive rights extends",
+  "competing_readings": "Reading A (qualification)",
+  "position_adopted": "Not adopted; supported by the wording and in part by the drafting history (I)"
+ },
+ {
+  "id": "CR1-B",
+  "issue": "Qualification of training: how far the exemption from exclusive rights extends",
+  "competing_readings": "Reading B (limitation)",
+  "position_adopted": "Not adopted; the least supported reading (I)"
+ },
+ {
+  "id": "CR1-C",
+  "issue": "Qualification of training: how far the exemption from exclusive rights extends",
+  "competing_readings": "Reading C (non-licensing)",
+  "position_adopted": "Adopted as the working hypothesis for governance design (I)"
+ },
+ {
+  "id": "CR2",
+  "issue": "Scope of the data-library regime",
+  "competing_readings": "Broad (every training dataset is a data library) / narrow (libraries provided by their owners or possessors, typically by contract or through the national AI platform)",
+  "position_adopted": "Art. 27(5) applies to any data library at creation and transfer (N); addressee is the manufacturer (I); extension to self-compiled web corpora (I); broad reading of Art. 27(3) rejected (I)"
+ },
+ {
+  "id": "CR3",
+  "issue": "Whether generative training is TDM",
+  "competing_readings": "Training is TDM covered by Arts. 3–4 / generative training differs in kind and is not (fully) covered",
+  "position_adopted": "Application coded I; the EU scenario outcomes assume coverage, so a contrary ruling would change every outcome that relies on Arts. 3–4"
+ },
+ {
+  "id": "CR4",
+  "issue": "Status of natural-language reservations and admissible formats",
+  "competing_readings": "Natural-language terms qualify / do not qualify; in Kazakhstan, the Rules’ format requirements condition the validity of a prohibition / govern only the development of forms",
+  "position_adopted": "EU: disputed; Recital 18 points towards admitting website terms, a German appellate court held otherwise for 2021 (not final) (I). KZ: Art. 22(2) governs Art. 23(5), so a natural-language clause is unlikely to qualify (I); whether the Rules’ format requirements condition validity is doubtful (I)."
+ },
+ {
+  "id": "CR5",
+  "issue": "Research status of organisations in commercial partnerships",
+  "competing_readings": "Purpose-based (a methodical procedure aimed at future gains in knowledge establishes research status) / governance-based (status lost where an undertaking with decisive influence has preferential access to results)",
+  "position_adopted": "Status depends on governance and access to results (I)"
+ },
+ {
+  "id": "CR6",
+  "issue": "Location of training acts",
+  "competing_readings": "Training acts governed by the law of the place where they are performed / market-based extension through the AI Act",
+  "position_adopted": "EU and Kazakh conflict rules settled (Rome II Art. 8; Civil Code Art. 1120(1)); location of training acts unsettled (I)"
+ },
+ {
+  "id": "CR7",
+  "issue": "Remedy for training in breach of a Kazakh machine-readable prohibition",
+  "competing_readings": "Violation of the AI Law without infringement (Reading A) / unauthorised use subject to CL Arts. 48–49 (Readings B and C)",
+  "position_adopted": "Open: depends on CR1 (I); the coded corpus contains no sanction specific to training in breach of Art. 23(5) (N)"
+ },
+ {
+  "id": "CR8",
+  "issue": "Whether making the author’s only effective objection depend on a machine-readable form is a formality prohibited by the Berne Convention",
+  "competing_readings": "Prohibited formality (an opt-out from a limitation conditions the exercise of rights) / permissible condition (the opt-out regulates the extent of a limitation that must itself satisfy the three-step test)",
+  "position_adopted": "Disputed (I). Exposure greatest for print-only works whose country of origin is another Union country and under Reading A; reduced under Reading C, which confines the permission to transient training copies; domestically, the AI Law as the later act can derogate from CL Art. 9(1)."
+ },
+ {
+  "id": "CR9",
+  "issue": "Whether the Kazakh training permission extends to copies acquired from sources that make works available without authorisation",
+  "competing_readings": "Covered (the absence of a prohibition is the only condition) / not covered (the permission does not cure an infringing acquisition)",
+  "position_adopted": "Not covered (I)"
+ },
+ {
+  "id": "CR10",
+  "issue": "When a prohibition or reservation is assessed for content already collected",
+  "competing_readings": "KZ: assessed at each use for training (literal) / at collection. EU: a later reservation ends reliance on Art. 4 for retained copies / does not affect copies lawfully made.",
+  "position_adopted": "KZ: assessed at each training run (I). EU: new copies after the reservation are not covered (N); retention and reuse of earlier copies debated (I)."
+ }
+]

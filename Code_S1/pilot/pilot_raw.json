@@ -1,0 +1,5910 @@
+[
+{
+"c": "kz",
+"o": "https://1xbet.kz",
+"t2": {
+"status": 200,
+"cap": "20261008093809",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 591,
+"hash": "fadb5808"
+},
+"t1": {
+"status": 200,
+"cap": "20250925034201",
+"nGroups": 11,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1549,
+"hash": "770a83d6"
+},
+"home": {
+"status": 200,
+"cap": "20261008093703",
+"metas": [
+"<meta name=\"robots\" content=\"noindex, noarchive\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://acredit.kz",
+"t2": {
+"status": 200,
+"cap": "20241208023802",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 208,
+"hash": "82fff6fb"
+},
+"t1": {
+"status": 200,
+"cap": "20241208023802",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 208,
+"hash": "82fff6fb"
+},
+"home": {
+"status": 200,
+"cap": "20261006161635",
+"metas": [
+"<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://acredit.kz/>; rel=shortlink"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://astana-drive.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 403,
+"cap": "20240610210122",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://atyraubus.kz",
+"t2": {
+"status": 200,
+"cap": "20251113201950",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1539,
+"hash": "58135fcf"
+},
+"t1": {
+"status": 200,
+"cap": "20251113201950",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1539,
+"hash": "58135fcf"
+},
+"home": {
+"status": 200,
+"cap": "20260713181346",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://baq.kz",
+"t2": {
+"status": 200,
+"cap": "20260501023140",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 579,
+"hash": "eb562e99"
+},
+"t1": {
+"status": 200,
+"cap": "20251001023850",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 579,
+"hash": "eb562e99"
+},
+"home": {
+"status": 200,
+"cap": "20260823171303",
+"metas": [
+"<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://beeline.kz",
+"t2": {
+"status": 200,
+"cap": "20260401025352",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 18119,
+"hash": "e658712d"
+},
+"t1": {
+"status": 200,
+"cap": "20251122185425",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 20332,
+"hash": "1455c579"
+},
+"home": {
+"status": 200,
+"cap": "20261013231915",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://beyim.edu.kz",
+"t2": {
+"status": 200,
+"cap": "20260519051358",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"t1": {
+"status": 200,
+"cap": "20251013133239",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"home": {
+"status": 200,
+"cap": "20260609145722",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://schedule.buketov.edu.kz",
+"t2": {
+"status": 404,
+"cap": "20231116075455"
+},
+"t1": {
+"status": 404,
+"cap": "20231116075455"
+},
+"home": {
+"status": 200,
+"cap": "20250401042126",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://dknews.kz",
+"t2": {
+"status": 200,
+"cap": "20261011224456",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"t1": {
+"status": 200,
+"cap": "20251001021905",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"home": {
+"status": 200,
+"cap": "20260909181912",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://egov.kz",
+"t2": {
+"status": 200,
+"cap": "20260319040024",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 9028,
+"hash": "ca588a1f"
+},
+"t1": {
+"status": 200,
+"cap": "20251115215959",
+"html": true
+},
+"home": {
+"status": 200,
+"cap": "20261013234454",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://elicense.kz",
+"t2": {
+"status": 200,
+"cap": "20261012004607",
+"nGroups": 4,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 481,
+"hash": "dbe54ee2"
+},
+"t1": {
+"status": 200,
+"cap": "20260117073727",
+"nGroups": 4,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 481,
+"hash": "dbe54ee2"
+},
+"home": {
+"status": 200,
+"cap": "20261012004306",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://enbek.kz",
+"t2": {
+"status": 200,
+"cap": "20260329073021",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 236,
+"hash": "45f8091e"
+},
+"t1": {
+"status": 200,
+"cap": "20250605152128",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 236,
+"hash": "45f8091e"
+},
+"home": {
+"status": 200,
+"cap": "20261012093711",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://enis.kz",
+"t2": {
+"status": 200,
+"cap": "20251025215615",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 49,
+"hash": "e8fd4d5f"
+},
+"t1": {
+"status": 200,
+"cap": "20251025215615",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 49,
+"hash": "e8fd4d5f"
+},
+"home": {
+"status": 200,
+"cap": "20260610184411",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://mooc.enu.kz",
+"t2": {
+"status": 404,
+"cap": "20241208000609"
+},
+"t1": {
+"status": 404,
+"cap": "20241208000609"
+},
+"home": {
+"status": 200,
+"cap": "20260421160522",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://corp.explus.kz",
+"t2": {
+"status": 404,
+"cap": "20220406025038"
+},
+"t1": {
+"status": 404,
+"cap": "20220406025038"
+},
+"home": {
+"status": 200,
+"cap": "20250321221337",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.flip.kz",
+"t2": {
+"status": 200,
+"cap": "20261007020609",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 4667,
+"hash": "31af1c9c"
+},
+"t1": {
+"status": 200,
+"cap": "20251007130751",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2070,
+"hash": "e044966f"
+},
+"home": {
+"status": 200,
+"cap": "20261007020416",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://idoctor.kz",
+"t2": {
+"status": 200,
+"cap": "20261010125752",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1200,
+"hash": "bb62789"
+},
+"t1": {
+"status": 200,
+"cap": "20251015054648",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 962,
+"hash": "94719620"
+},
+"home": {
+"status": 200,
+"cap": "20261010184805",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://idoctor.kz/>; rel=\"alternate\"; hreflang=\"ru\", <https://idoctor.kz/kk>; rel=\"alternate\"; hreflang=\"kk\", <https://idoctor.kz/>; rel=\"alternate\"; hreflang=\"x-default\", </next-assets/fonts/InterVariable-subset.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"; type=\"font/woff2\", </_next/s"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://informburo.kz",
+"t2": {
+"status": 200,
+"cap": "20260501015413",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 491,
+"hash": "e01ef939"
+},
+"t1": {
+"status": 200,
+"cap": "20251001043711",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 181,
+"hash": "c38517c0"
+},
+"home": {
+"status": 200,
+"cap": "20261014000127",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://informburo.kz/build/assets/app-Drm7JLf9.js>; rel=\"modulepreload\"; as=\"script\", <https://informburo.kz/build/assets/vendor-livewire-vX6l_Nw3.js>; rel=\"modulepreload\"; as=\"script\", <https://informburo.kz/build/assets/vendor-uikit-Dyy85c6H.js>; rel=\"modulepreload\"; as=\"script\", <https://inform"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://edu.iqanat.kz",
+"t2": {
+"status": 200,
+"cap": "20240428131136",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"t1": {
+"status": 200,
+"cap": "20240428131136",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 24,
+"hash": "c9a33495"
+},
+"home": {
+"status": 200,
+"cap": "20250503034531",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://student2.jasedu.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://jdi-avtomektep.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://kaztag.kz",
+"t2": {
+"status": 200,
+"cap": "20260915212159",
+"nGroups": 12,
+"aiFull": [
+"amazonbot",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"claudebot",
+"google-extended",
+"gptbot",
+"meta-externalagent"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [
+"search=yes,ai-train=no,use=reference"
+],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: claudebot | disallow /",
+"UA: google-extended | disallow /",
+"UA: gptbot | disallow /",
+"UA: meta-externalagent | disallow /"
+],
+"len": 3168,
+"hash": "6ec7befb"
+},
+"t1": {
+"status": 200,
+"cap": "20250712011757",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1332,
+"hash": "52f78925"
+},
+"home": {
+"status": 403,
+"cap": "20261009121452",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://knp.kgd.gov.kz",
+"t2": {
+"status": 200,
+"cap": "20260106152445",
+"html": true
+},
+"t1": {
+"status": 200,
+"cap": "20251115070033",
+"html": true
+},
+"home": {
+"status": 200,
+"cap": "20261015123432",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://univer.kuam.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 213,
+"cap": "20241216043535",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://liter.kz",
+"t2": {
+"status": 200,
+"cap": "20260501011331",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 248,
+"hash": "99939b7"
+},
+"t1": {
+"status": 200,
+"cap": "20251001150013",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 248,
+"hash": "99939b7"
+},
+"home": {
+"status": 200,
+"cap": "20261013235055",
+"metas": [
+"<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://lsm.kz",
+"t2": {
+"status": 200,
+"cap": "20260831050547",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 257,
+"hash": "62f04c99"
+},
+"t1": {
+"status": 200,
+"cap": "20251001054709",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 257,
+"hash": "62f04c99"
+},
+"home": {
+"status": 200,
+"cap": "20260823152951",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://meshit-medrese.kz",
+"t2": {
+"status": 200,
+"cap": "20251226205325",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 264,
+"hash": "6e55f5bb"
+},
+"t1": {
+"status": 200,
+"cap": "20251226205102",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 264,
+"hash": "6e55f5bb"
+},
+"home": {
+"status": 200,
+"cap": "20251226205034",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://portal.mobiled.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.monamie.kz",
+"t2": {
+"status": 200,
+"cap": "20260409105744",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1119,
+"hash": "32c75582"
+},
+"t1": {
+"status": 200,
+"cap": "20251111055346",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1119,
+"hash": "32c75582"
+},
+"home": {
+"status": 403,
+"cap": "20261009145111",
+"metas": [
+"<meta name=\"robots\" content=\"noindex, nofollow\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://pay.nomapay.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "http://web.omega-xxi.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 200,
+"cap": "20220406041919",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://onecredit.kz",
+"t2": {
+"status": 200,
+"cap": "20241230105049",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 117,
+"hash": "6ed5a80f"
+},
+"t1": {
+"status": 200,
+"cap": "20241230105049",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 117,
+"hash": "6ed5a80f"
+},
+"home": {
+"status": 200,
+"cap": "20260826050007",
+"metas": [
+"<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://onecredit.kz/wp-json/>; rel=\"https://api.w.org/\", <https://onecredit.kz/wp-json/wp/v2/pages/6>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://onecredit.kz/>; rel=shortlink"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://pddnur.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://pddtest.kz",
+"t2": {
+"status": 200,
+"cap": "20260508213508",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 712,
+"hash": "55a439d"
+},
+"t1": {
+"status": 200,
+"cap": "20250828123001",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 712,
+"hash": "55a439d"
+},
+"home": {
+"status": 200,
+"cap": "20260608173012",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.pfzh.kz",
+"t2": {
+"status": 200,
+"cap": "20240728074434",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 121,
+"hash": "a5219834"
+},
+"t1": {
+"status": 200,
+"cap": "20240728074434",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 121,
+"hash": "a5219834"
+},
+"home": {
+"status": 200,
+"cap": "20260609092334",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://prg.kz",
+"t2": {
+"status": 200,
+"cap": "20261012234611",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 3244,
+"hash": "f3fe33dc"
+},
+"t1": {
+"status": 200,
+"cap": "20251001204054",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 49,
+"hash": "b65f0e5f"
+},
+"home": {
+"status": 200,
+"cap": "20260924105241",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-x-robots-tag": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://qazsporttv.kz",
+"t2": {
+"status": 200,
+"cap": "20250318103214",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 22,
+"hash": "64e97a6c"
+},
+"t1": {
+"status": 200,
+"cap": "20250318103214",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 22,
+"hash": "64e97a6c"
+},
+"home": {
+"status": 200,
+"cap": "20261010081234",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://cga.qoldau.kz",
+"t2": {
+"status": 200,
+"cap": "20230502030628",
+"html": true
+},
+"t1": {
+"status": 200,
+"cap": "20230502030628",
+"html": true
+},
+"home": {
+"status": 200,
+"cap": "20260321220503",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://qosymsha.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 200,
+"cap": "20250720030233",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://reading-nation.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 200,
+"cap": "20261006071427",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://rubus1.kz",
+"t2": {
+"status": 404,
+"cap": "20230624001642"
+},
+"t1": {
+"status": 404,
+"cap": "20230624001642"
+},
+"home": {
+"status": 200,
+"cap": "20250418004638",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://sabr-auto.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://saqshy-afm.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://moodle.sdu.edu.kz",
+"t2": {
+"status": 404,
+"cap": "20241114172354"
+},
+"t1": {
+"status": 404,
+"cap": "20241114172354"
+},
+"home": {
+"status": 200,
+"cap": "20260214235118",
+"metas": [
+"<meta name=\"robots\" content=\"noindex\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://shaiba.kz",
+"t2": {
+"status": 200,
+"cap": "20260501074745",
+"nGroups": 0,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 108,
+"hash": "d7c59f0b"
+},
+"t1": {
+"status": 200,
+"cap": "20251001124735",
+"nGroups": 0,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 108,
+"hash": "d7c59f0b"
+},
+"home": {
+"status": 200,
+"cap": "20260816182019",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://shop.kz",
+"t2": {
+"status": 200,
+"cap": "20261010161354",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 3674,
+"hash": "80ef2cd4"
+},
+"t1": {
+"status": 200,
+"cap": "20251012180732",
+"nGroups": 4,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 3648,
+"hash": "a75eb8bf"
+},
+"home": {
+"status": 200,
+"cap": "20261010161210",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://skhalyk.kz",
+"t2": {
+"status": 200,
+"cap": "20260103165204",
+"nGroups": 5,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1802,
+"hash": "192336ad"
+},
+"t1": {
+"status": 200,
+"cap": "20251007105814",
+"nGroups": 5,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1802,
+"hash": "192336ad"
+},
+"home": {
+"status": 200,
+"cap": "20260412193211",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://sn.kz",
+"t2": {
+"status": 200,
+"cap": "20260410034113",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 181,
+"hash": "fa6a3003"
+},
+"t1": {
+"status": 200,
+"cap": "20251001203501",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 181,
+"hash": "fa6a3003"
+},
+"home": {
+"status": 200,
+"cap": "20260716090410",
+"metas": [
+"<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://sportilinet.kz",
+"t2": {
+"status": 200,
+"cap": "20260501222503",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 190,
+"hash": "6f4a769e"
+},
+"t1": {
+"status": 200,
+"cap": "20251001055718",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 207,
+"hash": "1b0575a0"
+},
+"home": {
+"status": 200,
+"cap": "20260728121434",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://office.sud.kz",
+"t2": {
+"status": 404,
+"cap": "20250903221329"
+},
+"t1": {
+"status": 404,
+"cap": "20250903221329"
+},
+"home": {
+"status": 502,
+"cap": "20260803072153",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://taraz-bus.kz",
+"t2": {
+"status": 404,
+"cap": "20220904051648"
+},
+"t1": {
+"status": 404,
+"cap": "20220904051648"
+},
+"home": {
+"status": 200,
+"cap": "20260413175834",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.technodom.kz",
+"t2": {
+"status": 200,
+"cap": "20260106200507",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 956,
+"hash": "77c2b099"
+},
+"t1": {
+"status": 200,
+"cap": "20251002024659",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 956,
+"hash": "77c2b099"
+},
+"home": {
+"status": 403,
+"cap": "20261015054246",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://telecom.kz",
+"t2": {
+"status": 200,
+"cap": "20261013193206",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 257,
+"hash": "40ddd2a1"
+},
+"t1": {
+"status": 200,
+"cap": "20251001112031",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 3812,
+"hash": "835a21a"
+},
+"home": {
+"status": 200,
+"cap": "20261013192903",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://test-center.kz",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 404,
+"cap": "20261014000000",
+"metas": []
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://testcenter.kz",
+"t2": {
+"status": 200,
+"cap": "20261017144755",
+"html": true
+},
+"t1": {
+"status": 200,
+"cap": "20251012173531",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 93,
+"hash": "7e814adc"
+},
+"home": {
+"status": 200,
+"cap": "20261017144609",
+"metas": [
+"<meta name='robots' content='max-image-preview:large' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://testcenter.kz/index.php?rest_route=/>; rel=\"https://api.w.org/\", <https://testcenter.kz/index.php?rest_route=/wp/v2/pages/13532>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://testcenter.kz/>; rel=shortlink"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://top-news.kz",
+"t2": {
+"status": 200,
+"cap": "20260501150652",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 112,
+"hash": "d0a8ed27"
+},
+"t1": {
+"status": 200,
+"cap": "20251001141342",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 112,
+"hash": "d0a8ed27"
+},
+"home": {
+"status": 200,
+"cap": "20260823112431",
+"metas": [
+"<meta name='robots' content='max-image-preview:large' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://tou.edu.kz",
+"t2": {
+"status": 404,
+"cap": "20251216145608"
+},
+"t1": {
+"status": 404,
+"cap": "20251216145608"
+},
+"home": {
+"status": 200,
+"cap": "20261013210540",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.uralskweek.kz",
+"t2": {
+"status": 200,
+"cap": "20260501021839",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [
+"ccbot"
+],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: 360spider, 360spider-image, 360spider-video, adsbot-google, adsbot-google-mobile, adsbot-google-mobile-apps, adidxbot, applebot, applenewsbot, bai"
+],
+"len": 2458,
+"hash": "2b4e1cc1"
+},
+"t1": {
+"status": 200,
+"cap": "20251001193344",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [
+"ccbot"
+],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: 360spider, 360spider-image, 360spider-video, adsbot-google, adsbot-google-mobile, adsbot-google-mobile-apps, adidxbot, applebot, applenewsbot, bai"
+],
+"len": 2458,
+"hash": "2b4e1cc1"
+},
+"home": {
+"status": 200,
+"cap": "20261014000135",
+"metas": [
+"<meta name='robots' content='max-image-preview:large' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://vesti.kz",
+"t2": {
+"status": 200,
+"cap": "20260501011420",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1348,
+"hash": "ae08d56a"
+},
+"t1": {
+"status": 200,
+"cap": "20251001083922",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 880,
+"hash": "87fbc34b"
+},
+"home": {
+"status": 200,
+"cap": "20261014000513",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "kz",
+"o": "https://www.gov.kz",
+"t2": {
+"status": 200,
+"cap": "20260914101323",
+"nGroups": 4,
+"aiFull": [
+"petalbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: petalbot | disallow /"
+],
+"len": 404,
+"hash": "3577a692"
+},
+"t1": {
+"status": 200,
+"cap": "20251020161955",
+"nGroups": 4,
+"aiFull": [
+"petalbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: petalbot | disallow /"
+],
+"len": 383,
+"hash": "f17f5b09"
+},
+"home": {
+"status": 200,
+"cap": "20261013212206",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://control-center.1und1.de",
+"t2": {
+"status": 404,
+"cap": "20260325080122"
+},
+"t1": {
+"status": 404,
+"cap": "20250924095701"
+},
+"home": {
+"status": 403,
+"cap": "20261014000650",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.airbnb.de",
+"t2": {
+"status": 200,
+"cap": "20260831204523",
+"nGroups": 14,
+"aiFull": [
+"imagesiftbot"
+],
+"aiPartial": [
+"oai-searchbot",
+"chatgpt-user",
+"gptbot",
+"meta-externalagent",
+"perplexitybot",
+"anthropic-ai",
+"claudebot",
+"cohere-ai"
+],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: oai-searchbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallo",
+"UA: chatgpt-user | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow",
+"UA: gptbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*/sw",
+"UA: meta-externalagent | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; di",
+"UA: perplexitybot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallo",
+"UA: anthropic-ai | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow",
+"UA: claudebot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*",
+"UA: cohere-ai | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*",
+"UA: imagesiftbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /"
+],
+"len": 24174,
+"hash": "5fdffd7f"
+},
+"t1": {
+"status": 200,
+"cap": "20251009080724",
+"nGroups": 14,
+"aiFull": [
+"imagesiftbot"
+],
+"aiPartial": [
+"oai-searchbot",
+"chatgpt-user",
+"gptbot",
+"meta-externalagent",
+"perplexitybot",
+"anthropic-ai",
+"claudebot",
+"cohere-ai"
+],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: oai-searchbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallo",
+"UA: chatgpt-user | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow",
+"UA: gptbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*/sw",
+"UA: meta-externalagent | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; di",
+"UA: perplexitybot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallo",
+"UA: anthropic-ai | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow",
+"UA: claudebot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*",
+"UA: cohere-ai | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /.well-known/assetlinks.json; disallow /*/skeleton; disallow /*",
+"UA: imagesiftbot | allow /calendar/ical/; allow /.well-known/amphtml/apikey.pub; disallow /"
+],
+"len": 23589,
+"hash": "fb5dbdb9"
+},
+"home": {
+"status": 200,
+"cap": "20261013125913",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-spa/entrypoints/client.50305c09e8.css>;rel=preload;as=style;crossorigin=anonymous;media=print,<https://a0.muscache.com/airbnb/static/airbnb-dls-web/build/fonts/cereal-variable/AirbnbCerealVF_W_Wght.8816d9e5c3b6a860636193e"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.ard-text.de",
+"t2": {
+"status": 200,
+"cap": "20260501032341",
+"nGroups": 32,
+"aiFull": [
+"amazonbot",
+"anthropic-ai",
+"claudebot",
+"claude-web",
+"applebot-extended",
+"bytespider",
+"cohere-ai",
+"cohere-training-data-crawler",
+"ccbot",
+"diffbot",
+"duckassistbot",
+"google-extended",
+"petalbot",
+"pangubot",
+"meta-externalagent",
+"facebookbot",
+"mistralai-user",
+"chatgpt-user",
+"gptbot",
+"oai-searchbot",
+"perplexitybot",
+"omgili",
+"omgilibot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claudebot | disallow /",
+"UA: claude-web | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: bytespider | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: cohere-training-data-crawler | disallow /",
+"UA: ccbot | disallow /",
+"UA: diffbot | disallow /",
+"UA: duckassistbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: petalbot | disallow /",
+"UA: pangubot | disallow /"
+],
+"len": 1466,
+"hash": "9eaf93d6"
+},
+"t1": {
+"status": 200,
+"cap": "20251001013912"
+},
+"home": {
+"status": 200,
+"cap": "20261014000405",
+"metas": [
+"<meta name=\"robots\" content=\"max-snippet:-1, max-image-preview:large, max-video-preview:-1\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.audi.de",
+"t2": {
+"status": 200,
+"cap": "20260403080951",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 76,
+"hash": "f757ac12"
+},
+"t1": {
+"status": 200,
+"cap": "20250928130650",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 76,
+"hash": "f757ac12"
+},
+"home": {
+"status": 200,
+"cap": "20261013220026",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.berliner-kurier.de",
+"t2": {
+"status": 200,
+"cap": "20260501013312",
+"nGroups": 9,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"google-extended",
+"ccbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /"
+],
+"len": 862,
+"hash": "74c6bfc0"
+},
+"t1": {
+"status": 200,
+"cap": "20251001055922",
+"nGroups": 9,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"google-extended",
+"ccbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /"
+],
+"len": 927,
+"hash": "2ada438b"
+},
+"home": {
+"status": 200,
+"cap": "20261014000431",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.boerse.de",
+"t2": {
+"status": 200,
+"cap": "20260501080952",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 192,
+"hash": "70f90061"
+},
+"t1": {
+"status": 200,
+"cap": "20251020090556",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 192,
+"hash": "70f90061"
+},
+"home": {
+"status": 200,
+"cap": "20261015052801",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.bunte.de",
+"t2": {
+"status": 200,
+"cap": "20260501011904",
+"nGroups": 16,
+"aiFull": [
+"amazonbot",
+"bytespider",
+"ccbot",
+"claudebot",
+"facebookbot",
+"gptbot",
+"meta-externalagent",
+"petalbot",
+"timpibot"
+],
+"aiPartial": [],
+"aiAllow": [
+"chatgpt-user"
+],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: claudebot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | allow /",
+"UA: meta-externalagent | disallow /",
+"UA: petalbot | disallow /",
+"UA: timpibot | disallow /"
+],
+"len": 1145,
+"hash": "c27b38f6"
+},
+"t1": {
+"status": 200,
+"cap": "20251020090428",
+"nGroups": 4,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"ccbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: ccbot | disallow /"
+],
+"len": 177,
+"hash": "4dd37c1a"
+},
+"home": {
+"status": 200,
+"cap": "20261013235743",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.fanfiktion.de",
+"t2": {
+"status": 200,
+"cap": "20260501144039",
+"nGroups": 11,
+"aiFull": [
+"google-extended",
+"ccbot",
+"perplexitybot",
+"gptbot",
+"chatgpt-user",
+"anthropic-ai",
+"claude-web",
+"claudebot",
+"meta-externalagent",
+"amazonbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: perplexitybot | disallow /",
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claude-web | disallow /",
+"UA: claudebot | disallow /",
+"UA: meta-externalagent | disallow /",
+"UA: amazonbot | disallow /"
+],
+"len": 404,
+"hash": "b2249445"
+},
+"t1": {
+"status": 200,
+"cap": "20251001222729",
+"nGroups": 11,
+"aiFull": [
+"google-extended",
+"ccbot",
+"perplexitybot",
+"gptbot",
+"chatgpt-user",
+"anthropic-ai",
+"claude-web",
+"claudebot",
+"meta-externalagent",
+"amazonbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: perplexitybot | disallow /",
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claude-web | disallow /",
+"UA: claudebot | disallow /",
+"UA: meta-externalagent | disallow /",
+"UA: amazonbot | disallow /"
+],
+"len": 404,
+"hash": "b2249445"
+},
+"home": {
+"status": 200,
+"cap": "20260925132320",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.finanznachrichten.de",
+"t2": {
+"status": 200,
+"cap": "20260501001616",
+"nGroups": 7,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1050,
+"hash": "f50c997d"
+},
+"t1": {
+"status": 200,
+"cap": "20251020090708",
+"nGroups": 7,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1050,
+"hash": "f50c997d"
+},
+"home": {
+"status": 200,
+"cap": "20261013235231",
+"metas": [
+"<meta name=\"robots\" content=\"noodp,index,follow\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.flugrevue.de",
+"t2": {
+"status": 200,
+"cap": "20260501051723",
+"nGroups": 2,
+"aiFull": [
+"ai2bot",
+"omgili",
+"timpibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ai2bot, omgili, timpibot, blexbot, dotbot, mj12bot, barkrowler, optimizer | disallow /"
+],
+"len": 2697,
+"hash": "5e750693"
+},
+"t1": {
+"status": 200,
+"cap": "20251004072423",
+"nGroups": 2,
+"aiFull": [
+"ai2bot",
+"omgili",
+"timpibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ai2bot, omgili, timpibot, blexbot, dotbot, mj12bot, barkrowler, optimizer | disallow /"
+],
+"len": 2717,
+"hash": "705a2978"
+},
+"home": {
+"status": 200,
+"cap": "20261014035337",
+"metas": [
+"<meta name=\"robots\" content=\"max-image-preview:large\" data-next-head=\"\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.heise.de",
+"t2": {
+"status": 200,
+"cap": "20260428220913",
+"nGroups": 329,
+"aiFull": [
+"ai2bot",
+"amazonbot",
+"anthropic-ai",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"claude-web",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"facebookbot",
+"google-extended",
+"gptbot",
+"meta-externalagent",
+"mistralai-user",
+"omgili",
+"omgilibot",
+"pangubot",
+"perplexitybot",
+"petalbot",
+"timpibot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ai2bot | disallow /",
+"UA: amazonbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: claude-web | disallow /",
+"UA: claudebot | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: cohere-training-data-crawler | disallow /",
+"UA: diffbot | disallow /",
+"UA: duckassistbot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: google-extended | disallow /"
+],
+"len": 13615,
+"hash": "ff1034c3"
+},
+"t1": {
+"status": 200,
+"cap": "20251010111536",
+"nGroups": 12,
+"aiFull": [
+"amazonbot",
+"anthropic-ai",
+"applebot-extended",
+"claudebot",
+"claude-web",
+"ccbot",
+"facebookbot",
+"gptbot",
+"chatgpt-user",
+"google-extended"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: claudebot | disallow /",
+"UA: claude-web | disallow /",
+"UA: ccbot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: google-extended | disallow /"
+],
+"len": 1732,
+"hash": "8776d343"
+},
+"home": {
+"status": 200,
+"cap": "20261014000126",
+"metas": [
+"<meta name=\"robots\" content=\"all, max-image-preview:large\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.immowelt.de",
+"t2": {
+"status": 403,
+"cap": "20260402235029"
+},
+"t1": {
+"status": 200,
+"cap": "20251001184509",
+"nGroups": 4,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2263,
+"hash": "9cc3284"
+},
+"home": {
+"status": 403,
+"cap": "20261014021618",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.ladies-forum.de",
+"t2": {
+"status": 200,
+"cap": "20260510210451",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 80,
+"hash": "adc04852"
+},
+"t1": {
+"status": 200,
+"cap": "20251017151451",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 80,
+"hash": "adc04852"
+},
+"home": {
+"status": 200,
+"cap": "20261012065029",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.lidl.de",
+"t2": {
+"status": 200,
+"cap": "20260711115938",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 312,
+"hash": "b8e33033"
+},
+"t1": {
+"status": 200,
+"cap": "20251001053043",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 312,
+"hash": "b8e33033"
+},
+"home": {
+"status": 200,
+"cap": "20261014021940",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.model-kartei.de",
+"t2": {
+"status": 200,
+"cap": "20261010125302",
+"nGroups": 35,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1203,
+"hash": "87e3da62"
+},
+"t1": {
+"status": 200,
+"cap": "20251002220754",
+"nGroups": 35,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1203,
+"hash": "87e3da62"
+},
+"home": {
+"status": 200,
+"cap": "20261010125339",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.mydirtyhobby.de",
+"t2": {
+"status": 200,
+"cap": "20260501020928",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 124,
+"hash": "14106bd3"
+},
+"t1": {
+"status": 200,
+"cap": "20251018214507",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 124,
+"hash": "14106bd3"
+},
+"home": {
+"status": 200,
+"cap": "20261013235816",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.nn.de",
+"t2": {
+"status": 200,
+"cap": "20260514103207",
+"nGroups": 2,
+"aiFull": [
+"ai2bot",
+"ai2bot-dolma",
+"amazonbot",
+"anthropic-ai",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"chatgpt-user",
+"claude-web",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"google-extended",
+"gptbot",
+"imagesiftbot",
+"img2dataset",
+"meta-externalagent",
+"omgili",
+"pangubot",
+"perplexitybot",
+"timpibot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ai2bot, ai2bot-dolma, amazonbot, andibot, anthropic-ai, applebot-extended, bigsur.ai, bluechipbacklinks, brightbot 1.0, bytespider, ccbot, chatgpt"
+],
+"len": 1890,
+"hash": "be8d375a"
+},
+"t1": {
+"status": 200,
+"cap": "20251017222848",
+"nGroups": 2,
+"aiFull": [
+"ai2bot",
+"ai2bot-dolma",
+"amazonbot",
+"anthropic-ai",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"chatgpt-user",
+"claude-web",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"google-extended",
+"gptbot",
+"imagesiftbot",
+"img2dataset",
+"meta-externalagent",
+"omgili",
+"pangubot",
+"perplexitybot",
+"timpibot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ai2bot, ai2bot-dolma, amazonbot, andibot, anthropic-ai, applebot-extended, bigsur.ai, bluechipbacklinks, brightbot 1.0, bytespider, ccbot, chatgpt"
+],
+"len": 1731,
+"hash": "37cb1dcd"
+},
+"home": {
+"status": 200,
+"cap": "20261014000159",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.op-online.de",
+"t2": {
+"status": 200,
+"cap": "20260501012420",
+"nGroups": 7,
+"aiFull": [
+"amazonbot",
+"ai2bot-dolma",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"claudebot",
+"claude-web",
+"cohere-training-data-crawler",
+"diffbot",
+"facebookbot",
+"google-extended",
+"gptbot",
+"meta-externalagent",
+"omgili",
+"pangubot",
+"perplexitybot",
+"timpibot",
+"youbot",
+"img2dataset",
+"imagesiftbot",
+"anthropic-ai",
+"cohere-ai",
+"omgilibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot, alibababot, ai2bot-dolma, applebot-extended, bytespider, ccbot, chatglm-spider, claudebot, claude-web, cloudvertexbot, cohere-training-",
+"UA: aa, ahrefsbot, attracta, barkrowler, brightedge crawler, blexbot, caliberbot, caliperbot, claritybot, clearscopebot, cloudtrellis, cludo.com, coco",
+"UA: a360-search, activecomply, aihitbot, anderspinkbot, archivebot, automattic analytics crawler, awario, awariobot, awariosmartbot, bigupdatabot, bit",
+"UA: anthropic-ai, awariorssbot, awariosmartbot, baidu-yunguance, claude-web, cohere-ai, etaospider, omgilibot, opebot-v, peer39_crawler, peer39_crawle"
+],
+"len": 7036,
+"hash": "d715bf5f"
+},
+"t1": {
+"status": 200,
+"cap": "20251020091402",
+"nGroups": 9,
+"aiFull": [
+"gptbot",
+"ccbot",
+"amazonbot",
+"anthropic-ai",
+"applebot-extended",
+"bytespider",
+"chatgpt-user",
+"claudebot",
+"claude-web",
+"cohere-ai",
+"facebookbot",
+"google-extended",
+"imagesiftbot",
+"omgili",
+"omgilibot",
+"perplexitybot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | allow /ueber-uns/; disallow /",
+"UA: ccbot | allow /ueber-uns/; disallow /",
+"UA: amazonbot, anthropic-ai, applebot-extended, awariorssbot, awariosmartbot, bytespider, ccbot, chatgpt-user, claudebot, claude-web, cohere-ai, dataf"
+],
+"len": 1433,
+"hash": "bc755b97"
+},
+"home": {
+"status": 200,
+"cap": "20261013235815",
+"metas": [
+"<meta content=\"index,follow\" name=\"robots\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.otto.de",
+"t2": {
+"status": 200,
+"cap": "20261003080109",
+"nGroups": 3,
+"aiFull": [],
+"aiPartial": [
+"gptbot",
+"chatgpt-user",
+"oai-searchbot",
+"perplexitybot"
+],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot, chatgpt-user, oai-searchbot, perplexitybot, perplexity-user | disallow /kundenbewertungen/; disallow /gate/; disallow /onex/; disallow /cd"
+],
+"len": 2148,
+"hash": "f42cb67c"
+},
+"t1": {
+"status": 200,
+"cap": "20251001060143",
+"nGroups": 7,
+"aiFull": [],
+"aiPartial": [
+"gptbot",
+"chatgpt-user",
+"oai-searchbot",
+"perplexitybot"
+],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /kundenbewertungen/",
+"UA: chatgpt-user | disallow /kundenbewertungen/",
+"UA: oai-searchbot | disallow /kundenbewertungen/",
+"UA: perplexitybot | disallow /kundenbewertungen/"
+],
+"len": 366,
+"hash": "9b1c14a"
+},
+"home": {
+"status": 200,
+"cap": "20261014022534",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow,noodp,noydir\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.refurbed.de",
+"t2": {
+"status": 200,
+"cap": "20260505191446",
+"nGroups": 15,
+"aiFull": [
+"imagesiftbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: imagesiftbot | disallow /"
+],
+"len": 626,
+"hash": "1a644652"
+},
+"t1": {
+"status": 200,
+"cap": "20251003175843",
+"nGroups": 15,
+"aiFull": [
+"imagesiftbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: imagesiftbot | disallow /"
+],
+"len": 626,
+"hash": "1a644652"
+},
+"home": {
+"status": 200,
+"cap": "20260927182749",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "</assets/script/main-MZ622GGK.js>; rel=preload; as=script; type=\"application/javascript\"; crossorigin, </assets/font/readexpro-regular.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin, </assets/font/readexpro-semibold.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.ruhrnachrichten.de",
+"t2": {
+"status": 200,
+"cap": "20260518151044",
+"nGroups": 63,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"ccbot",
+"google-extended",
+"applebot-extended",
+"anthropic-ai",
+"claudebot",
+"omgilibot",
+"omgili",
+"facebookbot",
+"diffbot",
+"bytespider",
+"imagesiftbot",
+"perplexitybot",
+"ai2bot",
+"amazonbot",
+"claude-web",
+"cohere-training-data-crawler",
+"img2dataset",
+"meta-externalagent",
+"pangubot",
+"timpibot",
+"yandexadditional",
+"youbot",
+"cohere-ai"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: ccbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claudebot | disallow /",
+"UA: omgilibot | disallow /",
+"UA: omgili | disallow /",
+"UA: facebookbot | disallow /",
+"UA: diffbot | disallow /",
+"UA: bytespider | disallow /",
+"UA: imagesiftbot | disallow /",
+"UA: perplexitybot | disallow /"
+],
+"len": 3703,
+"hash": "c61687b7"
+},
+"t1": {
+"status": 200,
+"cap": "20251007144633",
+"nGroups": 18,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"ccbot",
+"google-extended",
+"applebot-extended",
+"anthropic-ai",
+"claudebot",
+"omgilibot",
+"omgili",
+"facebookbot",
+"diffbot",
+"bytespider",
+"imagesiftbot",
+"perplexitybot",
+"cohere-ai"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: ccbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claudebot | disallow /",
+"UA: omgilibot | disallow /",
+"UA: omgili | disallow /",
+"UA: facebookbot | disallow /",
+"UA: diffbot | disallow /",
+"UA: bytespider | disallow /",
+"UA: imagesiftbot | disallow /",
+"UA: perplexitybot | disallow /"
+],
+"len": 1891,
+"hash": "570a6b13"
+},
+"home": {
+"status": 200,
+"cap": "20261013235820",
+"metas": [
+"<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.spiegel.de",
+"t2": {
+"status": 200,
+"cap": "20261014092930",
+"nGroups": 111,
+"aiFull": [
+"oai-searchbot",
+"chatgpt-user",
+"claude-web",
+"gptbot",
+"anthropic-ai",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"meta-externalagent",
+"facebookbot",
+"applebot-extended",
+"mistralai-user",
+"ai2bot",
+"pangubot",
+"petalbot",
+"ccbot",
+"youbot",
+"omgili",
+"omgilibot",
+"bytespider",
+"imagesiftbot",
+"timpibot",
+"diffbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: oai-searchbot | allow /ausland/; allow /partnerschaft/; allow /gesundheit/; allow /familie/; allow /reise/; allow /psychologie/",
+"UA: chatgpt-user | allow /ausland/; allow /partnerschaft/; allow /gesundheit/; allow /familie/; allow /reise/; allow /psychologie/",
+"UA: claude-web | allow /ausland/; allow /partnerschaft/; allow /gesundheit/; allow /familie/; allow /reise/; allow /psychologie/",
+"UA: gptbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claudebot | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: cohere-training-data-crawler | disallow /",
+"UA: meta-externalagent | disallow /",
+"UA: facebookbot | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: mistralai-user | disallow /",
+"UA: ai2bot | disallow /",
+"UA: pangubot | disallow /"
+],
+"len": 6633,
+"hash": "51d6b2f1"
+},
+"t1": {
+"status": 200,
+"cap": "20251009104135",
+"nGroups": 38,
+"aiFull": [
+"oai-searchbot",
+"chatgpt-user",
+"cohere-ai",
+"cohere-training-data-crawler",
+"youbot",
+"gptbot",
+"applebot-extended",
+"ccbot",
+"omgili",
+"omgilibot",
+"bytespider",
+"imagesiftbot",
+"anthropic-ai",
+"claude-web",
+"claudebot",
+"timpibot",
+"meta-externalagent",
+"facebookbot",
+"diffbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: oai-searchbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: cohere-training-data-crawler | disallow /",
+"UA: youbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: omgili | disallow /",
+"UA: omgilibot | disallow /",
+"UA: bytespider | disallow /",
+"UA: imagesiftbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claude-web | disallow /"
+],
+"len": 2157,
+"hash": "7f43b5dc"
+},
+"home": {
+"status": 200,
+"cap": "20261013235823",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, noarchive, noodp\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.sport.de",
+"t2": {
+"status": 200,
+"cap": "20260501013454",
+"nGroups": 4,
+"aiFull": [
+"ccbot",
+"google-extended",
+"gptbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: aihitbot, blexbot, careerbot, ccbot, dotbot, google-extended, gptbot, grapeshot, icjobs, linkdexbot, magpie-crawler, megaindex, mj12bot, proximic,"
+],
+"len": 1557,
+"hash": "7f6b90ee"
+},
+"t1": {
+"status": 200,
+"cap": "20251018121315",
+"nGroups": 4,
+"aiFull": [
+"ccbot",
+"google-extended",
+"gptbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: aihitbot, blexbot, careerbot, ccbot, dotbot, google-extended, gptbot, grapeshot, icjobs, linkdexbot, magpie-crawler, megaindex, mj12bot, proximic,"
+],
+"len": 1557,
+"hash": "7f6b90ee"
+},
+"home": {
+"status": 200,
+"cap": "20261014000118",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\" >"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://thehalara.de",
+"t2": {
+"status": 200,
+"cap": "20261002022009",
+"nGroups": 7,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2954,
+"hash": "75804676"
+},
+"t1": {
+"status": 200,
+"cap": "20251001051810",
+"nGroups": 7,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2751,
+"hash": "b0150cd8"
+},
+"home": {
+"status": 200,
+"cap": "20261002021801",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.tvspielfilm.de",
+"t2": {
+"status": 200,
+"cap": "20260501012918",
+"nGroups": 15,
+"aiFull": [
+"amazonbot",
+"bytespider",
+"ccbot",
+"claudebot",
+"facebookbot",
+"gptbot",
+"meta-externalagent",
+"petalbot",
+"timpibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: claudebot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: meta-externalagent | disallow /",
+"UA: petalbot | disallow /",
+"UA: timpibot | disallow /"
+],
+"len": 1344,
+"hash": "f7176971"
+},
+"t1": {
+"status": 200,
+"cap": "20251001024123",
+"nGroups": 4,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"ccbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: ccbot | disallow /"
+],
+"len": 474,
+"hash": "8ea9bedd"
+},
+"home": {
+"status": 200,
+"cap": "20261013235945",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.unisportstore.de",
+"t2": {
+"status": 200,
+"cap": "20261012124522",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 473,
+"hash": "7543d233"
+},
+"t1": {
+"status": 200,
+"cap": "20250902014817",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 473,
+"hash": "7543d233"
+},
+"home": {
+"status": 200,
+"cap": "20261012124431",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.vinted.de",
+"t2": {
+"status": 200,
+"cap": "20261002182250",
+"nGroups": 3,
+"aiFull": [
+"gptbot",
+"claudebot",
+"google-extended",
+"amazonbot",
+"ccbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [
+"ai-train=no, search=yes, ai-input=yes",
+"ai-train=no, search=yes, ai-input=no"
+],
+"contentUsage": [
+"train-ai=n",
+"train-ai=n"
+],
+"aiLines": [
+"UA: gptbot, claudebot, google-extended, amazonbot, ccbot | disallow /"
+],
+"len": 3281,
+"hash": "f4055701"
+},
+"t1": {
+"status": 200,
+"cap": "20251022183641",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 178,
+"hash": "6bac6c73"
+},
+"home": {
+"status": 200,
+"cap": "20261014050244",
+"metas": [
+"<meta name=\"robots\" content=\"index\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "<https://marketplace-web-assets.vinted.com/_next/static/media/V_Inter_Medium_500-s.p.0l0azi-gy_5by.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://marketplace-web-assets.vinted.com/_next/static/media/V_Inter_Regular_375-s.p.2u8l6umz42xpr.woff2>; rel=preload; as=\"font\"; cr"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.welt.de",
+"t2": {
+"status": 200,
+"cap": "20261014093301",
+"nGroups": 3,
+"aiFull": [
+"ai2bot",
+"ai2bot-dolma",
+"amazonbot",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"imagesiftbot",
+"img2dataset",
+"mistralai-user",
+"omgili",
+"omgilibot",
+"pangubot",
+"perplexitybot",
+"petalbot",
+"timpibot",
+"yandexadditional",
+"yandexadditionalbot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ahrefsbot, ai2bot, ai2bot-dolma, aihitbot, amazonbot, andibot, applebot-extended, awario, baiduspider, bedrockbot, blexbot, brightbot 1.0, bytespi"
+],
+"len": 3501,
+"hash": "60c92301"
+},
+"t1": {
+"status": 200,
+"cap": "20251015192546",
+"nGroups": 4,
+"aiFull": [
+"anthropic-ai",
+"ai2bot",
+"ai2bot-dolma",
+"amazonbot",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"claude-web",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"facebookbot",
+"gemini-deep-research",
+"google-extended",
+"imagesiftbot",
+"img2dataset",
+"meta-externalagent",
+"mistralai-user",
+"omgili",
+"omgilibot",
+"pangubot",
+"perplexitybot",
+"petalbot",
+"timpibot",
+"yandexadditional",
+"yandexadditionalbot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: sogou spider, baiduspider, ahrefsbot, semrushbot-sa, flamingo_searchengine, anthropic-ai | disallow /",
+"UA: ai2bot, ai2bot-dolma, aihitbot, amazonbot, andibot, anthropic-ai, applebot-extended, awario, bedrockbot, brightbot 1.0, bytespider, ccbot, claude-"
+],
+"len": 3765,
+"hash": "a3001d5e"
+},
+"home": {
+"status": 200,
+"cap": "20261014000048",
+"metas": [
+"<meta name=\"robots\" content=\"index,follow,max-image-preview:large\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.wetteronline.de",
+"t2": {
+"status": 200,
+"cap": "20261002063458",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 58,
+"hash": "937e793f"
+},
+"t1": {
+"status": 200,
+"cap": "20251001214855",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 58,
+"hash": "937e793f"
+},
+"home": {
+"status": 202,
+"cap": "20261015043914",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "de",
+"o": "https://www.zooplus.de",
+"t2": {
+"status": 200,
+"cap": "20261003222137",
+"nGroups": 5,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 448,
+"hash": "1da11941"
+},
+"t1": {
+"status": 200,
+"cap": "20251026120139",
+"nGroups": 5,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 448,
+"hash": "1da11941"
+},
+"home": {
+"status": 200,
+"cap": "20261013233137",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "</_next/static/css/61c311caee17c5e2.css>; rel=preload; as=\"style\", </_next/static/css/6322dd23776abc56.css>; rel=preload; as=\"style\", </_next/static/css/f34f29144f8ec3a2.css>; rel=preload; as=\"style\", </_next/static/css/ebc57e60096562b2.css>; rel=preload; as=\"style\", </_next/static/css/4d2cd073348d4"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://actu.fr",
+"t2": {
+"status": 200,
+"cap": "20260501013703",
+"nGroups": 21,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"google-extended",
+"ccbot",
+"anthropic-ai",
+"claude-web",
+"claudebot",
+"applebot-extended",
+"amazonbot",
+"bytespider",
+"cohere-ai",
+"facebookbot",
+"mistralai-user",
+"meta-externalagent",
+"oai-searchbot",
+"perplexitybot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: chatgpt-user | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: google-extended | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: ccbot | disallow /",
+"UA: anthropic-ai | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: claude-web | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: claudebot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: applebot-extended | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: amazonbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: bytespider | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: cohere-ai | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: facebookbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: mistralai-user | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: meta-externalagent | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /"
+],
+"len": 4225,
+"hash": "60b5e5c6"
+},
+"t1": {
+"status": 200,
+"cap": "20251015233058",
+"nGroups": 20,
+"aiFull": [
+"gptbot",
+"chatgpt-user",
+"google-extended",
+"ccbot",
+"anthropic-ai",
+"claude-web",
+"claudebot",
+"applebot-extended",
+"amazonbot",
+"bytespider",
+"cohere-ai",
+"facebookbot",
+"meta-externalagent",
+"oai-searchbot",
+"perplexitybot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: gptbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: chatgpt-user | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: google-extended | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: ccbot | disallow /",
+"UA: anthropic-ai | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: claude-web | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: claudebot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: applebot-extended | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: amazonbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: bytespider | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: cohere-ai | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: facebookbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: meta-externalagent | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /",
+"UA: oai-searchbot | allow /infoconso; allow /publi-communique; allow /guide-achat; disallow /"
+],
+"len": 4051,
+"hash": "85a543f1"
+},
+"home": {
+"status": 200,
+"cap": "20261014000432",
+"metas": [
+"<meta name=\"tdm-reservation\" content=\"1\">",
+"<meta name=\"tdm-policy\" content=\"https://actu.fr/policies/policy.json\">",
+"<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">"
+],
+"tdmMeta": true,
+"noai": false,
+"tdmHeader": [
+"1"
+],
+"h": {
+"x-archive-orig-link": "<https://actu.fr/static/themes/actu_v2/dist/fonts/inter/Inter-Regular.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin,<https://actu.fr/static/themes/actu_v2/dist/fonts/source-serif/source-serif-pro-v7-latin-regular.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin,<https://ac",
+"x-archive-orig-tdm-reservation": "1",
+"x-archive-orig-tdm-tdm-policy": "https://actu.fr/policies/policy.json"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://wwws.airfrance.fr",
+"t2": {
+"status": 200,
+"cap": "20260501021139",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1988,
+"hash": "68c44aee"
+},
+"t1": {
+"status": 200,
+"cap": "20251001131748",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1488,
+"hash": "3e8332f6"
+},
+"home": {
+"status": 200,
+"cap": "20261010194759",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "</assets/css/af.bdabf94f2cc245c24832149d.css>; rel=\"preload\"; as=\"style\", </assets/cookie-banner-es/cookie-banner.js>; rel=\"preload\"; as=\"script\", <https://www-fr.static-af.com>; rel=\"preconnect\", <https://www-fr.static-af.com/i18n/index.json>; rel=\"preload\"; as=\"fetch\"; crossorigin=\"anonymous\", <ht",
+"x-archive-orig-x-robots-tag": "all"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.dna.fr",
+"t2": {
+"status": 200,
+"cap": "20260820070828",
+"nGroups": 10,
+"aiFull": [
+"amazonbot",
+"anthropic-ai",
+"bytespider",
+"ccbot",
+"chatgpt-user",
+"claude-web",
+"google-extended",
+"gptbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/",
+"UA: anthropic-ai | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: chatgpt-user | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/",
+"UA: claude-web | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/",
+"UA: google-extended | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/",
+"UA: gptbot | disallow /; allow /paroles-de-partenaires/; allow /comparateur-telecom/"
+],
+"len": 2728,
+"hash": "b33f19a6"
+},
+"t1": {
+"status": 200,
+"cap": "20251020101903",
+"nGroups": 10,
+"aiFull": [
+"amazonbot",
+"anthropic-ai",
+"bytespider",
+"ccbot",
+"chatgpt-user",
+"claude-web",
+"google-extended",
+"gptbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: bytespider | disallow /",
+"UA: ccbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: claude-web | disallow /",
+"UA: google-extended | disallow /",
+"UA: gptbot | disallow /"
+],
+"len": 2171,
+"hash": "eebdd233"
+},
+"home": {
+"status": 200,
+"cap": "20261013235252",
+"metas": [
+"<meta name=\"robots\" content=\"max-snippet:-1, max-image-preview:large, max-video-preview:-1\" >"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [
+"1"
+],
+"h": {
+"x-archive-orig-tdm-policy": "https://www.dna.fr/tdm-policy/tdm-policy.json",
+"x-archive-orig-tdm-reservation": "1"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://espace-client.edf.fr",
+"t2": {
+"status": 404,
+"cap": "20241223042219"
+},
+"t1": {
+"status": 404,
+"cap": "20241223042219"
+},
+"home": {
+"status": 404,
+"cap": "20260615234043",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.equidia.fr",
+"t2": {
+"status": 200,
+"cap": "20261001221818",
+"nGroups": 29,
+"aiFull": [
+"ccbot",
+"gptbot",
+"google-extended",
+"claudebot",
+"anthropic-ai",
+"bytespider",
+"chatgpt-user",
+"facebookbot",
+"omgilibot",
+"omgili",
+"applebot-extended",
+"cohere-ai",
+"diffbot",
+"meta-externalagent",
+"amazonbot",
+"oai-searchbot",
+"timpibot",
+"ai2bot",
+"pangubot",
+"cohere-training-data-crawler"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ccbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: claudebot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: bytespider | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: facebookbot | disallow /",
+"UA: omgilibot | disallow /",
+"UA: omgili | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: diffbot | disallow /",
+"UA: meta-externalagent | disallow /"
+],
+"len": 2254,
+"hash": "13cadb1e"
+},
+"t1": {
+"status": 200,
+"cap": "20251001061457",
+"nGroups": 11,
+"aiFull": [
+"chatgpt-user",
+"cohere-ai",
+"anthropic-ai",
+"ccbot",
+"facebookbot",
+"google-extended",
+"gptbot",
+"omgilibot",
+"omgili",
+"oai-searchbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: chatgpt-user | disallow /",
+"UA: cohere-ai | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: ccbot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: gptbot | disallow /",
+"UA: omgilibot | disallow /",
+"UA: omgili | disallow /",
+"UA: oai-searchbot | disallow /"
+],
+"len": 998,
+"hash": "6efb3121"
+},
+"home": {
+"status": 200,
+"cap": "20261014023133",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.evozen.fr",
+"t2": {
+"status": 200,
+"cap": "20261010232517",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 64,
+"hash": "f6d37fdd"
+},
+"t1": {
+"status": 200,
+"cap": "20251016131429",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 64,
+"hash": "f6d37fdd"
+},
+"home": {
+"status": 200,
+"cap": "20261010232208",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://ovale2.ffr.fr",
+"t2": {
+"status": 404,
+"cap": "20230703022322"
+},
+"t1": {
+"status": 404,
+"cap": "20230703022322"
+},
+"home": {
+"status": 200,
+"cap": "20260610204412",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.free.fr",
+"t2": {
+"status": 200,
+"cap": "20260425231526",
+"nGroups": 15,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1051,
+"hash": "465c07d7"
+},
+"t1": {
+"status": 200,
+"cap": "20251011172747",
+"nGroups": 15,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1051,
+"hash": "465c07d7"
+},
+"home": {
+"status": 200,
+"cap": "20261014005744",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-link": "</_next/static/media/Iliad_Bold-s.p.204suaxcy44rw.woff>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff\", </_next/static/media/Iliad_Light-s.p.03ij9a13bvwcu.woff>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff\", </_next/static/media/Iliad_Regular-s.p.2yinj3hxib96t.woff>; rel=prelo"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.ient.fr",
+"t2": {
+"status": 200,
+"cap": "20260112085554",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 25,
+"hash": "5ab2718"
+},
+"t1": {
+"status": 200,
+"cap": "20250915160534",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": true,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 26,
+"hash": "33e1857"
+},
+"home": {
+"status": 200,
+"cap": "20260223153258",
+"metas": [
+"<meta name=\"Robots\" content=\"nofollow,noindex\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.intersport.fr",
+"t2": {
+"status": 403,
+"cap": "20260330060601"
+},
+"t1": {
+"status": 403,
+"cap": "20250927000921"
+},
+"home": {
+"status": 503,
+"cap": "20260929144000",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.joueclub.fr",
+"t2": {
+"status": 200,
+"cap": "20260505101849",
+"nGroups": 3,
+"aiFull": [
+"anthropic-ai"
+],
+"aiPartial": [],
+"aiAllow": [
+"claude-web",
+"claudebot"
+],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: anthropic-ai | disallow /",
+"UA: claude-web, claudebot | "
+],
+"len": 729,
+"hash": "8dc7b34c"
+},
+"t1": {
+"status": 200,
+"cap": "20251008155639",
+"nGroups": 3,
+"aiFull": [
+"anthropic-ai"
+],
+"aiPartial": [],
+"aiAllow": [
+"claude-web",
+"claudebot"
+],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: anthropic-ai | disallow /",
+"UA: claude-web, claudebot | "
+],
+"len": 729,
+"hash": "8dc7b34c"
+},
+"home": {
+"status": 200,
+"cap": "20261002061941",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://lecoinporno.fr",
+"t2": {
+"status": 200,
+"cap": "20260504185153",
+"nGroups": 0,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1248,
+"hash": "ee6df0c0"
+},
+"t1": {
+"status": 200,
+"cap": "20251004143812",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 172,
+"hash": "b20526a2"
+},
+"home": {
+"status": 200,
+"cap": "20261006000042",
+"metas": [
+"<meta name=\"robots\" content=\"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.lejdd.fr",
+"t2": {
+"status": 200,
+"cap": "20261001141800",
+"nGroups": 10,
+"aiFull": [
+"chatgpt-user",
+"gptbot",
+"google-extended",
+"ccbot",
+"amazonbot",
+"facebookbot",
+"anthropic-ai",
+"claude-web",
+"cohere-ai"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: chatgpt-user | disallow /",
+"UA: gptbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: amazonbot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claude-web | disallow /",
+"UA: cohere-ai | disallow /"
+],
+"len": 572,
+"hash": "5f3d89df"
+},
+"t1": {
+"status": 200,
+"cap": "20251001172349",
+"nGroups": 10,
+"aiFull": [
+"chatgpt-user",
+"gptbot",
+"google-extended",
+"ccbot",
+"amazonbot",
+"facebookbot",
+"anthropic-ai",
+"claude-web",
+"cohere-ai"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: chatgpt-user | disallow /",
+"UA: gptbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: amazonbot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: claude-web | disallow /",
+"UA: cohere-ai | disallow /"
+],
+"len": 560,
+"hash": "835a8553"
+},
+"home": {
+"status": 200,
+"cap": "20261013235319",
+"metas": [
+"<meta name=\"robots\"  content=\"index,follow,max-snippet:-1,max-image-preview:large\" >"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.letribunaldunet.fr",
+"t2": {
+"status": 200,
+"cap": "20260501054453",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 252,
+"hash": "fd1a74d9"
+},
+"t1": {
+"status": 200,
+"cap": "20251009182617",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 252,
+"hash": "fd1a74d9"
+},
+"home": {
+"status": 200,
+"cap": "20261013235324",
+"metas": [
+"<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.matmut.fr",
+"t2": {
+"status": 200,
+"cap": "20261005162111",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 3656,
+"hash": "20ea6782"
+},
+"t1": {
+"status": 200,
+"cap": "20251007031149",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 778,
+"hash": "1b6ad599"
+},
+"home": {
+"status": 200,
+"cap": "20261011120740",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.mediapart.fr",
+"t2": {
+"status": 200,
+"cap": "20261014092749",
+"nGroups": 12,
+"aiFull": [
+"amazonbot",
+"applebot-extended",
+"ccbot",
+"claudebot",
+"facebookbot",
+"google-extended",
+"gptbot",
+"meta-externalagent",
+"omgili",
+"omgilibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot | disallow /",
+"UA: applebot-extended | disallow /",
+"UA: ccbot | disallow /",
+"UA: claudebot | disallow /",
+"UA: facebookbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: gptbot | disallow /",
+"UA: meta-externalagent | disallow /",
+"UA: omgili | disallow /",
+"UA: omgilibot | disallow /"
+],
+"len": 14163,
+"hash": "c699fef7"
+},
+"t1": {
+"status": 200,
+"cap": "20251010025434",
+"nGroups": 9,
+"aiFull": [
+"ccbot",
+"chatgpt-user",
+"facebookbot",
+"google-extended",
+"gptbot",
+"omgili",
+"omgilibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ccbot | disallow /",
+"UA: chatgpt-user | disallow /",
+"UA: facebookbot | disallow /",
+"UA: google-extended | disallow /",
+"UA: gptbot | disallow /",
+"UA: omgili | disallow /",
+"UA: omgilibot | disallow /"
+],
+"len": 1542,
+"hash": "bc555dbc"
+},
+"home": {
+"status": 200,
+"cap": "20261014000258",
+"metas": [
+"<meta name=\"robots\" content=\"max-snippet:-1,max-video-preview:5,max-image-preview:large,noarchive\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://mobi.meetic.fr",
+"t2": {
+"status": 200,
+"cap": "20260217035828",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1136,
+"hash": "b41d1d8e"
+},
+"t1": {
+"status": 200,
+"cap": "20260217035828",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1136,
+"hash": "b41d1d8e"
+},
+"home": {
+"status": 200,
+"cap": "20260217035728",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://marine.meteoconsult.fr",
+"t2": {
+"status": 200,
+"cap": "20260505164827",
+"nGroups": 4,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [
+"cohere-ai",
+"ai2bot",
+"ai2bot-dolma",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"img2dataset",
+"timpibot",
+"bytespider",
+"ccbot"
+],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ahrefsbot, semrushbot, semrushbot-ocob, sprinklr, statista, alvinetspider, cohere-ai, naverbot, newsnow, speedy, addsearchbot, ai2bot, ai2bot-dolm"
+],
+"len": 3586,
+"hash": "187fd62c"
+},
+"t1": {
+"status": 200,
+"cap": "20251007024659",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 235,
+"hash": "2e4d0aaf"
+},
+"home": {
+"status": 200,
+"cap": "20260824215441",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://cas.mon-ent-occitanie.fr",
+"t2": {
+"status": 200,
+"cap": "20241209193606",
+"html": true
+},
+"t1": {
+"status": 200,
+"cap": "20241209193606",
+"html": true
+},
+"home": {
+"status": 200,
+"cap": "20260503101740",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.monbureaunumerique.fr",
+"t2": {
+"status": 200,
+"cap": "20251027164811",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 29,
+"hash": "e1efc5b4"
+},
+"t1": {
+"status": 200,
+"cap": "20251027164811",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 29,
+"hash": "e1efc5b4"
+},
+"home": {
+"status": 503,
+"cap": "20260302083157",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.okaidi.fr",
+"t2": {
+"status": 200,
+"cap": "20260408181742",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2920,
+"hash": "a24b11c2"
+},
+"t1": {
+"status": 200,
+"cap": "20251104041629",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2920,
+"hash": "a24b11c2"
+},
+"home": {
+"status": 200,
+"cap": "20261015071944",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.pagesjaunes.fr",
+"t2": {
+"status": 200,
+"cap": "20260503053631",
+"nGroups": 3,
+"aiFull": [
+"ccbot",
+"amazonbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: mj12bot, ahrefsbot, semrushbot, dotbot, ccbot, amazonbot | disallow /"
+],
+"len": 2837,
+"hash": "73441e12"
+},
+"t1": {
+"status": 200,
+"cap": "20250924054524",
+"nGroups": 2,
+"aiFull": [
+"ccbot",
+"amazonbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: mj12bot, ahrefsbot, semrushbot, dotbot, ccbot, amazonbot | disallow /"
+],
+"len": 2728,
+"hash": "22ecc60e"
+},
+"home": {
+"status": 403,
+"cap": "20261015034646",
+"metas": [
+"<meta name=\"robots\" content=\"noindex,nofollow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.sfr.fr",
+"t2": {
+"status": 200,
+"cap": "20260921003740",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2385,
+"hash": "ed696c"
+},
+"t1": {
+"status": 200,
+"cap": "20251022105037",
+"nGroups": 2,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 2319,
+"hash": "e6cb48e5"
+},
+"home": {
+"status": 200,
+"cap": "20261013213713",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.tecnomat.fr",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 200,
+"cap": "20260711083516",
+"metas": [
+"<meta name=\"robots\" content=\"max-image-preview:large\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.transfermarkt.fr",
+"t2": {
+"status": 403,
+"cap": "20260428151104"
+},
+"t1": {
+"status": 200,
+"cap": "20251017081009",
+"nGroups": 12,
+"aiFull": [
+"ccbot",
+"gptbot",
+"chatgpt-user",
+"claudebot",
+"perplexitybot",
+"anthropic-ai",
+"omgilibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: ccbot | disallow /",
+"UA: gptbot | disallow /",
+"UA: chatgpt-user | disallow /; disallow /",
+"UA: claudebot | disallow /",
+"UA: perplexitybot | disallow /",
+"UA: anthropic-ai | disallow /",
+"UA: omgilibot | disallow /",
+"UA: omgilibot | disallow /"
+],
+"len": 487,
+"hash": "1fd125c2"
+},
+"home": {
+"status": 200,
+"cap": "20260923041114",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://moodle2026.u-pariscite.fr",
+"t2": {
+"status": 404,
+"cap": "20261014000000"
+},
+"t1": {
+"status": 404,
+"cap": "20251014000000"
+},
+"home": {
+"status": 200,
+"cap": "20261001092049",
+"metas": [
+"<meta name=\"robots\" content=\"noindex\" />",
+"<meta name=\"robots\" content=\"noindex\" />",
+"<meta name=\"robots\" content=\"noindex\" />",
+"<meta name=\"robots\" content=\"noindex\" />",
+"<meta name=\"robots\" content=\"noindex\" />"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {
+"x-archive-orig-x-robots-tag": "none"
+}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.ugc.fr",
+"t2": {
+"status": 404,
+"cap": "20260501090755"
+},
+"t1": {
+"status": 404,
+"cap": "20251017231719"
+},
+"home": {
+"status": 200,
+"cap": "20261013234424",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.vogue.fr",
+"t2": {
+"status": 200,
+"cap": "20260926020840",
+"nGroups": 3,
+"aiFull": [
+"amazonbot",
+"applebot-extended",
+"bytespider",
+"ccbot",
+"claudebot",
+"cohere-ai",
+"cohere-training-data-crawler",
+"diffbot",
+"duckassistbot",
+"google-extended",
+"meta-externalagent",
+"mistralai-user",
+"pangubot",
+"perplexitybot",
+"petalbot",
+"timpibot",
+"youbot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: amazonbot, applebot-extended, archive.org_bot, bravebot, brightbot 1.0, bytespider, ccbot, claude-searchbot, claude-user, claudebot, cohere-ai, co"
+],
+"len": 2076,
+"hash": "d3489b7f"
+},
+"t1": {
+"status": 200,
+"cap": "20250926233143",
+"nGroups": 3,
+"aiFull": [
+"google-extended",
+"applebot-extended",
+"amazonbot",
+"meta-externalagent",
+"claudebot",
+"perplexitybot",
+"cohere-training-data-crawler",
+"cohere-ai",
+"ccbot",
+"pangubot",
+"petalbot",
+"bytespider",
+"diffbot",
+"duckassistbot",
+"mistralai-user",
+"timpibot"
+],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [
+"UA: google-extended, google-cloudvertexbot, googleother, applebot-extended, amazonbot, meta-webindexer, meta-externalagent, meta-externalfetcher, clau"
+],
+"len": 1735,
+"hash": "721e332d"
+},
+"home": {
+"status": 200,
+"cap": "20261014000152",
+"metas": [
+"<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:300, max-video-preview:30\"/>"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.winamax.fr",
+"t2": {
+"status": 200,
+"cap": "20261002194133",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 701,
+"hash": "b99ba13b"
+},
+"t1": {
+"status": 200,
+"cap": "20251011200423",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": false,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 22,
+"hash": "64e97a6c"
+},
+"home": {
+"status": 200,
+"cap": "20261012140223",
+"metas": [],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+},
+{
+"c": "fr",
+"o": "https://www.yves-rocher.fr",
+"t2": {
+"status": 200,
+"cap": "20261010060037",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1363,
+"hash": "a5d29da7"
+},
+"t1": {
+"status": 200,
+"cap": "20251001031705",
+"nGroups": 1,
+"aiFull": [],
+"aiPartial": [],
+"aiAllow": [],
+"starFull": false,
+"starAny": true,
+"contentSignal": [],
+"contentUsage": [],
+"aiLines": [],
+"len": 1354,
+"hash": "df022ca5"
+},
+"home": {
+"status": 200,
+"cap": "20261010055954",
+"metas": [
+"<meta name=\"robots\"\n          content=\"index, follow\">"
+],
+"tdmMeta": false,
+"noai": false,
+"tdmHeader": [],
+"h": {}
+},
+"td": {
+"caps": []
+}
+}
+]

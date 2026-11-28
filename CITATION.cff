@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+message: If you use these data or this code, please cite the dataset and the article.
+type: dataset
+title: 'Copyright compliance as a control problem in AI training-data pipelines: coding data, pilot data, extended
+  data and analysis code'
+authors:
+- family-names: Omarova
+  given-names: Aiman B.
+  affiliation: School of Law and Public Administration, Narxoz University, Almaty, 050035, Kazakhstan
+  email: aiman.omarova@narxoz.kz
+  orcid: https://orcid.org/0000-0002-2544-0788
+- family-names: Malikova
+  given-names: Sholpan B.
+  affiliation: School of Law and Public Administration, Narxoz University, Almaty, 050035, Kazakhstan
+  email: sholpan.malikova@narxoz.kz
+  orcid: https://orcid.org/0000-0002-8762-7062
+- family-names: Nurahmetova
+  given-names: Gulmira Galievna
+  affiliation: Al-Farabi Kazakh National University, Almaty, Kazakhstan
+  email: Nurahmetova.74@mail.ru
+  orcid: https://orcid.org/0000-0001-7554-6268
+- family-names: Tursynkulova
+  given-names: Dinara
+  affiliation: Faculty of Law, Al-Farabi Kazakh National University, 71 Al-Farabi Ave., Almaty, 050040, Kazakhstan
+  email: Dynara.Tursynkulova@kaznu.kz
+  orcid: https://orcid.org/0000-0003-4768-2048
+- family-names: Abdirazak
+  given-names: Beknur Yerzhanuly
+  affiliation: School of Law and Public Administration, Narxoz University, Almaty, 050035, Kazakhstan; Graduate
+    School of Data Science, Seoul National University, Seoul, Republic of Korea
+  email: bekaabdrazak5@gmail.com
+  orcid: https://orcid.org/0009-0006-4869-3493
+version: 1.0.0
+license:
+- CC-BY-4.0
+- MIT
+keywords:
+- AI training data
+- copyright
+- text and data mining
+- rights reservation
+- data provenance
+- compliance by design
+- EU AI Act
+- Kazakhstan
+abstract: 'Underlying data, extended data and analysis code of a comparative study of the copyright conditions that
+  gate AI training-data pipelines in Kazakhstan and the European Union: 127 coded legal statements, twelve scenarios
+  with 30 components, a log of conflicting readings, an archival pilot of machine-readable training reservations
+  at 120 popular websites, an executable decision table with its tests and DMN export, a hazard analysis, a traceability
+  matrix and a walkthrough of the documentation of an open corpus.'
+preferred-citation:
+  type: article
+  title: 'Copyright compliance as a control problem in AI training-data pipelines: a rights-to-controls architecture
+    for Kazakhstan and the European Union'
+  authors:
+  - family-names: Omarova
+    given-names: Aiman B.
+    orcid: https://orcid.org/0000-0002-2544-0788
+  - family-names: Malikova
+    given-names: Sholpan B.
+    orcid: https://orcid.org/0000-0002-8762-7062
+  - family-names: Nurahmetova
+    given-names: Gulmira Galievna
+    orcid: https://orcid.org/0000-0001-7554-6268
+  - family-names: Tursynkulova
+    given-names: Dinara
+    orcid: https://orcid.org/0000-0003-4768-2048
+  - family-names: Abdirazak
+    given-names: Beknur Yerzhanuly
+    orcid: https://orcid.org/0009-0006-4869-3493
+  journal: F1000Research
+  year: 2026
+  status: submitted

@@ -1,0 +1,242 @@
+{
+ "S1-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S1-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S1-c2-KZ": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S1-c2-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S2-c1-KZ": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S2-c1-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S2-c2-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S2-c2-EU": {
+  "outcome": "C",
+  "cond": "f"
+ },
+ "S3-c1-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S3-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S3-c2-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S3-c2-EU": {
+  "outcome": "C",
+  "cond": "f"
+ },
+ "S4-c1-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S4-c1-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S4-c2-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S4-c2-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S4-c3-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S4-c3-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S5-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c2-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c2-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c3-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c3-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c4-KZ": {
+  "outcome": "U",
+  "cond": "\u2014"
+ },
+ "S5-c4-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c5-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S5-c5-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S6-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S6-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S6-c2-KZ": {
+  "outcome": "U",
+  "cond": "\u2014"
+ },
+ "S6-c2-EU": {
+  "outcome": "U",
+  "cond": "\u2014"
+ },
+ "S7-c1-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S7-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S7-c2-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S7-c2-EU": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S8-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S8-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S8-c2-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S8-c2-EU": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S8-c3-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S8-c3-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S9-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S9-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S9-c2-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S9-c2-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S9-c3-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S9-c3-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S10-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S10-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S10-c2-KZ": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S10-c2-EU": {
+  "outcome": "C",
+  "cond": "f, i"
+ },
+ "S11-c1-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S11-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S12-c1-KZ": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S12-c1-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S12-c2-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S12-c2-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ },
+ "S12-c3-KZ": {
+  "outcome": "C",
+  "cond": "i"
+ },
+ "S12-c3-EU": {
+  "outcome": "D",
+  "cond": "\u2014"
+ }
+}

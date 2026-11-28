@@ -1,0 +1,1942 @@
+{
+ "source": "Kandpal et al., The Common Pile v0.1 (2025): Appendix B, Tables 5-7",
+ "summary": {
+  "sources": 30,
+  "size_gb": 1841.6,
+  "licence_basis": {
+   "sources": 21,
+   "size_gb": 919.0,
+   "share": 49.9
+  },
+  "statutory_basis": {
+   "sources": 9,
+   "size_gb": 922.6,
+   "share": 50.1,
+   "us_public_domain": {
+    "sources": 8,
+    "size_gb": 917.3,
+    "share": 49.8
+   },
+   "us_public_domain_by_kind": {
+    "patent documents": {
+     "sources": 1,
+     "size_gb": 661.1,
+     "share_of_us_public_domain": 72.1,
+     "share": 35.9
+    },
+    "court decisions": {
+     "sources": 1,
+     "size_gb": 77.5,
+     "share_of_us_public_domain": 8.4,
+     "share": 4.2
+    },
+    "documents of US federal bodies": {
+     "sources": 2,
+     "size_gb": 41.2,
+     "share_of_us_public_domain": 4.5,
+     "share": 2.2
+    },
+    "books and heritage collections": {
+     "sources": 4,
+     "size_gb": 137.5,
+     "share_of_us_public_domain": 15.0,
+     "share": 7.5
+    },
+    "official and government documents": {
+     "sources": 4,
+     "size_gb": 779.8,
+     "share_of_us_public_domain": 85.0,
+     "share": 42.3
+    }
+   },
+   "largest": "USPTO"
+  },
+  "licence_with_weak_licensor_evidence": {
+   "sources": [
+    "Wikiteam",
+    "Stack V2",
+    "CC Common Crawl",
+    "News"
+   ],
+   "size_gb": 331.9,
+   "share": 18.0
+  },
+  "pii_redaction": {
+   "Y": 22,
+   "N": 7,
+   "not_stated": 1
+  },
+  "decisions": {
+   "ALLOW CONDITIONALLY": 90
+  },
+  "every_decision_allow_conditionally": true,
+  "decisions_under_the_coded_law_alone": {
+   "ALLOW CONDITIONALLY": 4,
+   "HOLD": 86
+  },
+  "signal_snapshots_recorded": 0,
+  "observability": {
+   "licence basis": {
+    "2 of 5 recorded, 2 in part": 4,
+    "1 of 5 recorded, 2 in part": 16,
+    "1 of 5 recorded, 1 in part": 1
+   },
+   "statutory basis": {
+    "3 of 14 recorded, 2 in part": 9
+   }
+  },
+  "recorded_rule": {
+   "1": [
+    "in part",
+    "unauthorised content addressed only by checks against licence laundering at some sources"
+   ],
+   "2": [
+    "yes",
+    "collection route documented for every source"
+   ],
+   "3": [
+    "per source",
+    "the terms of the host are recorded only where the licence comes from them"
+   ],
+   "4": [
+    "yes",
+    "origin of the documents documented for every source"
+   ],
+   "5": [
+    "yes",
+    "licence or other basis documented for every source"
+   ],
+   "6": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "7": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "8": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "9": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "10": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "11": [
+    "no",
+    "no snapshot of reservation signals at collection"
+   ],
+   "12": [
+    "no",
+    "notices printed in scanned works not recorded"
+   ],
+   "13": [
+    "per source",
+    "redaction of contact data (e-mail addresses, phone numbers, IP addresses) stated, or not, for each source; other personal data are not addressed"
+   ],
+   "14": [
+    "no",
+    "reservations set by persons outside the licence not recorded"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "source": "ArXiv Abstracts",
+   "domain": "Scientific and scholarly",
+   "size_gb": 2.4,
+   "basis_documented": "metadata distributed under CC0 by arXiv policy",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "platform terms",
+   "pii_redaction": "Y",
+   "collection": "API (OAI-PMH)",
+   "conditions": [
+    13
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 13, basis row 15",
+    "KZF": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [],
+    "KZF": [
+     "CR11"
+    ],
+    "KZL": [
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    3,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "ArXiv Papers",
+   "domain": "Scientific and scholarly",
+   "size_gb": 19.5,
+   "basis_documented": "CC BY, CC BY-SA or CC0 chosen by the authors at upload",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "peS2o",
+   "domain": "Scientific and scholarly",
+   "size_gb": 182.6,
+   "basis_documented": "CC BY, CC BY-SA, CC0 or public-domain label in Semantic Scholar metadata",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "publisher metadata",
+   "pii_redaction": "Y",
+   "collection": "API and dataset",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "PubMed",
+   "domain": "Scientific and scholarly",
+   "size_gb": 147.1,
+   "basis_documented": "CC BY, CC BY-SA or CC0 designated by the journal",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "publisher metadata",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "StackExchange",
+   "domain": "Online forums",
+   "size_gb": 89.7,
+   "basis_documented": "CC BY-SA under the terms of the platform",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "platform terms",
+   "pii_redaction": "Y",
+   "collection": "community dumps",
+   "conditions": [
+    13
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 13, basis row 15",
+    "KZF": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [],
+    "KZF": [
+     "CR11"
+    ],
+    "KZL": [
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    3,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "GitHub Archive",
+   "domain": "Online forums",
+   "size_gb": 40.4,
+   "basis_documented": "licence of the repository (Blue Oak Council approved), inherited by issues and comments under the terms of the platform",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "platform terms",
+   "pii_redaction": "Y",
+   "collection": "public dataset",
+   "conditions": [
+    13
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 13, basis row 15",
+    "KZF": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [],
+    "KZF": [
+     "CR11"
+    ],
+    "KZL": [
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    3,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Ubuntu IRC",
+   "domain": "Online forums",
+   "size_gb": 5.3,
+   "basis_documented": "logs archived and released into the public domain by the host",
+   "category": "host dedication",
+   "kind": null,
+   "licensor_evidence": "host, not the participants",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "USGPO",
+   "domain": "Government and legal",
+   "size_gb": 36.1,
+   "basis_documented": "United States federal government works",
+   "category": "US public domain",
+   "kind": "documents of US federal bodies",
+   "licensor_evidence": "—",
+   "pii_redaction": "N",
+   "collection": "API",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "USPTO",
+   "domain": "Government and legal",
+   "size_gb": 661.1,
+   "basis_documented": "patent documents released into the public domain as US government works",
+   "category": "US public domain",
+   "kind": "patent documents",
+   "licensor_evidence": "—",
+   "pii_redaction": "Y",
+   "collection": "public dataset",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Caselaw Access Project and Court Listener",
+   "domain": "Government and legal",
+   "size_gb": 77.5,
+   "basis_documented": "US court decisions in the public domain",
+   "category": "US public domain",
+   "kind": "court decisions",
+   "licensor_evidence": "—",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "UK Hansard",
+   "domain": "Government and legal",
+   "size_gb": 9.6,
+   "basis_documented": "Open Parliament Licence",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Regulations.gov",
+   "domain": "Government and legal",
+   "size_gb": 5.1,
+   "basis_documented": "documents published by US federal agencies",
+   "category": "US public domain",
+   "kind": "documents of US federal bodies",
+   "licensor_evidence": "—",
+   "pii_redaction": "Y",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Data Provenance Initiative",
+   "domain": "Curated task data",
+   "size_gb": 3.4,
+   "basis_documented": "datasets audited as openly licensed and drawn from public-domain sources",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "audited",
+   "pii_redaction": "N",
+   "collection": "public datasets",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Biodiversity Heritage Library",
+   "domain": "Public-domain books",
+   "size_gb": 35.5,
+   "basis_documented": "public-domain items selected by licence metadata",
+   "category": "US public domain",
+   "kind": "books and heritage collections",
+   "licensor_evidence": "—",
+   "pii_redaction": "N",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Pre-1929 Books",
+   "domain": "Public-domain books",
+   "size_gb": 46.3,
+   "basis_documented": "books published in the United States before 1929",
+   "category": "US public domain",
+   "kind": "books and heritage collections",
+   "licensor_evidence": "—",
+   "pii_redaction": "N",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Library of Congress",
+   "domain": "Public-domain books",
+   "size_gb": 35.6,
+   "basis_documented": "public-domain collection \"Selected Digitized Books\"",
+   "category": "US public domain",
+   "kind": "books and heritage collections",
+   "licensor_evidence": "—",
+   "pii_redaction": "N",
+   "collection": "API",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Project Gutenberg",
+   "domain": "Public-domain books",
+   "size_gb": 20.1,
+   "basis_documented": "books marked public domain in the catalogue, and books over 100 years old",
+   "category": "US public domain",
+   "kind": "books and heritage collections",
+   "licensor_evidence": "—",
+   "pii_redaction": "N",
+   "collection": "bulk download",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR3, CR4a; register: CR3, CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 18 (CR1, CR4a, CR4c, CR11; register: CR1, CR11)"
+   },
+   "basis": {
+    "EU": 18,
+    "KZF": 18,
+    "KZL": 18
+   },
+   "readings": {
+    "EU": [
+     "CR3",
+     "CR4a"
+    ],
+    "KZF": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR1",
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    2,
+    4,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Directory of Open Access Books",
+   "domain": "Open educational resources",
+   "size_gb": 12.0,
+   "basis_documented": "CC BY or CC BY-SA, licence statement checked against a whitelist",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "metadata feed and PDFs",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "PressBooks",
+   "domain": "Open educational resources",
+   "size_gb": 0.6,
+   "basis_documented": "public domain or CC BY or CC BY-SA as listed in the catalogue",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "catalogue listing",
+   "pii_redaction": "Y",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "OERCommons",
+   "domain": "Open educational resources",
+   "size_gb": 0.05,
+   "basis_documented": "public domain or CC BY or CC BY-SA as listed on the platform",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "catalogue listing",
+   "pii_redaction": "Y",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "LibreTexts",
+   "domain": "Open educational resources",
+   "size_gb": 3.6,
+   "basis_documented": "public domain, CC BY, CC BY-SA or GFDL stated in each section",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Wikimedia",
+   "domain": "Wikis",
+   "size_gb": 57.4,
+   "basis_documented": "CC BY-SA under the terms of the Wikimedia projects",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "platform terms",
+   "pii_redaction": "Y",
+   "collection": "official dumps",
+   "conditions": [
+    13
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 13, basis row 15",
+    "KZF": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 13, basis row 15 (CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [],
+    "KZF": [
+     "CR11"
+    ],
+    "KZL": [
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    3,
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Wikiteam",
+   "domain": "Wikis",
+   "size_gb": 13.7,
+   "basis_documented": "CC BY, CC BY-SA or public domain in Internet Archive metadata; wikis with apparent licence laundering removed",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "detected, partly checked",
+   "pii_redaction": "Y",
+   "collection": "archived dumps",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Stack V2",
+   "domain": "Source code",
+   "size_gb": 259.9,
+   "basis_documented": "open licences detected per repository",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "detected",
+   "pii_redaction": "not stated",
+   "collection": "public dataset",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1
+   ]
+  },
+  {
+   "source": "PEPs",
+   "domain": "Source code",
+   "size_gb": 0.01,
+   "basis_documented": "placed in the public domain by their authors",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "repository",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "CC YouTube",
+   "domain": "Transcribed audio",
+   "size_gb": 18.6,
+   "basis_documented": "CC BY chosen by the uploader; 2,000 channels curated against licence laundering",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "curated",
+   "pii_redaction": "Y",
+   "collection": "platform API",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "CC Common Crawl",
+   "domain": "Web text",
+   "size_gb": 58.1,
+   "basis_documented": "CC BY, CC BY-SA or CC0 detected on the page; licences of the 1,000 largest domains checked by hand",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "detected, partly checked",
+   "pii_redaction": "Y",
+   "collection": "web crawl",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Foodista",
+   "domain": "Web text",
+   "size_gb": 0.08,
+   "basis_documented": "CC BY for the whole site",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "N",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "News",
+   "domain": "Web text",
+   "size_gb": 0.25,
+   "basis_documented": "CC BY or CC BY-SA according to a list of open news sites",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "list",
+   "pii_redaction": "Y",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "Public Domain Review",
+   "domain": "Web text",
+   "size_gb": 0.007,
+   "basis_documented": "articles under CC BY-SA",
+   "category": "licence",
+   "kind": null,
+   "licensor_evidence": "rightholders",
+   "pii_redaction": "Y",
+   "collection": "web pages",
+   "conditions": [
+    13,
+    3
+   ],
+   "overrides": [
+    15
+   ],
+   "decisions": {
+    "EU": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a; register: CR4a/terms)",
+    "KZF": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR4a/terms, CR11)",
+    "KZL": "ALLOW CONDITIONALLY: row 3, row 13, basis row 15 (CR4a, CR4c, CR11; register: CR11)"
+   },
+   "basis": {
+    "EU": 15,
+    "KZF": 15,
+    "KZL": 15
+   },
+   "readings": {
+    "EU": [
+     "CR4a"
+    ],
+    "KZF": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ],
+    "KZL": [
+     "CR4a",
+     "CR4c",
+     "CR11"
+    ]
+   },
+   "rows_in_force": [
+    1,
+    3,
+    5,
+    13,
+    14
+   ],
+   "rows_recorded": [
+    5
+   ],
+   "rows_recorded_in_part": [
+    1,
+    13
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+Protocol: re-run of agreement.py
+
+Note: This re-run confirms reproducibility of results originally produced by author-written scripts. See original_execution_record.txt.
+
+================================
+Date: 28 October 2026
+Environment: Python 3.13, standard library
+Working directory: Code_S1/recoding/
+
+Command:
+  python3 agreement.py key_classes.json key_components.json coder_A.json coder_B.json stats_rerun.json
+
+Result:
+  Output file stats_rerun.json matched the stored stats.json
+  (percent agreement, Cohen’s κ, Gwet’s AC1, bootstrap confidence intervals).
+  No differences in reported figures.
+
+Checked by: authors

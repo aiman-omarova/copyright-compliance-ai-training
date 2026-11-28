@@ -1,0 +1,270 @@
+{
+ "states": [
+  "source",
+  "acquired",
+  "derived",
+  "run",
+  "retained",
+  "model",
+  "output",
+  "shared",
+  "deleted"
+ ],
+ "columns": [
+  "EU Art. 4",
+  "EU Art. 3",
+  "KZ Reading A",
+  "KZ Reading B",
+  "KZ Reading C"
+ ],
+ "transitions": {
+  "collect": {
+   "frm": "source",
+   "to": "acquired",
+   "act": "Download or scan the work for training (collection gate, Table 8)",
+   "req": {
+    "EU Art. 4": "G",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "G"
+   },
+   "premise": "DSM Arts. 3(1), 4(1) (N); AIL Art. 23(4)-(5) (I; CR1)"
+  },
+  "derive": {
+   "frm": "acquired",
+   "to": "derived",
+   "act": "Clean, deduplicate and tokenise for a run (derived copies, shards)",
+   "req": {
+    "EU Art. 4": "G",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "G"
+   },
+   "premise": "Reproductions for TDM, DSM Arts. 3(1), 4(1) (N), on the premise of CR3 (I); AIL Art. 23(4) (I; CR1)"
+  },
+  "train": {
+   "frm": "derived",
+   "to": "run",
+   "act": "Load the copies into a training run (batches, caches, checkpoints)",
+   "req": {
+    "EU Art. 4": "G",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "G"
+   },
+   "premise": "DSM Arts. 3-4 (I; CR3); AIL Art. 23(4)-(5) (I; CR1)"
+  },
+  "retain": {
+   "frm": "run",
+   "to": "retained",
+   "act": "Keep the corpus after the run for later runs or experiments",
+   "req": {
+    "EU Art. 4": "G",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "EU: as long as necessary for TDM, Art. 4(2), or for research with appropriate security, Art. 3(2) (N); KZ: CR1 (I)"
+  },
+  "retain_verify": {
+   "frm": "run",
+   "to": "retained",
+   "act": "Keep the corpus to verify research results",
+   "req": {
+    "EU Art. 4": "L",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "EU: Art. 3(2) covers verification of results (N); Art. 4(2) is limited to the purposes of TDM (I); KZ: CR1 (I)"
+  },
+  "reuse": {
+   "frm": "retained",
+   "to": "run",
+   "act": "Use retained copies in a later run after a reservation or prohibition was set",
+   "req": {
+    "EU Art. 4": "C:CR10",
+    "EU Art. 3": "G",
+    "KZ Reading A": "C:CR10",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "EU: whether a later reservation ends reliance on Art. 4 for copies made before it (I; CR10); Art. 3 is reservation-proof (N); KZ: Art. 23(5) assessed at each use (I; CR10) and CR1 (I)"
+  },
+  "memorise": {
+   "frm": "run",
+   "to": "model",
+   "act": "Model parameters memorise works (reproducible in outputs)",
+   "req": {
+    "EU Art. 4": "C:CR3",
+    "EU Art. 3": "C:CR3",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "EU: memorisation as reproduction outside TDM (I; CR3); KZ: Reading A extends to memorised content, Readings B and C do not (I; CR1)"
+  },
+  "output": {
+   "frm": "model",
+   "to": "output",
+   "act": "An output reproduces a work",
+   "req": {
+    "EU Art. 4": "L",
+    "EU Art. 3": "L",
+    "KZ Reading A": "L",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "Not a training act in either order: reproduction or communication needs authorisation or another exception (I)"
+  },
+  "share": {
+   "frm": "retained",
+   "to": "shared",
+   "act": "Share or transfer the corpus to another organisation",
+   "req": {
+    "EU Art. 4": "L",
+    "EU Art. 3": "L",
+    "KZ Reading A": "L",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "premise": "The TDM exceptions and the training permission cover reproduction for one’s own TDM or training, not distribution (I); KZ data libraries: manufacturer attribution, AIL Art. 27(5) (N; CR2)"
+  },
+  "delete": {
+   "frm": "retained",
+   "to": "deleted",
+   "act": "Delete copies whose purpose has ended",
+   "req": {
+    "EU Art. 4": "-",
+    "EU Art. 3": "-",
+    "KZ Reading A": "-",
+    "KZ Reading B": "-",
+    "KZ Reading C": "-"
+   },
+   "premise": "EU: retention limited to what TDM requires, Art. 4(2) (N); DE: duty to delete, UrhG § 44b(2) (N); FR: destruction (N)",
+   "duty": {
+    "EU Art. 4": "required once TDM no longer needs the copies (DE, FR: duty)",
+    "EU Art. 3": "not required",
+    "KZ Reading A": "not required",
+    "KZ Reading B": "not required by the permission (every copy needs a licence; unlicensed copies infringe, CL Art. 49)",
+    "KZ Reading C": "alternative to licensing the retained corpus"
+   }
+  }
+ },
+ "problems": [],
+ "eu_setup": [
+  "collect",
+  "derive",
+  "train",
+  "retain",
+  "memorise",
+  "delete"
+ ],
+ "p1_gaps": {
+  "KZ Reading A": {
+   "kz_specific": [],
+   "shared": []
+  },
+  "KZ Reading B": {
+   "kz_specific": [
+    {
+     "transition": "collect",
+     "act": "Download or scan the work for training (collection gate, Table 8)",
+     "eu": "G",
+     "kz": "L"
+    },
+    {
+     "transition": "derive",
+     "act": "Clean, deduplicate and tokenise for a run (derived copies, shards)",
+     "eu": "G",
+     "kz": "L"
+    },
+    {
+     "transition": "train",
+     "act": "Load the copies into a training run (batches, caches, checkpoints)",
+     "eu": "G",
+     "kz": "L"
+    },
+    {
+     "transition": "retain",
+     "act": "Keep the corpus after the run for later runs or experiments",
+     "eu": "G",
+     "kz": "L"
+    }
+   ],
+   "shared": [
+    {
+     "transition": "memorise",
+     "act": "Model parameters memorise works (reproducible in outputs)",
+     "eu": "C:CR3",
+     "kz": "L"
+    }
+   ]
+  },
+  "KZ Reading C": {
+   "kz_specific": [
+    {
+     "transition": "retain",
+     "act": "Keep the corpus after the run for later runs or experiments",
+     "eu": "G",
+     "kz": "L"
+    }
+   ],
+   "shared": [
+    {
+     "transition": "memorise",
+     "act": "Model parameters memorise works (reproducible in outputs)",
+     "eu": "C:CR3",
+     "kz": "L"
+    }
+   ]
+  }
+ },
+ "tests": [
+  {
+   "id": "S4-c3",
+   "transition": "retain_verify",
+   "requirements": {
+    "EU Art. 4": "L",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "failures": [],
+   "note": "EU: Art. 3 permits secure retention for verification if the institute is a research organisation (CR5); otherwise Art. 4(2) does not"
+  },
+  {
+   "id": "S7-c2",
+   "transition": "reuse",
+   "requirements": {
+    "EU Art. 4": "C:CR10",
+    "EU Art. 3": "G",
+    "KZ Reading A": "C:CR10",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "failures": [],
+   "note": ""
+  },
+  {
+   "id": "S12-c2",
+   "transition": "retain",
+   "requirements": {
+    "EU Art. 4": "G",
+    "EU Art. 3": "G",
+    "KZ Reading A": "G",
+    "KZ Reading B": "L",
+    "KZ Reading C": "L"
+   },
+   "failures": [],
+   "note": "EU: the collection gate excludes the reserved work (Table 8, row 12), so the scans have no statutory basis and need authorisation"
+  }
+ ],
+ "test_failures": 0
+}

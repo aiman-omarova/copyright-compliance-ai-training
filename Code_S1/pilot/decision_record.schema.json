@@ -1,0 +1,228 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:rights-to-controls-matrix:decision-record",
+ "title": "Decision record of a collection or training gate (Rights-to-Controls Matrix)",
+ "description": "One record per source, regime and gate decision, as written by decision_model.py (records_structured of decision_model_results.json). Row numbers refer to Table 8 of the article; CR codes to the log of conflicting readings (Table S4); register keys to PREMISES and evidence keys to EVIDENCE of decision_model.py.",
+ "type": "object",
+ "required": [
+  "source",
+  "snapshot",
+  "regime",
+  "register",
+  "evidence",
+  "decision",
+  "binding",
+  "other_rows",
+  "set_aside",
+  "basis",
+  "basis_failed",
+  "readings",
+  "register_entries_relied_on",
+  "open_premises"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "source": {
+   "type": "string",
+   "description": "Identifier of the source (in the pilot, the origin)."
+  },
+  "snapshot": {
+   "type": "string",
+   "pattern": "^[0-9]{14}$",
+   "description": "Timestamp of the signal snapshot on which the gate decided (YYYYMMDDhhmmss)."
+  },
+  "regime": {
+   "enum": [
+    "EU",
+    "KZF",
+    "KZL"
+   ],
+   "description": "EU law; Kazakh law on the functional (KZF) or literal (KZL) reading of the format requirement."
+  },
+  "register": {
+   "type": "object",
+   "description": "The policy register applied: the reading adopted for each settled premise; premises not listed are open.",
+   "propertyNames": {
+    "pattern": "^CR[0-9]+[a-d]?(/[a-z]+)?$"
+   },
+   "additionalProperties": {
+    "enum": [
+     "base",
+     "alt"
+    ]
+   }
+  },
+  "evidence": {
+   "type": "object",
+   "description": "Facts recorded for the source that settle the factual part of a premise for it and take precedence over the register (EVIDENCE of decision_model.py). CR12: 'yes', the rightholders set the signal or it was set for them, so the premise does not arise; 'no', it was set by an operator who holds no rights in the content and does not act for them. Absent: not known, and the register decides.",
+   "propertyNames": {
+    "pattern": "^CR12$"
+   },
+   "additionalProperties": {
+    "enum": [
+     "yes",
+     "no"
+    ]
+   }
+  },
+  "decision": {
+   "enum": [
+    "ALLOW WITH BASIS",
+    "ALLOW CONDITIONALLY",
+    "HOLD",
+    "EXCLUDE"
+   ]
+  },
+  "binding": {
+   "type": "array",
+   "description": "Condition rows whose cell equals the decision (empty for ALLOW WITH BASIS).",
+   "items": {
+    "type": "object",
+    "required": [
+     "row",
+     "cls",
+     "crs",
+     "gap"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "row": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 14
+     },
+     "cls": {
+      "enum": [
+       "N",
+       "I",
+       "G",
+       "P",
+       "V"
+      ]
+     },
+     "crs": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^CR[0-9]+[a-d]?$"
+      }
+     },
+     "gap": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Missing evidence that justifies a HOLD, if any."
+     }
+    }
+   }
+  },
+  "other_rows": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 14
+   },
+   "description": "Condition rows that apply but do not decide."
+  },
+  "set_aside": {
+   "type": "object",
+   "description": "Condition row set aside -> override row that sets it aside.",
+   "propertyNames": {
+    "pattern": "^[0-9]+$"
+   },
+   "additionalProperties": {
+    "type": "integer",
+    "minimum": 15,
+    "maximum": 17
+   }
+  },
+  "basis": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Basis on which the source is used or, for a HOLD, would be used once released (row 15-17 or 18).",
+   "required": [
+    "row",
+    "cls",
+    "crs"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "row": {
+     "type": "integer",
+     "minimum": 15,
+     "maximum": 18
+    },
+    "cls": {
+     "enum": [
+      "N",
+      "I",
+      "G",
+      "P",
+      "V"
+     ]
+    },
+    "crs": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^CR[0-9]+[a-d]?$"
+     }
+    }
+   }
+  },
+  "basis_failed": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "For an EXCLUDE without a binding row: the basis that fails.",
+   "required": [
+    "row",
+    "crs"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "row": {
+     "type": "integer",
+     "minimum": 15,
+     "maximum": 18
+    },
+    "crs": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^CR[0-9]+[a-d]?$"
+     }
+    }
+   }
+  },
+  "readings": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^CR[0-9]+[a-d]?$"
+   },
+   "description": "Conflicting readings named by the binding rows and the basis."
+  },
+  "register_entries_relied_on": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^CR[0-9]+[a-d]?(/[a-z]+)?$"
+   },
+   "description": "Register entries whose reversal alone would change the decision."
+  },
+  "open_premises": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^CR[0-9]+[a-d]?(/[a-z]+)?$"
+   },
+   "description": "Premises left open on which a HOLD rests."
+  }
+ }
+}

@@ -1,0 +1,18 @@
+Protocol: re-run of copy_lifecycle.py
+
+Note: This re-run confirms reproducibility of results originally produced by author-written scripts. See original_execution_record.txt.
+
+=====================================
+Date: 28 October 2026
+Environment: Python 3.13
+Working directory: Code_S1/pilot/
+
+Command:
+  python3 copy_lifecycle.py copy_lifecycle_results_rerun.json
+
+Result:
+  Retention-component tests matched the stored
+  copy_lifecycle_results.json and the figures in Table 9.
+  No differences in required licences under Readings A–C.
+
+Checked by: authors

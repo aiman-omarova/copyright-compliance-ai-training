@@ -1,0 +1,374 @@
+{
+ "statements": {
+  "Q1-KZ-1": "N",
+  "Q1-KZ-2": "N",
+  "Q1-KZ-3": "I",
+  "Q1-KZ-4": "N",
+  "Q1-KZ-5": "N",
+  "Q1-KZ-6": "I",
+  "Q1-EU-1": "N",
+  "Q1-EU-2": "N",
+  "Q1-EU-3": "I",
+  "Q2-KZ-1": "N",
+  "Q2-KZ-2": "I",
+  "Q2-KZ-3": "N",
+  "Q2-KZ-4": "I",
+  "Q2-KZ-5": "N",
+  "Q2-EU-1": "N",
+  "Q2-EU-2": "N",
+  "Q2-EU-3": "N",
+  "Q2-EU-4": "V",
+  "Q2-EU-5": "I",
+  "Q2-DE-1": "N",
+  "Q2-FR-1": "N",
+  "Q3-KZ-1": "N",
+  "Q3-KZ-2": "I",
+  "Q3-KZ-3": "N",
+  "Q3-EU-1": "N",
+  "Q3-EU-2": "N",
+  "Q3-EU-3": "I",
+  "Q3-DE-1": "N",
+  "Q3-DE-2": "N",
+  "Q3-FR-1": "N",
+  "Q3-FR-2": "N",
+  "Q4-KZ-1": "N",
+  "Q4-KZ-2": "I",
+  "Q4-KZ-3": "N",
+  "Q4-KZ-4": "I",
+  "Q4-KZ-5": "N",
+  "Q4-KZ-6": "N",
+  "Q4-KZ-7": "N",
+  "Q4-KZ-8": "N",
+  "Q4-KZ-9": "I",
+  "Q4-KZ-10": "I",
+  "Q4-KZ-11": "N",
+  "Q4-KZ-12": "I",
+  "Q4-KZ-13": "N",
+  "Q4-KZ-14": "I",
+  "Q4-EU-1": "N",
+  "Q4-EU-2": "N",
+  "Q4-EU-3": "I",
+  "Q4-EU-4": "V",
+  "Q4-EU-5": "G",
+  "Q4-EU-6": "N",
+  "Q4-EU-7": "V",
+  "Q4-EU-8": "V",
+  "Q4-EU-9": "I",
+  "Q4-EU-10": "I",
+  "Q4-DE-1": "N",
+  "Q4-DE-2": "I",
+  "Q4-FR-1": "N",
+  "Q5-KZ-1": "N",
+  "Q5-KZ-2": "I",
+  "Q5-KZ-3": "I",
+  "Q5-KZ-4": "I",
+  "Q5-KZ-5": "N",
+  "Q5-KZ-6": "N",
+  "Q5-KZ-7": "I",
+  "Q5-KZ-8": "N",
+  "Q5-KZ-9": "N",
+  "Q5-KZ-10": "N",
+  "Q5-KZ-11": "N",
+  "Q5-KZ-12": "N",
+  "Q5-KZ-13": "I",
+  "Q5-EU-1": "N",
+  "Q5-EU-2": "N",
+  "Q5-EU-3": "N",
+  "Q5-EU-4": "I",
+  "Q5-DE-1": "N",
+  "Q6-KZ-1": "N",
+  "Q6-KZ-2": "I",
+  "Q6-KZ-3": "I",
+  "Q6-KZ-4": "N",
+  "Q6-KZ-5": "N",
+  "Q6-KZ-6": "I",
+  "Q6-KZ-7": "N",
+  "Q6-KZ-8": "G",
+  "Q6-KZ-9": "N",
+  "Q6-EU-1": "N",
+  "Q6-EU-2": "N",
+  "Q6-EU-3": "N",
+  "Q6-EU-4": "G",
+  "Q6-EU-5": "I",
+  "Q6-EU-6": "N",
+  "Q6-DE-1": "N",
+  "Q6-DE-2": "N",
+  "Q6-DE-3": "I",
+  "Q6-FR-1": "N",
+  "Q6-FR-2": "N",
+  "Q7-KZ-1": "N",
+  "Q7-KZ-2": "N",
+  "Q7-KZ-3": "N",
+  "Q7-KZ-4": "N",
+  "Q7-KZ-5": "I",
+  "Q7-KZ-6": "N",
+  "Q7-KZ-7": "G",
+  "Q7-KZ-8": "N",
+  "Q7-EU-1": "N",
+  "Q7-EU-2": "N",
+  "Q7-EU-3": "N",
+  "Q7-EU-4": "N",
+  "Q7-EU-5": "I",
+  "Q7-EU-6": "N",
+  "Q7-EU-7": "I",
+  "Q7-EU-8": "N",
+  "Q7-EU-9": "N",
+  "Q7-EU-10": "N",
+  "Q8-KZ-1": "N",
+  "Q8-KZ-2": "N",
+  "Q8-KZ-3": "N",
+  "Q8-KZ-4": "I",
+  "Q8-KZ-5": "I",
+  "Q8-KZ-6": "N",
+  "Q8-KZ-7": "N",
+  "Q8-KZ-8": "I",
+  "Q8-EU-1": "N",
+  "Q8-EU-2": "N",
+  "Q8-EU-3": "I",
+  "Q8-EU-4": "N",
+  "Q8-EU-5": "I"
+ },
+ "components": {
+  "S1-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S1-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S1-c2-KZ": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S1-c2-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S2-c1-KZ": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S2-c1-EU": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S2-c2-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S2-c2-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S3-c1-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S3-c1-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S3-c2-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S3-c2-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S4-c1-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S4-c1-EU": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S4-c2-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S4-c2-EU": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S4-c3-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S4-c3-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S5-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c2-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c2-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c3-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c3-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c4-KZ": {
+   "outcome": "U",
+   "cond": "—"
+  },
+  "S5-c4-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c5-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S5-c5-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S6-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S6-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S6-c2-KZ": {
+   "outcome": "U",
+   "cond": "—"
+  },
+  "S6-c2-EU": {
+   "outcome": "U",
+   "cond": "—"
+  },
+  "S7-c1-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S7-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S7-c2-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S7-c2-EU": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S8-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S8-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S8-c2-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S8-c2-EU": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S8-c3-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S8-c3-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S9-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S9-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S9-c2-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S9-c2-EU": {
+   "outcome": "C",
+   "cond": "f"
+  },
+  "S9-c3-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S9-c3-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S10-c1-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S10-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S10-c2-KZ": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S10-c2-EU": {
+   "outcome": "C",
+   "cond": "f, i"
+  },
+  "S11-c1-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S11-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S12-c1-KZ": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S12-c1-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S12-c2-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S12-c2-EU": {
+   "outcome": "D",
+   "cond": "—"
+  },
+  "S12-c3-KZ": {
+   "outcome": "C",
+   "cond": "i"
+  },
+  "S12-c3-EU": {
+   "outcome": "D",
+   "cond": "—"
+  }
+ },
+ "comments": "CLASSES: Most ambiguous: (1) Rule A, absence-phrased rows whose question asks for content rather than existence (Q4-EU-9 coded I, tracking the logged competing readings CR10; Q4-EU-5, an unsettled question with no provision-based reading and no logged competing reading, coded G; Q8-KZ-7 and Q6-KZ-9 coded N as pure absence rows). (2) N vs I when a single provision is applied literally to a scenario: coded N where no competing reading is logged (Q4-KZ-5, Q4-KZ-11, Q5-KZ-10, Q5-EU-3) and I where one is logged (Q4-KZ-4 via CR10, Q4-KZ-9 via CR4); rows resting on recitals or case law (Q4-EU-10, Q7-EU-7, Q4-DE-2, Q6-DE-3) coded I because recitals and judgments are not binding provision text. (3) Mixed rows combining an absence with a consequence (Q3-KZ-2, Q5-EU-4, Q8-KZ-5) coded by the interpretive component. (4) V vs other: Q4-EU-7 and Q4-EU-8 coded V because they rest on protocols and the voluntary Code even though they mention legislation; Commission Guidelines C(2025) 5045 (Q7-EU-5) coded I as soft-law interpretation rather than V, and the mandatory AI Office template (Q7-EU-3) coded N. (5) Q5-KZ-4 (generic Contract law) coded I rather than G. Rule P was not needed.\nOUTCOMES: Main ambiguities: (1) Whether a fact the scenario flags as open (licensor rights S1, ToS not reviewed S2/S10, research status or governance S3/S4, compute share S9) makes an answer C(f) when the adopted reading would give the same result for every value of that fact; I coded f only where the open fact can change the answer on the listed statements. (2) Whether the unlogged CR3 assumption (generative training is TDM) makes every EU outcome on Arts. 3-4 conditional; I treated it as a stated assumption, not a source of conditionality. (3) Where an I-coded statement states a conclusion reached under every reading (S1-c1-KZ, Q5-KZ-4) or concerns a point with no logged competing reading (Q2-KZ-4, Q4-EU-10, Q5-EU-4, Q8-KZ-8 on training in the order own territory), I coded D, per the uncontested-interpretation rule. (4) S1-c1-EU: the research-exception statement (Q3-EU-1) could suggest f, but the fixed commercial purpose excludes scientific research, so D. (5) S4-c1-EU: articles without signals could fall under Art. 4 irrespective of research status; I followed the listed research statements and coded f, i. (6) S2-c2-KZ: the 25 Aug 2026 effective date of the digital-object wording is not tied to a collection date in the scenario; I coded D. (7) S6-c2-EU: the German burden-of-proof statement (I) is national and does not close the EU-level G, so U."
+}

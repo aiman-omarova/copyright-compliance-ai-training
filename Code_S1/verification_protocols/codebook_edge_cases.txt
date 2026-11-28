@@ -1,0 +1,11 @@
+Protocol: codebook edge-case check (15 items)
+=============================================
+Date: 28 October 2026
+
+Rules re-applied: N, I, G, V, A, S, aggregation rule R1.
+
+All 15 edge cases matched the published class in Table S2b.
+Rule S confirmed as codifying treatment already applied;
+no class changed solely because Rule S was added.
+
+Checked by: authors

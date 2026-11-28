@@ -1,0 +1,570 @@
+{
+ "_note": "Title and description of the archived 2026 homepage of each pilot origin with a 2026 snapshot, read from the Wayback Machine (original bytes, id_ modifier) on 26-27 October 2026 to document the site types in site_types.json; descriptions shortened. Status 403, 500 or 503: no readable homepage (the archive answered with an error or the site blocked the crawler). For 10 origins (baq.kz, dknews.kz, beyim.edu.kz, www.flugrevue.de, www.model-kartei.de, www.nn.de, www.otto.de, www.refurbed.de, www.free.fr, mobi.meetic.fr) the archive answered 500 or 503 when the titles were read, although pilot.js had read a capture of the same homepage with status 200 during collection (the same capture for nine of them); these errors were probably transient, and the types of these origins rest on their name and publisher.",
+ "https://beeline.kz": {
+  "status": 200,
+  "capture": "/web/20261013231915id_/https://beeline.kz/kk",
+  "title": "Beeline-ды таңдасаңыз — таңдайтыныңыз… №1 ТҰРАҚТЫ-МОБИЛДІ интернет",
+  "description": "билайн оператор, байланыс операторы",
+  "type": "other"
+ },
+ "https://egov.kz": {
+  "status": 200,
+  "capture": "/web/20261013234454id_/https://egov.kz/kk",
+  "title": "Қазақстан Республикасының цифрлық үкіметі",
+  "description": "Қазақстан Республикасының цифрлық үкіметі | Egov",
+  "type": "other"
+ },
+ "https://baq.kz": {
+  "status": 503,
+  "capture": "/web/20260823171303id_/https://baq.kz/",
+  "title": "",
+  "description": "",
+  "type": "news"
+ },
+ "https://dknews.kz": {
+  "status": 503,
+  "capture": "/web/20260909181912id_/https://dknews.kz/",
+  "title": "",
+  "description": "",
+  "type": "news"
+ },
+ "https://beyim.edu.kz": {
+  "status": 503,
+  "capture": "/web/20260609145722id_/https://beyim.edu.kz/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://idoctor.kz": {
+  "status": 200,
+  "capture": "/web/20261010184805id_/https://idoctor.kz/",
+  "title": "Поиск врачей и онлайн-запись на приём в Алматы | iDoctor.kz",
+  "description": "Онлайн-запись на прием к врачу в Алматы.",
+  "type": "other"
+ },
+ "https://informburo.kz": {
+  "status": 200,
+  "capture": "/web/20261014000127id_/https://informburo.kz/",
+  "title": "Informburo.kz: Cвежие новости Казахстана и мира",
+  "description": "Informburo.kz: последние новости, фото, видео, аналитика, мнения",
+  "type": "news"
+ },
+ "https://www.flip.kz": {
+  "status": 200,
+  "capture": "/web/20261007020416id_/https://www.flip.kz/",
+  "title": "Интернет-магазин Flip. Купить 1 000 000 товаров в Казахстане",
+  "description": "",
+  "type": "other"
+ },
+ "https://elicense.kz": {
+  "status": 200,
+  "capture": "/web/20261012004306id_/https://elicense.kz/",
+  "title": "Қазақстан Республикасындағы электрондық лицензиялау Қызметті лицензиялау",
+  "description": "",
+  "type": "other"
+ },
+ "https://lsm.kz": {
+  "status": 200,
+  "capture": "/web/20260823152951id_/https://lsm.kz/",
+  "title": "Новости бизнеса и экономики Казахстана | LS - финансовые новости",
+  "description": "",
+  "type": "news"
+ },
+ "https://1xbet.kz": {
+  "status": 200,
+  "capture": "/web/20260731232634id_/https://1xbet.kz/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://knp.kgd.gov.kz": {
+  "status": 200,
+  "capture": "/web/20261015123432id_/https://knp.kgd.gov.kz/",
+  "title": "Кабинет налогоплательщика",
+  "description": "",
+  "type": "other"
+ },
+ "https://liter.kz": {
+  "status": 200,
+  "capture": "/web/20261013235055id_/https://liter.kz/",
+  "title": "Новости Казахстана - Liter.kz",
+  "description": "Новости Казахстана и мира на Liter.kz",
+  "type": "news"
+ },
+ "https://enbek.kz": {
+  "status": 200,
+  "capture": "/web/20261012093711id_/https://www.enbek.kz/kk",
+  "title": "Электрондық еңбек биржасы | Қазақстанда жұмыс",
+  "description": "",
+  "type": "other"
+ },
+ "https://pddtest.kz": {
+  "status": 200,
+  "capture": "/web/20260608173012id_/https://pddtest.kz/",
+  "title": "PDDTest.KZ | Главная",
+  "description": "Онлайн платформа для подготовки к экзаменам. Видео тесты ПДД Республики Казахстан 2026",
+  "type": "other"
+ },
+ "https://kaztag.kz": {
+  "status": 403,
+  "capture": "/web/20261009121452id_/https://kaztag.kz/",
+  "title": "403 Forbidden",
+  "description": "",
+  "type": "news"
+ },
+ "https://prg.kz": {
+  "status": 200,
+  "capture": "/web/20260924105241id_/https://prg.kz/",
+  "title": "Крупнейшая система правовой и справочной информации в РК | PRG. (Параграф)",
+  "description": "",
+  "type": "other"
+ },
+ "https://shaiba.kz": {
+  "status": 200,
+  "capture": "/web/20260816182019id_/https://shaiba.kz/",
+  "title": "Хоккей в Казахстане - Шайба.kz",
+  "description": "Новости хоккея Казахстана: онлайн трансляции, турнирные таблицы, видео, фото",
+  "type": "news"
+ },
+ "https://shop.kz": {
+  "status": 200,
+  "capture": "/web/20261010161210id_/https://shop.kz/",
+  "title": "Белый Ветер - интернет-магазин техники и электроники в Казахстане",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.monamie.kz": {
+  "status": 403,
+  "capture": "/web/20261009145111id_/https://www.monamie.kz/",
+  "title": "Attention Required! | Cloudflare",
+  "description": "",
+  "type": "other"
+ },
+ "https://sportilinet.kz": {
+  "status": 200,
+  "capture": "/web/20260728121434id_/https://sportilinet.kz/",
+  "title": "Новости спорта Казахстана и мира - Спорт Шредингера",
+  "description": "",
+  "type": "news"
+ },
+ "https://sn.kz": {
+  "status": 200,
+  "capture": "/web/20260716090410id_/https://sn.kz/",
+  "title": "SN.kz - жаңалықтар. Қазақстанның жаңалықтары",
+  "description": "",
+  "type": "news"
+ },
+ "https://skhalyk.kz": {
+  "status": 200,
+  "capture": "/web/20260412193211id_/https://skhalyk.kz/",
+  "title": "Онлайн Страхование в Казахстане: Авто, Здоровье, Имущество",
+  "description": "Надежное онлайн страхование от Halyk Insurance",
+  "type": "other"
+ },
+ "https://www.uralskweek.kz": {
+  "status": 200,
+  "capture": "/web/20261014000135id_/https://www.uralskweek.kz/",
+  "title": "Уральская Неделя. Новости в Уральске, Казахстане и мире. Фото и видео репортажи с места событий. Комментарии пользователей",
+  "description": "",
+  "type": "news"
+ },
+ "https://testcenter.kz": {
+  "status": 200,
+  "capture": "/web/20261017144609id_/https://testcenter.kz/",
+  "title": "Ұлттық Тестілеу Орталығы",
+  "description": "",
+  "type": "other"
+ },
+ "https://top-news.kz": {
+  "status": 200,
+  "capture": "/web/20260823112431id_/https://top-news.kz/",
+  "title": "Газета \"Наш Костанай\"",
+  "description": "",
+  "type": "news"
+ },
+ "https://telecom.kz": {
+  "status": 200,
+  "capture": "/web/20261013192903id_/https://telecom.kz/",
+  "title": "Telecom.kz",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.technodom.kz": {
+  "status": 403,
+  "capture": "/web/20261015054246id_/https://www.technodom.kz/",
+  "title": "403 Forbidden",
+  "description": "",
+  "type": "other"
+ },
+ "https://vesti.kz": {
+  "status": 200,
+  "capture": "/web/20261014000513id_/https://vesti.kz/",
+  "title": "Спортивные новости Казахстана и в мире. Спортивный портал Казахстана. » Vesti.kz",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.gov.kz": {
+  "status": 200,
+  "capture": "/web/20261013212206id_/https://www.gov.kz/",
+  "title": "GOV.KZ – Единая платформа цифровых ресурсов государственных органов (ЕПЦР ГО)",
+  "description": "",
+  "type": "other"
+ },
+ "https://control-center.1und1.de": {
+  "status": 403,
+  "capture": "/web/20261014000650id_/https://control-center.1und1.de/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.airbnb.de": {
+  "status": 200,
+  "capture": "/web/20261013125913id_/https://www.airbnb.de/",
+  "title": "Airbnb: Ferienwohnungen, Blockhütten, Strandhäuser, besondere Unterkünfte & Erlebnisse",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.ard-text.de": {
+  "status": 200,
+  "capture": "/web/20261014000405id_/https://www.ard-text.de/",
+  "title": "Pfeil hoch",
+  "description": "(og:site_name ard.de)",
+  "type": "news"
+ },
+ "https://www.audi.de": {
+  "status": 200,
+  "capture": "/web/20261012215820id_/https://www.audi.de/de/",
+  "title": "Modelle, Aktionen, Angebote | Audi Deutschland",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.berliner-kurier.de": {
+  "status": 200,
+  "capture": "/web/20261014000431id_/https://www.berliner-kurier.de/",
+  "title": "Berliner Kurier",
+  "description": "Berliner Kurier – Berlins ehrliche Boulevard-Zeitung",
+  "type": "news"
+ },
+ "https://www.boerse.de": {
+  "status": 200,
+  "capture": "/web/20261015052801id_/https://www.boerse.de/",
+  "title": "Börse Aktuell | Börse Frankfurt | Börsenkurse - boerse.de",
+  "description": "boerse.de - Europas erstes Finanzportal: Aktuelles zur Börse, Nachrichten, Expertenwissen",
+  "type": "news"
+ },
+ "https://www.bunte.de": {
+  "status": 200,
+  "capture": "/web/20261013235743id_/https://www.bunte.de/",
+  "title": "BUNTE.de: Promi-News zu deinen Stars, Royals & VIPs",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.fanfiktion.de": {
+  "status": 200,
+  "capture": "/web/20260925132320id_/https://www.fanfiktion.de/",
+  "title": "FanFiktion.de - Das Fanfiction Archiv",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.finanznachrichten.de": {
+  "status": 200,
+  "capture": "/web/20261013235231id_/https://www.finanznachrichten.de/",
+  "title": "Aktien | Aktuelle Nachrichten zu Finanzen",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.flugrevue.de": {
+  "status": 503,
+  "capture": "/web/20261013163327id_/https://www.flugrevue.de/",
+  "title": "",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.heise.de": {
+  "status": 200,
+  "capture": "/web/20261014000126id_/https://www.heise.de/",
+  "title": "heise online - IT-News, Nachrichten und Hintergründe | heise online",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.ladies-forum.de": {
+  "status": 200,
+  "capture": "/web/20260927073025id_/https://www.ladies-forum.de/",
+  "title": "Foren - LADIES.de Forum",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.lidl.de": {
+  "status": 200,
+  "capture": "/web/20261014021940id_/https://www.lidl.de/",
+  "title": "Lidl lohnt sich - Lokal bei Dir vor Ort und Online",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.model-kartei.de": {
+  "status": 500,
+  "capture": "/web/20261010125339id_/https://www.model-kartei.de/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.mydirtyhobby.de": {
+  "status": 200,
+  "capture": "/web/20261013225258id_/https://www.mydirtyhobby.de/",
+  "title": "MyDirtyHobby | Live Sex Chat, Cam Girls, Amateur Sex Community",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.nn.de": {
+  "status": 503,
+  "capture": "/web/20261014000159id_/https://www.nn.de/",
+  "title": "",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.op-online.de": {
+  "status": 200,
+  "capture": "/web/20261013234807id_/https://www.op-online.de/",
+  "title": "Aktuelle Nachrichten aus Offenbach - op-online.de",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.otto.de": {
+  "status": 503,
+  "capture": "/web/20261014022534id_/https://www.otto.de/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.refurbed.de": {
+  "status": 503,
+  "capture": "/web/20260927182749id_/https://www.refurbed.de/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.ruhrnachrichten.de": {
+  "status": 200,
+  "capture": "/web/20261013235820id_/https://www.ruhrnachrichten.de/",
+  "title": "Ruhr Nachrichten | Alle aktuellen News und Ereignisse | RN",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.spiegel.de": {
+  "status": 200,
+  "capture": "/web/20261013235823id_/https://www.spiegel.de/",
+  "title": "DER SPIEGEL | Online-Nachrichten",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.sport.de": {
+  "status": 200,
+  "capture": "/web/20261014000118id_/https://www.sport.de/",
+  "title": "Sportnachrichten: News, Ergebnisse, Liveticker, Tabellen | sport.de",
+  "description": "",
+  "type": "news"
+ },
+ "https://thehalara.de": {
+  "status": 200,
+  "capture": "/web/20260930010943id_/https://thehalara.de/",
+  "title": "Damenmode im Activewear-Stil für den Alltag | Halara",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.tvspielfilm.de": {
+  "status": 200,
+  "capture": "/web/20261013235945id_/https://www.tvspielfilm.de/",
+  "title": "Fernsehprogramm von heute - TV Programm - TV SPIELFILM",
+  "description": "Das TV Programm von heute ... und News rund um TV, Serien, Filme",
+  "type": "news"
+ },
+ "https://www.unisportstore.de": {
+  "status": 200,
+  "capture": "/web/20261012124431id_/https://www.unisportstore.de/",
+  "title": "Unisportstore.de - Fußballschuhe und Fußballtrikots online",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.vinted.de": {
+  "status": 200,
+  "capture": "/web/20261014050244id_/https://www.vinted.de/",
+  "title": "Vinted | Eine App, alles Secondhand",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.welt.de": {
+  "status": 200,
+  "capture": "/web/20261014000048id_/https://www.welt.de/",
+  "title": "WELT - Aktuelle Nachrichten, News, Hintergründe & Videos",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.wetteronline.de": {
+  "status": 202,
+  "capture": "/web/20261015043914id_/https://www.wetteronline.de/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.zooplus.de": {
+  "status": 200,
+  "capture": "/web/20261013233137id_/https://www.zooplus.de/",
+  "title": "Tierbedarf, Tierfutter, Tiernahrung günstig bestellen | zooplus",
+  "description": "",
+  "type": "other"
+ },
+ "https://actu.fr": {
+  "status": 200,
+  "capture": "/web/20261014000432id_/https://actu.fr/",
+  "title": "Actu : toute l'information locale et nationale en direct",
+  "description": "",
+  "type": "news"
+ },
+ "https://wwws.airfrance.fr": {
+  "status": 200,
+  "capture": "/web/20261010194759id_/https://wwws.airfrance.fr/",
+  "title": "Billets d'avion, réservation de vols pas chers | Site officiel Air France® | Air France, France",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.dna.fr": {
+  "status": 200,
+  "capture": "/web/20261013235252id_/https://www.dna.fr/",
+  "title": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.equidia.fr": {
+  "status": 200,
+  "capture": "/web/20261014023133id_/https://www.equidia.fr/",
+  "title": "Courses hippiques en direct, en replay, pronostics du Quinté+ et résultats du PMU | Equidia",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.evozen.fr": {
+  "status": 200,
+  "capture": "/web/20261010232208id_/https://www.evozen.fr/",
+  "title": "Véritable Tarot de Marseille Gratuit - Horoscope & Voyance | Evozen",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.free.fr": {
+  "status": 503,
+  "capture": "/web/20261014005744id_/https://www.free.fr/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.ient.fr": {
+  "status": 200,
+  "capture": "/web/20260223153258id_/https://www.ient.fr/",
+  "title": "Identification",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.joueclub.fr": {
+  "status": 200,
+  "capture": "/web/20261002061941id_/https://www.joueclub.fr/",
+  "title": "JouéClub | Spécialiste des jeux et jouets pour les enfants et adultes",
+  "description": "",
+  "type": "other"
+ },
+ "https://lecoinporno.fr": {
+  "status": 200,
+  "capture": "/web/20261006000042id_/https://lecoinporno.fr/",
+  "title": "Le Coin Porno français - Vidéos porno gratuites sexe Amateur",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.lejdd.fr": {
+  "status": 200,
+  "capture": "/web/20261013235319id_/https://www.lejdd.fr/",
+  "title": "LeJDD",
+  "description": "Suivez l'actualité politique, internationale et toute l'info société avec le Journal du dimanche",
+  "type": "news"
+ },
+ "https://www.letribunaldunet.fr": {
+  "status": 200,
+  "capture": "/web/20261013235324id_/https://www.letribunaldunet.fr/",
+  "title": "Le Tribunal du Net — Faites passer l'info",
+  "description": "Toute l'actu, le buzz, les faits divers, people et insolite",
+  "type": "news"
+ },
+ "https://www.matmut.fr": {
+  "status": 200,
+  "capture": "/web/20261011120740id_/https://www.matmut.fr/",
+  "title": "Matmut – Assurance auto, moto, habitation, santé, prévoyance",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.mediapart.fr": {
+  "status": 200,
+  "capture": "/web/20261014000258id_/https://www.mediapart.fr/",
+  "title": "Mediapart - Actualité, enquêtes et dossiers d’investigation en toute indépendance !",
+  "description": "",
+  "type": "news"
+ },
+ "https://mobi.meetic.fr": {
+  "status": 503,
+  "capture": "/web/20260217035728id_/https://mobi.meetic.fr/",
+  "title": "",
+  "description": "",
+  "type": "other"
+ },
+ "https://marine.meteoconsult.fr": {
+  "status": 200,
+  "capture": "/web/20260824215441id_/https://marine.meteoconsult.fr/",
+  "title": "Météo Marine - Previsions Marine gratuites à 15 jours - METEO CONSULT MARINE",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.okaidi.fr": {
+  "status": 200,
+  "capture": "/web/20260711022421id_/https://www.okaidi.fr/",
+  "title": "Okaïdi : Vêtements enfant, vêtements bébé de la naissance à 14 ans, puériculture, jeux et jouets.",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.pagesjaunes.fr": {
+  "status": 403,
+  "capture": "/web/20261015034646id_/https://pagesjaunes.fr/",
+  "title": "pagesjaunes : Trouvez plus que des coordonnées.",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.sfr.fr": {
+  "status": 200,
+  "capture": "/web/20261013182530id_/https://www.sfr.fr/",
+  "title": "SFR | Internet Fibre et ADSL, Forfaits 5G, Téléphone, TV",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.ugc.fr": {
+  "status": 200,
+  "capture": "/web/20261013234424id_/https://www.ugc.fr/",
+  "title": "UGC : Films à l'affiche, horaires des séances, réservation en ligne, sortie cinéma à Paris et en France",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.vogue.fr": {
+  "status": 200,
+  "capture": "/web/20261014000152id_/https://www.vogue.fr/",
+  "title": "Vogue France | News Mode, Beauté, Culture...Découvrez les dernières tendances | Vogue France",
+  "description": "",
+  "type": "news"
+ },
+ "https://www.winamax.fr": {
+  "status": 200,
+  "capture": "/web/20261012140223id_/https://www.winamax.de/sportwetten",
+  "title": "Sportwetten - Online auf die besten Quoten wetten mit Winamax",
+  "description": "",
+  "type": "other"
+ },
+ "https://www.yves-rocher.fr": {
+  "status": 200,
+  "capture": "/web/20261010055954id_/https://www.yves-rocher.fr/",
+  "title": "Yves Rocher - Créateur de la Cosmétique Végétale® - Produits de beauté naturels",
+  "description": "",
+  "type": "other"
+ }
+}

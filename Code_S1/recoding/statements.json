@@ -1,0 +1,891 @@
+[
+ {
+  "id": "Q1-KZ-1",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "CL Art. 2(19)",
+  "statement": "Reproduction is the making of one or more permanent or temporary copies by any means and in any form, in whole or in part, directly or indirectly."
+ },
+ {
+  "id": "Q1-KZ-2",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 1(9)",
+  "statement": "Training is defined functionally as the processing of provided or accumulated data to form or improve a model's ability to perform intellectual tasks."
+ },
+ {
+  "id": "Q1-KZ-3",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 1(8)",
+  "statement": "An AI model is defined as a software product developed to perform specialised tasks; read teleologically as including general-purpose models, because Art. 23 would otherwise miss the models for which training on works matters most."
+ },
+ {
+  "id": "Q1-KZ-4",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23; CL Arts. 2(20), 34–42",
+  "statement": "Art. 23 refers to works and to their author or rightholder and does not mention the objects of related rights (performances, phonograms, broadcasts)."
+ },
+ {
+  "id": "Q1-KZ-5",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "CL Arts. 2(9), 7(3)(2)",
+  "statement": "Databases are protected only as creative compilations."
+ },
+ {
+  "id": "Q1-KZ-6",
+  "question": "Q1",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(3)–(5); CL Arts. 2(20), 34–42, 41(1)",
+  "statement": "Whether the objects of related rights fall under Art. 23 is not settled: the Copyright Law counts their holders among rightholders (Art. 2(20)), but Art. 23 speaks of works. On a literal reading, training on performances, phonograms or broadcasts needs the related rightholders’ authorisation unless a limitation of Art. 41 applies, notably use exclusively for teaching or scientific research (Art. 41(1)(2)), which Art. 23(3) does not exclude because it concerns works only."
+ },
+ {
+  "id": "Q1-EU-1",
+  "question": "Q1",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 2(2)",
+  "statement": "TDM is automated analysis of text and data in digital form in order to generate information."
+ },
+ {
+  "id": "Q1-EU-2",
+  "question": "Q1",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 3(1), 4(1)",
+  "statement": "The exceptions cover reproductions and extractions of works and other subject matter, including sui generis databases and press publications; computer programs are covered by Art. 4 only."
+ },
+ {
+  "id": "Q1-EU-3",
+  "question": "Q1",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 3–4; AI Act Recital 105, Art. 53(1)(c)",
+  "statement": "Whether generative training is TDM covered by Arts. 3–4 is pending before the Court of Justice (C-250/25); the AI Act assumes that it is; German courts treat dataset compilation as TDM but memorisation in model parameters as reproduction outside TDM."
+ },
+ {
+  "id": "Q2-KZ-1",
+  "question": "Q2",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23",
+  "statement": "Art. 23 sets no lawful-access condition: the only condition of the training permission is the absence of a machine-readable prohibition (Art. 23(5))."
+ },
+ {
+  "id": "Q2-KZ-2",
+  "question": "Q2",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 5; CL Art. 48",
+  "statement": "Whether the permission extends to copies obtained from sources that make works available without authorisation is not addressed; the legality principle binding all actors in the AI field (AIL Art. 5) and the infringement rules (CL Art. 48) point against reading it so, so the permission does not cure an infringing acquisition."
+ },
+ {
+  "id": "Q2-KZ-3",
+  "question": "Q2",
+  "jurisdiction": "KZ",
+  "provisions": "PDL Art. 7(11)",
+  "statement": "The collection and processing of personal data for the creation or expansion of databases and (or) digital objects by untargeted extraction of personal data from publicly available sources is prohibited."
+ },
+ {
+  "id": "Q2-KZ-4",
+  "question": "Q2",
+  "jurisdiction": "KZ",
+  "provisions": "PDL Art. 7(11); Digital Code Arts. 20(2), 23, 30",
+  "statement": "Application of the prohibition to training depends on whether a training corpus or model is a database or digital object; since 25 Aug 2026 the wording covers digital objects, which include software and digital data products, so a model or structured corpus built by untargeted scraping falls within it."
+ },
+ {
+  "id": "Q2-KZ-5",
+  "question": "Q2",
+  "jurisdiction": "KZ",
+  "provisions": "PDL Art. 7(3-1)",
+  "statement": "Where the data subject made personal data publicly available without the consent to collection required by Art. 7(3), each person who collects, disseminates or otherwise processes them bears the duty to confirm the lawfulness of that processing."
+ },
+ {
+  "id": "Q2-EU-1",
+  "question": "Q2",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 3(1), 4(1); Recital 14",
+  "statement": "Both exceptions require lawful access to the works and other subject matter."
+ },
+ {
+  "id": "Q2-EU-2",
+  "question": "Q2",
+  "jurisdiction": "EU",
+  "provisions": "GDPR",
+  "statement": "Personal data in collected content are governed by the general, balancing-based GDPR rules (legal basis, transparency, purpose limitation), not by a categorical ban."
+ },
+ {
+  "id": "Q2-EU-3",
+  "question": "Q2",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 5(1)(e)",
+  "statement": "The AI Act's only scraping prohibition concerns facial images for facial recognition databases."
+ },
+ {
+  "id": "Q2-EU-4",
+  "question": "Q2",
+  "jurisdiction": "EU",
+  "provisions": "Code of Practice, Measure 1.2",
+  "statement": "Signatories' crawlers do not circumvent effective technological measures and avoid sites recognised as persistently infringing."
+ },
+ {
+  "id": "Q2-EU-5",
+  "question": "Q2",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 3(1), 4(1); Recital 14",
+  "statement": "Content made available without the rightholder’s authorisation is not lawfully accessible, so copies made from it are covered by neither exception and require authorisation."
+ },
+ {
+  "id": "Q2-DE-1",
+  "question": "Q2",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 44b(2)",
+  "statement": "Lawful access is required for the general TDM exception."
+ },
+ {
+  "id": "Q2-FR-1",
+  "question": "Q2",
+  "jurisdiction": "FR",
+  "provisions": "CPI L122-5-3 II, III",
+  "statement": "Lawful access is required under both the research and the general exception."
+ },
+ {
+  "id": "Q3-KZ-1",
+  "question": "Q3",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(3)",
+  "statement": "The use of works for training does not fall within the cases of free use of works for educational or scientific purposes."
+ },
+ {
+  "id": "Q3-KZ-2",
+  "question": "Q3",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(3); CL Arts. 19(1)(1), 20",
+  "statement": "There is no research-specific regime: research organisations cannot rely on quotation for scientific purposes or reprographic reproduction for research and are subject to Art. 23(5) like commercial developers."
+ },
+ {
+  "id": "Q3-KZ-3",
+  "question": "Q3",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5)",
+  "statement": "The trainer’s status and purpose are irrelevant under Art. 23(5); what matters is whether a valid prohibition exists."
+ },
+ {
+  "id": "Q3-EU-1",
+  "question": "Q3",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 2(1), 3, 7(1)",
+  "statement": "Research organisations and cultural heritage institutions benefit, for scientific research, from an exception that rightholders cannot override by reservation and that contracts cannot exclude."
+ },
+ {
+  "id": "Q3-EU-2",
+  "question": "Q3",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 2(1)",
+  "statement": "The research exception is unavailable where an undertaking with decisive influence enjoys preferential access to the results."
+ },
+ {
+  "id": "Q3-EU-3",
+  "question": "Q3",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 2(1); LG Hamburg 310 O 227/23; OLG Hamburg 5 U 104/24",
+  "statement": "Research status in partnership structures depends on governance and access to results; both Hamburg courts treated a non-profit association compiling an image–text dataset as a research organisation, the appellate court holding it sufficient that the dataset aimed at future gains in knowledge."
+ },
+ {
+  "id": "Q3-DE-1",
+  "question": "Q3",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 60d",
+  "statement": "Research exception for research organisations (not those cooperating with a company that has decisive influence and preferential access), heritage institutions and non-commercial individual researchers; a reservation does not apply."
+ },
+ {
+  "id": "Q3-DE-2",
+  "question": "Q3",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 44b",
+  "statement": "General exception for anyone and any purpose, subject to reservation."
+ },
+ {
+  "id": "Q3-FR-1",
+  "question": "Q3",
+  "jurisdiction": "FR",
+  "provisions": "CPI L122-5-3 II",
+  "statement": "Research exception for research organisations, public libraries, museums, archives and heritage institutions, or others on their behalf; excluded where a shareholder or partner undertaking has privileged access to the results; an opposition does not apply."
+ },
+ {
+  "id": "Q3-FR-2",
+  "question": "Q3",
+  "jurisdiction": "FR",
+  "provisions": "CPI L122-5-3 III",
+  "statement": "General exception for anyone and any purpose, subject to the author's opposition."
+ },
+ {
+  "id": "Q4-KZ-1",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 23(5), 1(14)",
+  "statement": "Training is permitted only in the absence of a prohibition by the author or rightholder expressed in machine-readable form, i.e., a form providing information that allows its automated reading and processing by AI systems or other software."
+ },
+ {
+  "id": "Q4-KZ-2",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 22(2), 23(5)",
+  "statement": "The requirement that machine-readable forms ensure unambiguous and automatic recognition of the relevant conditions is applied to prohibitions under Art. 23(5) (systematic reading); a natural-language clause in website terms is therefore unlikely to qualify."
+ },
+ {
+  "id": "Q4-KZ-3",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "Order No. 202/НҚ, paras. 4–5; AIL Art. 22(3)",
+  "statement": "When developed, every machine-readable form must conform to one or more data-structuring formats (XML, JSON, RDF, CSV, YAML, JSON-LD), have an approved data schema, use UTF-8 encoding, have machine-verifiable fields and carry machine-readable metadata; the Rules name no reservation protocol and create no registry."
+ },
+ {
+  "id": "Q4-KZ-4",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5)",
+  "statement": "On a literal reading, the condition attaches to each use for training, so a prohibition expressed after collection but before a training run bars that run."
+ },
+ {
+  "id": "Q4-KZ-5",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5)",
+  "statement": "The power to prohibit belongs to the author or the rightholder, so an author who has assigned the exclusive rights retains, on the wording, the power to object."
+ },
+ {
+  "id": "Q4-KZ-6",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5)",
+  "statement": "Only a prohibition in machine-readable form defeats the permission, and the requirement applies to all works, whether online or offline."
+ },
+ {
+  "id": "Q4-KZ-7",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 23(5), 1(14); Order No. 202/НҚ",
+  "statement": "Neither the AI Law nor the Rules provide a channel through which a prohibition can be attached to works available only offline."
+ },
+ {
+  "id": "Q4-KZ-8",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "Order No. 202/НҚ, paras. 8, 9, 11, 12",
+  "statement": "The Rules frame the application of machine-readable forms from the side of the data processor: forms are applied in automated collection and processing (para. 8) according to their conditions of use, including the training condition of AIL Art. 23(5), which para. 9 restates; application involves identifying and authenticating the data source, checking the integrity and authenticity of the form, parsing it and validating it against schemas and metadata (para. 11); and the owner or possessor of the AI system decides which types of forms to apply (para. 12)."
+ },
+ {
+  "id": "Q4-KZ-9",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "Order No. 202/НҚ, para. 5; AIL Arts. 1(14), 22(3), 23(5)",
+  "statement": "Whether the format requirements of para. 5 condition the validity of a prohibition under Art. 23(5) is doubtful: the Rules regulate the procedure for developing forms, while Art. 23(5) and the definition in Art. 1(14) require only automated readability. On a literal reading, a plain-text robots.txt file and natural-language terms would not qualify, while a JSON-based signal such as a TDMRep file could."
+ },
+ {
+  "id": "Q4-KZ-10",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "Order No. 202/НҚ, para. 12; AIL Art. 23(5); Law \"On Legal Acts\" Art. 12(1)",
+  "statement": "Para. 12 cannot entitle the owner of an AI system to disregard a prohibition that is valid under Art. 23(5): an order cannot narrow a statutory condition, and the higher-level act prevails."
+ },
+ {
+  "id": "Q4-KZ-11",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 1(14), 23(5)",
+  "statement": "A prohibition printed in or on a copy of a work is not in machine-readable form and does not defeat the permission."
+ },
+ {
+  "id": "Q4-KZ-12",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 1(14), 22(2), 23(5)",
+  "statement": "Whether a machine-readable prohibition published apart from the work (for example, on the author’s website or in a registry) binds a trainer that digitises a printed copy is not addressed; on Arts. 1(14) and 23(5) it should, where the trainer can identify it by automated means."
+ },
+ {
+  "id": "Q4-KZ-13",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "CL Art. 9(1)",
+  "statement": "The emergence and exercise of copyright require no registration of the work, no special formalisation of the work and no compliance with any formalities."
+ },
+ {
+  "id": "Q4-KZ-14",
+  "question": "Q4",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 2(2), 23(5); CL Art. 9(1); Berne Art. 5(2)–(3); TRIPS Art. 9(1); WCT Art. 1(4); Law \"On Legal Acts\" Art. 12(3)",
+  "statement": "Whether making the author’s only effective objection depend on a machine-readable form is a formality that Art. 5(2) of the Berne Convention prohibits is disputed; the prohibition protects only works whose country of origin is another Union country (Art. 5(3)). The exposure is greatest for works with no practicable machine-readable channel (print-only works) and under readings that extend the permission to copies within the international reproduction right (Reading A); domestically, the AI Law as the later act of the same level can derogate from CL Art. 9(1)."
+ },
+ {
+  "id": "Q4-EU-1",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(3)",
+  "statement": "The use must not have been expressly reserved by rightholders in an appropriate manner, such as machine-readable means in the case of content made publicly available online."
+ },
+ {
+  "id": "Q4-EU-2",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 53(1)(c)",
+  "statement": "GPAI providers must maintain a policy that identifies and complies with Art. 4(3) reservations, including through state-of-the-art technologies."
+ },
+ {
+  "id": "Q4-EU-3",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(3), Recital 18; UrhG § 44b(3); CPI R122-28",
+  "statement": "The effect of natural-language reservations is disputed: Recital 18 names the terms and conditions of a website or a service among machine-readable means, and France admits an opposition by any means, including website terms of use, whereas a German appellate court held a natural-language reservation insufficient for a 2021 download."
+ },
+ {
+  "id": "Q4-EU-4",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "Code of Practice, Measure 1.3",
+  "statement": "Signatories' crawlers follow robots.txt under RFC 9309 and other appropriate machine-readable protocols."
+ },
+ {
+  "id": "Q4-EU-5",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(3)",
+  "statement": "Whether a website operator holding no rights can reserve for hosted content is unsettled."
+ },
+ {
+  "id": "Q4-EU-6",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4",
+  "statement": "Each reproduction must satisfy the conditions of Art. 4 when it is made, so a reservation in place when a copy is made defeats the exception for that copy."
+ },
+ {
+  "id": "Q4-EU-7",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "RFC 9309; TDMRep; IETF AI Preferences drafts",
+  "statement": "No protocol is designated in EU legislation as the mandatory form of a reservation: RFC 9309 carries no AI-specific semantics, TDMRep is a W3C Community Group report, and the IETF drafts had not become an RFC at the cut-off date."
+ },
+ {
+  "id": "Q4-EU-8",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 56(6) (amended by Regulation (EU) 2026/1744)",
+  "statement": "Art. 56(6) provides for the assessment of the adequacy of codes of practice; the adequacy of the GPAI Code of Practice was confirmed on 1 August 2025, and the Code remains voluntary."
+ },
+ {
+  "id": "Q4-EU-9",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(2)–(3)",
+  "statement": "No provision fixes when a reservation is assessed for uses of copies already made."
+ },
+ {
+  "id": "Q4-EU-10",
+  "question": "Q4",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(3), Recital 18",
+  "statement": "For content not made publicly available online, rights may be reserved by other appropriate means, such as contractual agreements or a unilateral declaration, so a reservation printed in a book is an express reservation."
+ },
+ {
+  "id": "Q4-DE-1",
+  "question": "Q4",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 44b(3)",
+  "statement": "A reservation for works available online is effective only if made in machine-readable form."
+ },
+ {
+  "id": "Q4-DE-2",
+  "question": "Q4",
+  "jurisdiction": "DE",
+  "provisions": "OLG Hamburg 5 U 104/24",
+  "statement": "A photo agency's natural-language reservation in its terms of use did not satisfy § 44b(3) at the time of the 2021 download, because a reservation must be interpretable by machines and mere detectability is not enough."
+ },
+ {
+  "id": "Q4-FR-1",
+  "question": "Q4",
+  "jurisdiction": "FR",
+  "provisions": "CPI R122-28",
+  "statement": "An opposition need not be reasoned and may be expressed by any means; for content online, notably by machine-readable processes, including metadata and website terms of use."
+ },
+ {
+  "id": "Q5-KZ-1",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "CL Art. 32(4)–(5)",
+  "statement": "Rights not expressly transferred are deemed not transferred; rights to uses unknown when the contract was concluded cannot be transferred."
+ },
+ {
+  "id": "Q5-KZ-2",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(4)",
+  "statement": "Whether copies made for and during training need a licence depends on the reading of Art. 23(4): none under Reading A; almost every copy under Reading B; under Reading C (working hypothesis), none for transient training copies, but a licence is needed to retain or share the corpus or to use outputs that reproduce works."
+ },
+ {
+  "id": "Q5-KZ-3",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "CL Art. 32(4)–(5); AIL Art. 23(4)",
+  "statement": "Under Reading B, or for copies not necessary for training, a licence concluded before 2026 that is silent on AI training cannot be read as authorising the copying."
+ },
+ {
+  "id": "Q5-KZ-4",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "Contract law; AIL Art. 23(4)–(5)",
+  "statement": "An express licence restriction binds contractually whatever the reading of Art. 23(4)."
+ },
+ {
+  "id": "Q5-KZ-5",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 27(1)–(2)",
+  "statement": "Owners and possessors of data libraries may control their use for training within the declared purposes, obtain information on the principles of operation of models trained on the libraries they provided, to the extent necessary to confirm compliance with the conditions of use, and set the conditions of access; they must comply with personal-data and copyright legislation."
+ },
+ {
+  "id": "Q5-KZ-6",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "CL Arts. 18–26, 24(1)(1), 25",
+  "statement": "The limitations of the Copyright Law contain no general TDM exception and no general exception for temporary copies; the only exceptions for technical copies are narrow: recording and storage in computer memory by the lawful possessor of a program or database (Art. 24(1)(1)) and broadcasters’ ephemeral recordings (Art. 25)."
+ },
+ {
+  "id": "Q5-KZ-7",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "CL Art. 16(6); AIL Art. 2(2); Berne Art. 9(2); WCT Art. 10; TRIPS Art. 13",
+  "statement": "Readings A and C operate in substance as exceptions to the reproduction right. Whether the international three-step test reaches copies made for training is doubtful, but Kazakh law makes it relevant through CL Art. 16(6), which restates its second and third steps for Arts. 18–26, and AIL Art. 2(2), which gives ratified treaties priority over the AI Law. Art. 23 can operate outside the closed list of CL Art. 16(6) (Q5-KZ-13) but not outside the treaties; Reading C, the narrowest reading that gives Art. 23(5) effect, is the easiest to defend."
+ },
+ {
+  "id": "Q5-KZ-8",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 27(3)",
+  "statement": "Data libraries are used within predetermined lawful purposes."
+ },
+ {
+  "id": "Q5-KZ-9",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 2(2); Constitution of 2026 Art. 5(3)",
+  "statement": "International treaties ratified by Kazakhstan prevail over the AI Law; the Constitution of 2026 leaves the effect of treaties to statute."
+ },
+ {
+  "id": "Q5-KZ-10",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5)",
+  "statement": "A licence that is silent on AI training leaves the permission of Art. 23(5) available."
+ },
+ {
+  "id": "Q5-KZ-11",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "Civil Code Art. 964(1), (3)",
+  "statement": "Others may use an object of exclusive rights with the rightholder’s consent or in other cases provided by laws, and restrictions of exclusive rights are admissible in the cases, limits and manner established by the Civil Code and other legislative acts."
+ },
+ {
+  "id": "Q5-KZ-12",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "Law \"On Legal Acts\" Arts. 10(2), 12(1)–(3)",
+  "statement": "Codes rank above laws; where norms of acts of different levels conflict, the higher-level act prevails; norms of laws that diverge from codes apply only after the codes are amended; where acts of the same level conflict, the act enacted later prevails. The Law contains no rule giving priority to the more specific act."
+ },
+ {
+  "id": "Q5-KZ-13",
+  "question": "Q5",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(3)–(5); Civil Code Art. 964(1), (3); CL Art. 16(6); Law \"On Legal Acts\" Art. 12(2)–(3)",
+  "statement": "Because Civil Code Art. 964 lets laws create permitted uses and restrictions of exclusive rights, Art. 23 of the AI Law does not diverge from the Code, and Art. 12(2) of the Law \"On Legal Acts\" is not engaged; between the AI Law and the Copyright Law, acts of the same level, the later act prevails (Art. 12(3)), so Art. 23 operates outside the closed list of CL Art. 16(6)."
+ },
+ {
+  "id": "Q5-EU-1",
+  "question": "Q5",
+  "jurisdiction": "EU",
+  "provisions": "InfoSoc Directive Art. 2",
+  "statement": "Reproduction requires authorisation unless an exception applies."
+ },
+ {
+  "id": "Q5-EU-2",
+  "question": "Q5",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 7(1)",
+  "statement": "Contractual provisions contrary to Art. 3 are unenforceable."
+ },
+ {
+  "id": "Q5-EU-3",
+  "question": "Q5",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4; Recital 18",
+  "statement": "A licence silent on TDM leaves Art. 4 available."
+ },
+ {
+  "id": "Q5-EU-4",
+  "question": "Q5",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 4(3), 7(1); Recital 18",
+  "statement": "Art. 4 is not protected against contractual override, and an express licence restriction on a use operates as a reservation for Art. 4."
+ },
+ {
+  "id": "Q5-DE-1",
+  "question": "Q5",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 60g(1)",
+  "statement": "The rightholder cannot rely on agreements that restrict uses permitted under § 60d; for § 44b, contractual restriction is possible."
+ },
+ {
+  "id": "Q6-KZ-1",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 1(2), 27(5)",
+  "statement": "Information on the manufacturer of a data library must be indicated in machine-readable form when the library is created and when it is transferred, regardless of subsequent transfers of ownership or possession."
+ },
+ {
+  "id": "Q6-KZ-2",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 1(1), 27(5)",
+  "statement": "The attribution duty extends to self-compiled corpora, including web corpora, because the definition of a data library covers any structured or grouped data suitable for training."
+ },
+ {
+  "id": "Q6-KZ-3",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 27(3)",
+  "statement": "The broad reading of Art. 27(3), under which every training run would have to rest on libraries provided by owners or possessors of data, is rejected because it would contradict the opt-out logic of Art. 23(5)."
+ },
+ {
+  "id": "Q6-KZ-4",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 20(2)(1)",
+  "statement": "An audit of an AI system assesses the quality and lawfulness of the use of data libraries applied for training."
+ },
+ {
+  "id": "Q6-KZ-5",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL; CL",
+  "statement": "No provision limits the retention of training copies or requires their deletion, so no such duty arises."
+ },
+ {
+  "id": "Q6-KZ-6",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "Digital Code Arts. 1(2), 2, 16",
+  "statement": "The Digital Code’s freedom to create, collect, process and use digital data applies unless otherwise established by laws, and property relations remain governed by civil legislation, so its priority clause (Art. 2) does not override copyright."
+ },
+ {
+  "id": "Q6-KZ-7",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "Digital Code Art. 17",
+  "statement": "Open data, defined as machine-readable data intended for free use, processing and republication, have a statutory basis for reuse."
+ },
+ {
+  "id": "Q6-KZ-8",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 23(5), 27(5); CL Arts. 48–49",
+  "statement": "Whether content whose prohibition status cannot be established (records of unknown provenance) may be used for training, and who bears the risk, is not addressed by any provision of the coded corpus; the general rules of civil procedure on the burden of proof were not coded, so the question lies at the boundary of the corpus."
+ },
+ {
+  "id": "Q6-KZ-9",
+  "question": "Q6",
+  "jurisdiction": "KZ",
+  "provisions": "Digital Code No. 255-VIII (all article titles screened; Arts. 1, 2, 16, 17, 20, 23, 30 read)",
+  "statement": "The Digital Code contains no TDM or training exception."
+ },
+ {
+  "id": "Q6-EU-1",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 3(2)",
+  "statement": "Copies made under Art. 3 must be stored securely and may be retained for scientific research, including verification."
+ },
+ {
+  "id": "Q6-EU-2",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(2)",
+  "statement": "Copies made under Art. 4 may be kept for as long as is necessary for the purposes of TDM."
+ },
+ {
+  "id": "Q6-EU-3",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Annex XI",
+  "statement": "Technical documentation of GPAI models covers the type and provenance of training data and how the data were obtained and selected."
+ },
+ {
+  "id": "Q6-EU-4",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "DSM Arts. 3–4; AI Act Art. 53(1)(c)",
+  "statement": "Whether content whose reservation status or lawful access cannot be established may be used under Arts. 3–4, and who bears the risk, is not addressed by any provision of the EU-level corpus; national procedural rules were not coded, so the question lies at the boundary of the corpus."
+ },
+ {
+  "id": "Q6-EU-5",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "DSM Art. 4(2)–(3)",
+  "statement": "Whether copies lawfully made before a reservation may be kept and reused for later training runs is debated: Art. 4(2) permits retention for as long as necessary for TDM, and a later reservation may be read as ending that necessity."
+ },
+ {
+  "id": "Q6-EU-6",
+  "question": "Q6",
+  "jurisdiction": "EU",
+  "provisions": "DSM Directive; AI Act",
+  "statement": "EU law imposes no duty to identify the maker of a training dataset when the dataset is transferred."
+ },
+ {
+  "id": "Q6-DE-1",
+  "question": "Q6",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 44b(2)",
+  "statement": "Copies made under the general exception must be deleted when no longer necessary."
+ },
+ {
+  "id": "Q6-DE-2",
+  "question": "Q6",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 60d(5)",
+  "statement": "Research organisations and heritage institutions may retain copies securely for as long as the research requires."
+ },
+ {
+  "id": "Q6-DE-3",
+  "question": "Q6",
+  "jurisdiction": "DE",
+  "provisions": "UrhG § 44b(3); OLG Hamburg 5 U 104/24",
+  "statement": "The party relying on the TDM exception bears the burden of showing that no reservation was declared, and the rightholder bears a secondary burden of presenting the reservation and its form, including its machine-readability at the time of use."
+ },
+ {
+  "id": "Q6-FR-1",
+  "question": "Q6",
+  "jurisdiction": "FR",
+  "provisions": "CPI L122-5-3 III; R122-27",
+  "statement": "Copies made under the general exception are stored securely and destroyed at the end of the mining; on request, the miner gives rightholders documents proving secure storage and destruction."
+ },
+ {
+  "id": "Q6-FR-2",
+  "question": "Q6",
+  "jurisdiction": "FR",
+  "provisions": "CPI L122-5-3 II",
+  "statement": "Copies made under the research exception are stored securely and retained for research only."
+ },
+ {
+  "id": "Q7-KZ-1",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL (no such provision)",
+  "statement": "There is no duty to publish a summary of the content used for training or to maintain a policy for complying with copyright."
+ },
+ {
+  "id": "Q7-KZ-2",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 21(1)–(3)",
+  "statement": "Users must be informed that goods and services involve AI systems; synthetic outputs may be distributed only if labelled in machine-readable form and accompanied by a visual or other warning; owners or possessors of the AI system are responsible for informing users."
+ },
+ {
+  "id": "Q7-KZ-3",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 27(1)",
+  "statement": "Owners and possessors of data libraries may obtain information on the principles of operation of AI models trained on the libraries they provided, to the extent necessary to confirm compliance with the conditions of use (bilateral information right)."
+ },
+ {
+  "id": "Q7-KZ-4",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "Law \"On Legal Acts\" Arts. 47(1), 48(1)",
+  "statement": "Kazakh normative acts apply throughout the territory of Kazakhstan and extend to Kazakh citizens and legal entities and to foreign persons and legal entities located in its territory."
+ },
+ {
+  "id": "Q7-KZ-5",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 21(2); Law \"On Legal Acts\" Art. 48(1)",
+  "statement": "Whether Art. 21(2) reaches a provider established abroad that offers a generative service to users in Kazakhstan without being located there is not settled: the outputs are distributed in Kazakhstan, but Art. 48(1) extends Kazakh acts to foreign legal entities located in its territory."
+ },
+ {
+  "id": "Q7-KZ-6",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 15(2)(3)",
+  "statement": "Owners and possessors of AI systems must keep documentation on the system, depending on its impact on safety, rights and public order, in accordance with a list of documentation on AI systems."
+ },
+ {
+  "id": "Q7-KZ-7",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 15(2)(3)",
+  "statement": "Whether the documentation must cover training data is determined by the list of documentation, a secondary act that was not part of the coded corpus."
+ },
+ {
+  "id": "Q7-KZ-8",
+  "question": "Q7",
+  "jurisdiction": "KZ",
+  "provisions": "AIL (no such provision)",
+  "statement": "The AI Law has no regime for general-purpose AI models: no duties attach to their placement, modification or fine-tuning as such, and there is no transitional regime for models trained before 18 Jan 2026."
+ },
+ {
+  "id": "Q7-EU-1",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 53(1)(a)–(d)",
+  "statement": "GPAI providers keep technical documentation for authorities, inform downstream providers, maintain a copyright policy and publish a sufficiently detailed summary of the content used for training, using the AI Office template."
+ },
+ {
+  "id": "Q7-EU-2",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 53(2)",
+  "statement": "Providers of open-source models are exempt from points (a) and (b) only, and not at all if the model presents systemic risk."
+ },
+ {
+  "id": "Q7-EU-3",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "Template C(2025) 5235",
+  "statement": "The template is mandatory; it asks for data sources by category, the measures taken to respect TDM reservations and, for crawled data, the top 10% of domain names by content size (for SMEs, the top 5% or 1,000 domains, whichever is lower); where the model is further trained, the summary is updated at six-month intervals or sooner if a materially significant update is needed."
+ },
+ {
+  "id": "Q7-EU-4",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 111(3)",
+  "statement": "Models placed on the market before 2 August 2025 must comply by 2 August 2027."
+ },
+ {
+  "id": "Q7-EU-5",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "Guidelines C(2025) 5045",
+  "statement": "Providers of legacy models need not retrain or unlearn where this is impossible or disproportionate, provided that they disclose the gaps; a modifier using more than one third of the original compute becomes provider for the modification."
+ },
+ {
+  "id": "Q7-EU-6",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Arts. 50(2), 111(4)",
+  "statement": "Providers of AI systems generating synthetic content must mark it in a machine-readable format; systems placed on the market before 2 August 2026 have until 2 December 2026."
+ },
+ {
+  "id": "Q7-EU-7",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Recital 107",
+  "statement": "The public summary is meant to be generally comprehensive in scope instead of technically detailed; it is neither a licence nor an inventory of works."
+ },
+ {
+  "id": "Q7-EU-8",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 113",
+  "statement": "Chapter V on GPAI models applies from 2 August 2025 and Art. 101 from 2 August 2026."
+ },
+ {
+  "id": "Q7-EU-9",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "Regulation (EU) 2026/1744",
+  "statement": "The Digital Omnibus on AI left Arts. 53, 101 and 111(3) of the AI Act unchanged."
+ },
+ {
+  "id": "Q7-EU-10",
+  "question": "Q7",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 54(1), (6)",
+  "statement": "Providers established in third countries appoint, by written mandate, an authorised representative established in the Union before placing a GPAI model on the Union market; the obligation does not apply to models released under a free and open-source licence unless they present systemic risk."
+ },
+ {
+  "id": "Q8-KZ-1",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "CL Arts. 48–49",
+  "statement": "Infringement gives rise to judicial remedies, including damages, recovery of the infringer's income or, at the rightholder's choice, compensation of 100 to 15,000 monthly calculation indices, and the seizure and destruction of infringing copies and equipment."
+ },
+ {
+  "id": "Q8-KZ-2",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "Criminal Code Art. 198",
+  "statement": "Criminal liability is provided for copyright infringement."
+ },
+ {
+  "id": "Q8-KZ-3",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 30",
+  "statement": "The AI Law refers liability for breaches of AI legislation to the laws (Art. 30), and the coded corpus contains no sanction specific to training in breach of Art. 23(5)."
+ },
+ {
+  "id": "Q8-KZ-4",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 23(4)–(5); CL Arts. 48–49",
+  "statement": "The qualification of training against a prohibition turns on the reading of Art. 23(4): under Reading A it would violate the AI Law without infringing an exclusive right, leaving the remedy unclear; under Readings B and C it would be an unauthorised use subject to CL Arts. 48–49."
+ },
+ {
+  "id": "Q8-KZ-5",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "CL Arts. 2(19), 49",
+  "statement": "Whether model parameters are \"copies\" subject to seizure or destruction is not addressed by any Kazakh source; the definition of reproduction, which includes any permanent or temporary storage of works in any material form, supports treating parameters that memorise works as copies."
+ },
+ {
+  "id": "Q8-KZ-6",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "Civil Code Art. 1120",
+  "statement": "Rights in intellectual property are governed by the law of the country where their protection is sought; contracts on intellectual property follow the conflict rules for contracts."
+ },
+ {
+  "id": "Q8-KZ-7",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Arts. 1–31",
+  "statement": "The AI Law contains no clause on its territorial reach."
+ },
+ {
+  "id": "Q8-KZ-8",
+  "question": "Q8",
+  "jurisdiction": "KZ",
+  "provisions": "AIL Art. 23(5); Civil Code Art. 1120(1)",
+  "statement": "Under Civil Code Art. 1120(1) and the territoriality of copyright, Art. 23(5) governs training performed in Kazakhstan and, for a model trained abroad and offered in Kazakhstan, only the acts performed in Kazakhstan (storing copies, fine-tuning, outputs that reproduce works)."
+ },
+ {
+  "id": "Q8-EU-1",
+  "question": "Q8",
+  "jurisdiction": "EU",
+  "provisions": "Directive 2004/48/EC",
+  "statement": "Infringement is enforced under national law implementing the Enforcement Directive."
+ },
+ {
+  "id": "Q8-EU-2",
+  "question": "Q8",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Art. 101",
+  "statement": "The Commission may fine GPAI providers up to 3% of annual worldwide turnover or EUR 15 million, whichever is higher; the power applies since 2 August 2026 for models placed on the market after 2 August 2025."
+ },
+ {
+  "id": "Q8-EU-3",
+  "question": "Q8",
+  "jurisdiction": "EU",
+  "provisions": "AI Act Arts. 53, 101",
+  "statement": "The AI Office assesses whether a provider has an adequate policy and a compliant summary, not whether a particular work was infringed; a provider can comply with Art. 53 and still be liable for infringement, and the reverse."
+ },
+ {
+  "id": "Q8-EU-4",
+  "question": "Q8",
+  "jurisdiction": "EU",
+  "provisions": "Rome II Art. 8",
+  "statement": "Infringement is governed by the law of the country for which protection is claimed."
+ },
+ {
+  "id": "Q8-EU-5",
+  "question": "Q8",
+  "jurisdiction": "EU",
+  "provisions": "Rome II Art. 8; AI Act Recital 106; LG München I 42 O 763/25",
+  "statement": "The location of training acts is unsettled: the Regional Court of Munich I assessed training performed in the United States under United States law and treated models stored in Germany as reproductions under German law; Recital 106 extends the copyright-policy obligation to models trained abroad without determining which copyright law governs the training acts."
+ }
+]

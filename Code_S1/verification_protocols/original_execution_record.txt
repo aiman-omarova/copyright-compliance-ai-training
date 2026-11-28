@@ -1,0 +1,65 @@
+Execution sequence record
+=========================
+
+This file records the sequence of work as stated by the authors.
+It is an author statement of the order of tasks, not a set of
+contemporaneous development logs with file timestamps.
+
+Current manuscript author list (26 November 2026): Aiman B. Omarova, Sholpan B. Malikova, Gulmira Galievna Nurahmetova, Dinara Tursynkulova, Beknur Yerzhanuly Abdirazak
+Original author list recorded for the historical execution record: Sholpan B. Malikova, Aiman B. Omarova, Serik B. Malikov, Ainash A. Seitzhan
+
+Stage 1 — Code development, coding and design (before 26 October 2026)
+-----------------------------------------------------------------------
+Performed by the authors:
+- Coding of 127 statements and 60 component outcomes from primary legal texts.
+- Development of the codebook (Table S2a), including Rule A.
+- Design of scenario components and the log of conflicting readings (Table S4).
+- Writing and testing of the pilot, decision-model, copy-lifecycle
+  and related analysis scripts (on earlier or synthetic inputs for development).
+- Consistency review of the earlier decision-table draft (five defects identified).
+
+Outputs of this stage (before later revisions):
+- Initial versions of the codebook and coded answers (later published
+  as csv/TableS2a_codebook.csv and csv/TableS2b_coded_answers.csv
+  after Stage 3 additions and class changes).
+- csv/TableS3_scenario_sheets.csv, csv/TableS3b_scenario_components.csv
+- csv/TableS4_conflicting_readings_log.csv
+- pilot/ and corpus/ scripts (development versions)
+
+Note: the published Table S2a includes Rule S (added in Stage 3) and
+Table S2b includes the two class changes decided in Stage 3.
+The files as stored in csv/ are the final versions.
+
+Stage 1b — Archival data collection for the pilot (26–27 October 2026)
+-----------------------------------------------------------------------
+Collection of the final Internet Archive snapshots used for the pilot
+measurement (Section 3.6). The scripts written in Stage 1 were then
+run on these collected data to produce the results reported in the
+article and supplementary tables.
+
+Stage 2 — Rule-reproducibility check (26–27 October 2026)
+---------------------------------------------------------
+The two re-coders (Section 3.10 of the article) re-coded the materials supplied
+by the authors. Outputs: recoding/coder_A.json, coder_B.json,
+csv/TableS6_reproducibility_check.csv.
+
+Stage 3 — Author decisions after the check (after 27 October 2026)
+------------------------------------------------------------------
+Performed by the authors:
+- Adjudication of disagreements against the written rules
+  (two class changes, two outcome changes).
+- Addition of Rule S (codifying treatment already applied; no class
+  changed solely by the addition).
+- Writing and first run of agreement.py on the stored coder JSON files
+  (produced stats.json).
+- Writing and first run of keyword_baseline.py (78% / 67% figures).
+
+Stage 4 — Consistency re-runs (28 October 2026)
+-----------------------------------------------
+Re-execution of the author-written scripts confirmed that the stored
+results are reproducible. Protocols: *_rerun.txt in this folder.
+
+The primary CSV files listed under Stage 1 are the authors’ work product.
+Only the Stage 2 files contain outputs of the re-coders.
+The final pilot results reflect runs performed after the archival data
+were collected on 26–27 October 2026.

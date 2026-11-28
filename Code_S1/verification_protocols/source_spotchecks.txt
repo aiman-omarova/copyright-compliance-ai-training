@@ -1,0 +1,15 @@
+Protocol: source spot-checks
+============================
+Date: 28 October 2026
+
+Legal citations re-checked against primary texts (4):
+  - CL Art. 2(19) (Kazakhstan)
+  - AIL Art. 23(3)–(5)
+  - DSM Directive Art. 2(2), Art. 3, Art. 4
+  - AI Act Art. 53(1)(d)
+All matched the statements in the manuscript and Table S1.
+
+Bibliographic entries re-checked via DOI (3):
+  All resolved and matched the reference list.
+
+Checked by: authors

@@ -1,0 +1,800 @@
+{
+ "flow": {
+  "KZ": {
+   "sampled": 60,
+   "snapshot": 30,
+   "no_capture": 30,
+   "blocked": [],
+   "not_robots_text": []
+  },
+  "DE": {
+   "sampled": 30,
+   "snapshot": 29,
+   "no_capture": 0,
+   "blocked": [
+    "https://www.immowelt.de"
+   ],
+   "not_robots_text": []
+  },
+  "FR": {
+   "sampled": 30,
+   "snapshot": 22,
+   "no_capture": 6,
+   "blocked": [
+    "https://www.intersport.fr",
+    "https://www.transfermarkt.fr"
+   ],
+   "not_robots_text": []
+  }
+ },
+ "timing_2026": {
+  "KZ": {
+   "n": 30,
+   "median": 165.0,
+   "q1": 4.5,
+   "q3": 186.25,
+   "min": -4,
+   "max": 283,
+   "within_30": 11,
+   "within_90": 12,
+   "after_cutoff": 1,
+   "more_than_150": 17
+  },
+  "DE": {
+   "n": 29,
+   "median": 161,
+   "q1": 11.0,
+   "q3": 165.0,
+   "min": -1,
+   "max": 202,
+   "within_30": 9,
+   "within_90": 10,
+   "after_cutoff": 2,
+   "more_than_150": 17
+  },
+  "FR": {
+   "n": 22,
+   "median": 161.0,
+   "q1": 11.75,
+   "q3": 165.0,
+   "min": -1,
+   "max": 274,
+   "within_30": 9,
+   "within_90": 10,
+   "after_cutoff": 1,
+   "more_than_150": 12
+  },
+  "EU": {
+   "n": 51,
+   "median": 161,
+   "q1": 11.0,
+   "q3": 165.0,
+   "min": -1,
+   "max": 274,
+   "within_30": 18,
+   "within_90": 20,
+   "after_cutoff": 3,
+   "more_than_150": 29
+  },
+  "all": {
+   "n": 81,
+   "median": 161,
+   "q1": 11.0,
+   "q3": 165.0,
+   "within_30": 29,
+   "within_90": 32,
+   "more_than_90_before": 49
+  }
+ },
+ "shares": {
+  "KZ": {
+   "n": 30,
+   "class1": {
+    "k": 1,
+    "n": 30,
+    "p": 0.03333333333333333,
+    "ci95": [
+     0.005908437994857381,
+     0.16670751396958874
+    ]
+   },
+   "class1_extended": {
+    "k": 2,
+    "n": 30,
+    "p": 0.06666666666666667,
+    "ci95": [
+     0.01847663532769335,
+     0.2132381772107209
+    ]
+   },
+   "any_signal": {
+    "k": 3,
+    "n": 30,
+    "p": 0.1,
+    "ci95": [
+     0.03459925995971615,
+     0.2562144131526662
+    ]
+   },
+   "ai_specific": {
+    "k": 1,
+    "n": 30,
+    "p": 0.03333333333333333,
+    "ci95": [
+     0.005908437994857381,
+     0.16670751396958874
+    ]
+   }
+  },
+  "DE": {
+   "n": 29,
+   "class1": {
+    "k": 13,
+    "n": 29,
+    "p": 0.4482758620689655,
+    "ci95": [
+     0.2841291114874579,
+     0.6245233293193238
+    ]
+   },
+   "class1_extended": {
+    "k": 16,
+    "n": 29,
+    "p": 0.5517241379310345,
+    "ci95": [
+     0.37547667068067625,
+     0.7158708885125421
+    ]
+   },
+   "any_signal": {
+    "k": 13,
+    "n": 29,
+    "p": 0.4482758620689655,
+    "ci95": [
+     0.2841291114874579,
+     0.6245233293193238
+    ]
+   },
+   "ai_specific": {
+    "k": 13,
+    "n": 29,
+    "p": 0.4482758620689655,
+    "ci95": [
+     0.2841291114874579,
+     0.6245233293193238
+    ]
+   }
+  },
+  "FR": {
+   "n": 22,
+   "class1": {
+    "k": 7,
+    "n": 22,
+    "p": 0.3181818181818182,
+    "ci95": [
+     0.16360387354692477,
+     0.5268177721716065
+    ]
+   },
+   "class1_extended": {
+    "k": 8,
+    "n": 22,
+    "p": 0.36363636363636365,
+    "ci95": [
+     0.19732972772607896,
+     0.5704865065628195
+    ]
+   },
+   "any_signal": {
+    "k": 8,
+    "n": 22,
+    "p": 0.36363636363636365,
+    "ci95": [
+     0.19732972772607896,
+     0.5704865065628195
+    ]
+   },
+   "ai_specific": {
+    "k": 7,
+    "n": 22,
+    "p": 0.3181818181818182,
+    "ci95": [
+     0.16360387354692477,
+     0.5268177721716065
+    ]
+   }
+  },
+  "EU": {
+   "n": 51,
+   "class1": {
+    "k": 20,
+    "n": 51,
+    "p": 0.39215686274509803,
+    "ci95": [
+     0.27027144858027696,
+     0.5291508877483494
+    ]
+   },
+   "class1_extended": {
+    "k": 24,
+    "n": 51,
+    "p": 0.47058823529411764,
+    "ci95": [
+     0.34052771426416406,
+     0.6047692865527341
+    ]
+   },
+   "any_signal": {
+    "k": 21,
+    "n": 51,
+    "p": 0.4117647058823529,
+    "ci95": [
+     0.28754192992486893,
+     0.5483490725258254
+    ]
+   },
+   "ai_specific": {
+    "k": 20,
+    "n": 51,
+    "p": 0.39215686274509803,
+    "ci95": [
+     0.27027144858027696,
+     0.5291508877483494
+    ]
+   }
+  }
+ },
+ "shares_within_90_days": {
+  "KZ": {
+   "n": 12,
+   "class1": {
+    "k": 1,
+    "n": 12,
+    "p": 0.08333333333333333,
+    "ci95": [
+     0.014864709450773488,
+     0.35388592179859524
+    ]
+   },
+   "class1_extended": {
+    "k": 2,
+    "n": 12,
+    "p": 0.16666666666666666,
+    "ci95": [
+     0.046964147614822246,
+     0.44803635738467273
+    ]
+   },
+   "any_signal": {
+    "k": 2,
+    "n": 12,
+    "p": 0.16666666666666666,
+    "ci95": [
+     0.046964147614822246,
+     0.44803635738467273
+    ]
+   },
+   "ai_specific": {
+    "k": 1,
+    "n": 12,
+    "p": 0.08333333333333333,
+    "ci95": [
+     0.014864709450773488,
+     0.35388592179859524
+    ]
+   }
+  },
+  "EU": {
+   "n": 20,
+   "class1": {
+    "k": 8,
+    "n": 20,
+    "p": 0.4,
+    "ci95": [
+     0.21880396741419272,
+     0.613422057684794
+    ]
+   },
+   "class1_extended": {
+    "k": 9,
+    "n": 20,
+    "p": 0.45,
+    "ci95": [
+     0.25819502085709295,
+     0.6579179916924003
+    ]
+   },
+   "any_signal": {
+    "k": 8,
+    "n": 20,
+    "p": 0.4,
+    "ci95": [
+     0.21880396741419272,
+     0.613422057684794
+    ]
+   },
+   "ai_specific": {
+    "k": 8,
+    "n": 20,
+    "p": 0.4,
+    "ci95": [
+     0.21880396741419272,
+     0.613422057684794
+    ]
+   }
+  }
+ },
+ "eu_weighted": {
+  "frame_domains": {
+   "de": 492,
+   "fr": 317
+  },
+  "class1": 0.3972995803480438,
+  "any_signal": 0.41511057034692,
+  "changed": 0.19328605816147287,
+  "unweighted": {
+   "class1": 0.39215686274509803,
+   "any_signal": 0.4117647058823529
+  }
+ },
+ "fisher": {
+  "class1": {
+   "EU": [
+    20,
+    51
+   ],
+   "KZ": [
+    1,
+    30
+   ],
+   "p": 0.00020635619277451048
+  },
+  "any_signal": {
+   "EU": [
+    21,
+    51
+   ],
+   "KZ": [
+    3,
+    30
+   ],
+   "p": 0.0028058222047075013
+  },
+  "ai_specific": {
+   "EU": [
+    20,
+    51
+   ],
+   "KZ": [
+    1,
+    30
+   ],
+   "p": 0.00020635619277451048
+  },
+  "changed": {
+   "EU": [
+    9,
+    47
+   ],
+   "KZ": [
+    1,
+    23
+   ],
+   "p": 0.14889976624979867
+  }
+ },
+ "by_site_type": {
+  "news": {
+   "EU": {
+    "n": 21,
+    "class1": 17,
+    "any_signal": 17,
+    "ai_specific": 17
+   },
+   "KZ": {
+    "n": 12,
+    "class1": 1,
+    "any_signal": 2,
+    "ai_specific": 1
+   },
+   "fisher_ai_specific_p": 0.00012284913261844153
+  },
+  "other": {
+   "EU": {
+    "n": 30,
+    "class1": 3,
+    "any_signal": 4,
+    "ai_specific": 3
+   },
+   "KZ": {
+    "n": 18,
+    "class1": 0,
+    "any_signal": 1,
+    "ai_specific": 0
+   },
+   "fisher_ai_specific_p": 0.28191489361702127
+  }
+ },
+ "site_types_missing": [],
+ "kz_signals": [
+  {
+   "origin": "https://elicense.kz",
+   "class1": "",
+   "blanket": true,
+   "generic": "",
+   "type": "other"
+  },
+  {
+   "origin": "https://kaztag.kz",
+   "class1": "Applebot-Extended;Bytespider;CCBot;ClaudeBot;GPTBot;Google-Extended;Meta-ExternalAgent",
+   "blanket": false,
+   "generic": "Content-Signal ai-train=no (robots.txt)",
+   "type": "news"
+  },
+  {
+   "origin": "https://www.uralskweek.kz",
+   "class1": "",
+   "blanket": true,
+   "generic": "",
+   "type": "news"
+  }
+ ],
+ "extended_agents_added": [
+  {
+   "origin": "https://www.gov.kz",
+   "agents": "petalbot"
+  },
+  {
+   "origin": "https://www.airbnb.de",
+   "agents": "imagesiftbot"
+  },
+  {
+   "origin": "https://www.flugrevue.de",
+   "agents": "ai2bot;omgili;timpibot"
+  },
+  {
+   "origin": "https://www.refurbed.de",
+   "agents": "imagesiftbot"
+  },
+  {
+   "origin": "https://www.joueclub.fr",
+   "agents": "anthropic-ai"
+  }
+ ],
+ "clusters": [
+  [
+   "https://www.bunte.de",
+   "https://www.tvspielfilm.de"
+  ]
+ ],
+ "changes_counting_clusters_once": {
+  "changed": 8,
+  "pairs": 46
+ },
+ "managed_template_2026": [
+  "https://kaztag.kz"
+ ],
+ "tdmrep_file_captures": 0,
+ "portal_subdomains": {
+  "KZ": {
+   "sampled": 60,
+   "subdomains": 13,
+   "without_snapshot": 12,
+   "origins": [
+    "https://schedule.buketov.edu.kz",
+    "https://mooc.enu.kz",
+    "https://corp.explus.kz",
+    "https://edu.iqanat.kz",
+    "https://student2.jasedu.kz",
+    "https://knp.kgd.gov.kz",
+    "https://univer.kuam.kz",
+    "https://portal.mobiled.kz",
+    "https://pay.nomapay.kz",
+    "http://web.omega-xxi.kz",
+    "https://cga.qoldau.kz",
+    "https://moodle.sdu.edu.kz",
+    "https://office.sud.kz"
+   ]
+  },
+  "DE": {
+   "sampled": 30,
+   "subdomains": 1,
+   "without_snapshot": 0,
+   "origins": [
+    "https://control-center.1und1.de"
+   ]
+  },
+  "FR": {
+   "sampled": 30,
+   "subdomains": 7,
+   "without_snapshot": 4,
+   "origins": [
+    "https://wwws.airfrance.fr",
+    "https://espace-client.edf.fr",
+    "https://ovale2.ffr.fr",
+    "https://mobi.meetic.fr",
+    "https://marine.meteoconsult.fr",
+    "https://cas.mon-ent-occitanie.fr",
+    "https://moodle2026.u-pariscite.fr"
+   ]
+  }
+ },
+ "no_snapshot_other_origins": {
+  "KZ": 18,
+  "DE": 1,
+  "FR": 4
+ },
+ "shares_without_portal_subdomains": {
+  "KZ": {
+   "sampled": 47,
+   "n": 29,
+   "class1": {
+    "k": 1,
+    "n": 29,
+    "p": 0.034482758620689655,
+    "ci95": [
+     0.006113056614032264,
+     0.17175891064700252
+    ]
+   },
+   "class1_extended": {
+    "k": 2,
+    "n": 29,
+    "p": 0.06896551724137931,
+    "ci95": [
+     0.019120864097994437,
+     0.21964947595851925
+    ]
+   },
+   "any_signal": {
+    "k": 3,
+    "n": 29,
+    "p": 0.10344827586206896,
+    "ci95": [
+     0.03581424038130106,
+     0.26385447247069155
+    ]
+   },
+   "ai_specific": {
+    "k": 1,
+    "n": 29,
+    "p": 0.034482758620689655,
+    "ci95": [
+     0.006113056614032264,
+     0.17175891064700252
+    ]
+   }
+  },
+  "EU": {
+   "sampled": 52,
+   "n": 47,
+   "class1": {
+    "k": 20,
+    "n": 47,
+    "p": 0.425531914893617,
+    "ci95": [
+     0.2951341600182584,
+     0.5671833122878847
+    ]
+   },
+   "class1_extended": {
+    "k": 24,
+    "n": 47,
+    "p": 0.5106382978723404,
+    "ci95": [
+     0.37242217589372884,
+     0.6472467566339649
+    ]
+   },
+   "any_signal": {
+    "k": 21,
+    "n": 47,
+    "p": 0.44680851063829785,
+    "ci95": [
+     0.3141074747491131,
+     0.5875478626124176
+    ]
+   },
+   "ai_specific": {
+    "k": 20,
+    "n": 47,
+    "p": 0.425531914893617,
+    "ci95": [
+     0.2951341600182584,
+     0.5671833122878847
+    ]
+   }
+  }
+ },
+ "snapshot_days_2026": {
+  "n": 81,
+  "distinct_days": 42,
+  "most_frequent_day": "20260501",
+  "on_most_frequent_day": 23,
+  "between_20260428_and_20260518": 33,
+  "top_days": [
+   [
+    "20260501",
+    23
+   ],
+   [
+    "20261010",
+    5
+   ],
+   [
+    "20261002",
+    4
+   ],
+   [
+    "20261012",
+    3
+   ],
+   [
+    "20260505",
+    3
+   ]
+  ]
+ },
+ "deprecated_name_anthropic_ai": {
+  "KZ": {
+   "n": 30,
+   "disallowing_the_name": 0,
+   "class1": 1,
+   "class1_if_counted_as_ClaudeBot": 1,
+   "added_if_counted": [],
+   "ClaudeBot_allowed_by_name": []
+  },
+  "EU": {
+   "n": 51,
+   "disallowing_the_name": 12,
+   "class1": 20,
+   "class1_if_counted_as_ClaudeBot": 21,
+   "added_if_counted": [
+    "https://www.joueclub.fr"
+   ],
+   "ClaudeBot_allowed_by_name": [
+    "https://www.joueclub.fr"
+   ]
+  }
+ },
+ "differences_EU_minus_KZ": {
+  "class1": {
+   "diff": 0.3588235294117647,
+   "ci95": [
+    0.17814501312794515,
+    0.49853568983782715
+   ]
+  },
+  "ai_specific, news and media publishers": {
+   "diff": 0.7261904761904762,
+   "ci95": [
+    0.3839872265722344,
+    0.8590016149243666
+   ]
+  },
+  "ai_specific, other sites": {
+   "diff": 0.1,
+   "ci95": [
+    -0.08765029158352189,
+    0.2562144131526662
+   ]
+  },
+  "changed": {
+   "diff": 0.14801110083256244,
+   "ci95": [
+    -0.039946914503353026,
+    0.28665607805053556
+   ]
+  }
+ },
+ "sample_draw_check": {
+  "KZ": {
+   "sampled": 60,
+   "frame_domains": 262,
+   "in_frame": 60,
+   "origin_rule_followed": 60,
+   "ks_positions": {
+    "n": 60,
+    "D": 0.09223918575063605,
+    "p": 0.6661800592781855
+   }
+  },
+  "DE": {
+   "sampled": 30,
+   "frame_domains": 492,
+   "in_frame": 30,
+   "origin_rule_followed": 30,
+   "ks_positions": {
+    "n": 30,
+    "D": 0.08434959349593496,
+    "p": 0.9782768204656439
+   }
+  },
+  "FR": {
+   "sampled": 30,
+   "frame_domains": 317,
+   "in_frame": 30,
+   "origin_rule_followed": 30,
+   "ks_positions": {
+    "n": 30,
+    "D": 0.10483701366982123,
+    "p": 0.8786278178571332
+   }
+  }
+ },
+ "eu_weighted_table6": {
+  "rows": {
+   "class1": {
+    "weighted": 0.3972995803480438,
+    "pooled": 0.39215686274509803
+   },
+   "ccbot": {
+    "weighted": 0.3972995803480438,
+    "pooled": 0.39215686274509803
+   },
+   "class2": {
+    "weighted": 0.01781098999887628,
+    "pooled": 0.0196078431372549
+   },
+   "class3": {
+    "weighted": 0.05659295310205331,
+    "pooled": 0.058823529411764705
+   },
+   "class4": {
+    "weighted": 0.0,
+    "pooled": 0.0
+   },
+   "any_signal": {
+    "weighted": 0.41511057034692,
+    "pooled": 0.4117647058823529
+   },
+   "held_or_excluded_EU_law": {
+    "weighted": 0.41511057034692,
+    "pooled": 0.4117647058823529
+   },
+   "changed": {
+    "weighted": 0.19328605816147287,
+    "pooled": 0.19148936170212766
+   }
+  },
+  "max_abs_difference_pp": 0.51
+ },
+ "without_snapshots_after_cutoff": {
+  "KZ": {
+   "n": 29,
+   "after_cutoff": [
+    "https://testcenter.kz"
+   ],
+   "class1": 1,
+   "any_signal": 3,
+   "decisions_EU": {
+    "ALLOW COND.": 26,
+    "EXCLUDE": 3
+   },
+   "decisions_KZ_functional": {
+    "ALLOW COND.": 26,
+    "EXCLUDE": 3
+   }
+  },
+  "EU": {
+   "n": 48,
+   "after_cutoff": [
+    "https://www.spiegel.de",
+    "https://www.welt.de",
+    "https://www.mediapart.fr"
+   ],
+   "class1": 17,
+   "any_signal": 18,
+   "decisions_EU": {
+    "ALLOW COND.": 30,
+    "HOLD": 14,
+    "EXCLUDE": 4
+   },
+   "decisions_KZ_functional": {
+    "ALLOW COND.": 30,
+    "HOLD": 14,
+    "EXCLUDE": 4
+   }
+  }
+ }
+}

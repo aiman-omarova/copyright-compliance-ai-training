@@ -1,0 +1,19 @@
+Protocol: re-run of decision_model.py and export_dmn.py
+
+Note: This re-run confirms reproducibility of results originally produced by author-written scripts. See original_execution_record.txt.
+
+=======================================================
+Date: 28 October 2026
+Environment: Python 3.13
+Working directory: Code_S1/pilot/
+
+Commands:
+  python3 decision_model.py
+  python3 export_dmn.py .
+
+Result:
+  Decision counts for the pilot sample matched the stored
+  decision_model_results.json and the figures in Tables 8–10.
+  DMN export completed without mismatch against decide().
+
+Checked by: authors

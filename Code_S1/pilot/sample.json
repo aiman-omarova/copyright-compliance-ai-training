@@ -1,0 +1,608 @@
+{
+ "kz": [
+  {
+   "domain": "1xbet.kz",
+   "origin": "https://1xbet.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "acredit.kz",
+   "origin": "https://acredit.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "astana-drive.kz",
+   "origin": "https://astana-drive.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "atyraubus.kz",
+   "origin": "https://atyraubus.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "baq.kz",
+   "origin": "https://baq.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "beeline.kz",
+   "origin": "https://beeline.kz",
+   "n_origins": 3
+  },
+  {
+   "domain": "beyim.edu.kz",
+   "origin": "https://beyim.edu.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "buketov.edu.kz",
+   "origin": "https://schedule.buketov.edu.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "dknews.kz",
+   "origin": "https://dknews.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "egov.kz",
+   "origin": "https://egov.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "elicense.kz",
+   "origin": "https://elicense.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "enbek.kz",
+   "origin": "https://enbek.kz",
+   "n_origins": 6
+  },
+  {
+   "domain": "enis.kz",
+   "origin": "https://enis.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "enu.kz",
+   "origin": "https://mooc.enu.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "explus.kz",
+   "origin": "https://corp.explus.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "flip.kz",
+   "origin": "https://www.flip.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "idoctor.kz",
+   "origin": "https://idoctor.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "informburo.kz",
+   "origin": "https://informburo.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "iqanat.kz",
+   "origin": "https://edu.iqanat.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "jasedu.kz",
+   "origin": "https://student2.jasedu.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "jdi-avtomektep.kz",
+   "origin": "https://jdi-avtomektep.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "kaztag.kz",
+   "origin": "https://kaztag.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "kgd.gov.kz",
+   "origin": "https://knp.kgd.gov.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "kuam.kz",
+   "origin": "https://univer.kuam.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "liter.kz",
+   "origin": "https://liter.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "lsm.kz",
+   "origin": "https://lsm.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "meshit-medrese.kz",
+   "origin": "https://meshit-medrese.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "mobiled.kz",
+   "origin": "https://portal.mobiled.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "monamie.kz",
+   "origin": "https://www.monamie.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "nomapay.kz",
+   "origin": "https://pay.nomapay.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "omega-xxi.kz",
+   "origin": "http://web.omega-xxi.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "onecredit.kz",
+   "origin": "https://onecredit.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "pddnur.kz",
+   "origin": "https://pddnur.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "pddtest.kz",
+   "origin": "https://pddtest.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "pfzh.kz",
+   "origin": "https://www.pfzh.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "prg.kz",
+   "origin": "https://prg.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "qazsporttv.kz",
+   "origin": "https://qazsporttv.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "qoldau.kz",
+   "origin": "https://cga.qoldau.kz",
+   "n_origins": 3
+  },
+  {
+   "domain": "qosymsha.kz",
+   "origin": "https://qosymsha.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "reading-nation.kz",
+   "origin": "https://reading-nation.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "rubus1.kz",
+   "origin": "https://rubus1.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "sabr-auto.kz",
+   "origin": "https://sabr-auto.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "saqshy-afm.kz",
+   "origin": "https://saqshy-afm.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "sdu.edu.kz",
+   "origin": "https://moodle.sdu.edu.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "shaiba.kz",
+   "origin": "https://shaiba.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "shop.kz",
+   "origin": "https://shop.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "skhalyk.kz",
+   "origin": "https://skhalyk.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "sn.kz",
+   "origin": "https://sn.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "sportilinet.kz",
+   "origin": "https://sportilinet.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "sud.kz",
+   "origin": "https://office.sud.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "taraz-bus.kz",
+   "origin": "https://taraz-bus.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "technodom.kz",
+   "origin": "https://www.technodom.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "telecom.kz",
+   "origin": "https://telecom.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "test-center.kz",
+   "origin": "https://test-center.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "testcenter.kz",
+   "origin": "https://testcenter.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "top-news.kz",
+   "origin": "https://top-news.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "tou.edu.kz",
+   "origin": "https://tou.edu.kz",
+   "n_origins": 2
+  },
+  {
+   "domain": "uralskweek.kz",
+   "origin": "https://www.uralskweek.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "vesti.kz",
+   "origin": "https://vesti.kz",
+   "n_origins": 1
+  },
+  {
+   "domain": "www.gov.kz",
+   "origin": "https://www.gov.kz",
+   "n_origins": 1
+  }
+ ],
+ "de": [
+  {
+   "domain": "1und1.de",
+   "origin": "https://control-center.1und1.de",
+   "n_origins": 2
+  },
+  {
+   "domain": "airbnb.de",
+   "origin": "https://www.airbnb.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "ard-text.de",
+   "origin": "https://www.ard-text.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "audi.de",
+   "origin": "https://www.audi.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "berliner-kurier.de",
+   "origin": "https://www.berliner-kurier.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "boerse.de",
+   "origin": "https://www.boerse.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "bunte.de",
+   "origin": "https://www.bunte.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "fanfiktion.de",
+   "origin": "https://www.fanfiktion.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "finanznachrichten.de",
+   "origin": "https://www.finanznachrichten.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "flugrevue.de",
+   "origin": "https://www.flugrevue.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "heise.de",
+   "origin": "https://www.heise.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "immowelt.de",
+   "origin": "https://www.immowelt.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "ladies-forum.de",
+   "origin": "https://www.ladies-forum.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "lidl.de",
+   "origin": "https://www.lidl.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "model-kartei.de",
+   "origin": "https://www.model-kartei.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "mydirtyhobby.de",
+   "origin": "https://www.mydirtyhobby.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "nn.de",
+   "origin": "https://www.nn.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "op-online.de",
+   "origin": "https://www.op-online.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "otto.de",
+   "origin": "https://www.otto.de",
+   "n_origins": 2
+  },
+  {
+   "domain": "refurbed.de",
+   "origin": "https://www.refurbed.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "ruhrnachrichten.de",
+   "origin": "https://www.ruhrnachrichten.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "spiegel.de",
+   "origin": "https://www.spiegel.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "sport.de",
+   "origin": "https://www.sport.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "thehalara.de",
+   "origin": "https://thehalara.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "tvspielfilm.de",
+   "origin": "https://www.tvspielfilm.de",
+   "n_origins": 2
+  },
+  {
+   "domain": "unisportstore.de",
+   "origin": "https://www.unisportstore.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "vinted.de",
+   "origin": "https://www.vinted.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "welt.de",
+   "origin": "https://www.welt.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "wetteronline.de",
+   "origin": "https://www.wetteronline.de",
+   "n_origins": 1
+  },
+  {
+   "domain": "zooplus.de",
+   "origin": "https://www.zooplus.de",
+   "n_origins": 1
+  }
+ ],
+ "fr": [
+  {
+   "domain": "actu.fr",
+   "origin": "https://actu.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "airfrance.fr",
+   "origin": "https://wwws.airfrance.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "dna.fr",
+   "origin": "https://www.dna.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "edf.fr",
+   "origin": "https://espace-client.edf.fr",
+   "n_origins": 2
+  },
+  {
+   "domain": "equidia.fr",
+   "origin": "https://www.equidia.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "evozen.fr",
+   "origin": "https://www.evozen.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "ffr.fr",
+   "origin": "https://ovale2.ffr.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "free.fr",
+   "origin": "https://www.free.fr",
+   "n_origins": 6
+  },
+  {
+   "domain": "ient.fr",
+   "origin": "https://www.ient.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "intersport.fr",
+   "origin": "https://www.intersport.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "joueclub.fr",
+   "origin": "https://www.joueclub.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "lecoinporno.fr",
+   "origin": "https://lecoinporno.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "lejdd.fr",
+   "origin": "https://www.lejdd.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "letribunaldunet.fr",
+   "origin": "https://www.letribunaldunet.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "matmut.fr",
+   "origin": "https://www.matmut.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "mediapart.fr",
+   "origin": "https://www.mediapart.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "meetic.fr",
+   "origin": "https://mobi.meetic.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "meteoconsult.fr",
+   "origin": "https://marine.meteoconsult.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "mon-ent-occitanie.fr",
+   "origin": "https://cas.mon-ent-occitanie.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "monbureaunumerique.fr",
+   "origin": "https://www.monbureaunumerique.fr",
+   "n_origins": 2
+  },
+  {
+   "domain": "okaidi.fr",
+   "origin": "https://www.okaidi.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "pagesjaunes.fr",
+   "origin": "https://www.pagesjaunes.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "sfr.fr",
+   "origin": "https://www.sfr.fr",
+   "n_origins": 3
+  },
+  {
+   "domain": "tecnomat.fr",
+   "origin": "https://www.tecnomat.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "transfermarkt.fr",
+   "origin": "https://www.transfermarkt.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "u-pariscite.fr",
+   "origin": "https://moodle2026.u-pariscite.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "ugc.fr",
+   "origin": "https://www.ugc.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "vogue.fr",
+   "origin": "https://www.vogue.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "winamax.fr",
+   "origin": "https://www.winamax.fr",
+   "n_origins": 1
+  },
+  {
+   "domain": "yves-rocher.fr",
+   "origin": "https://www.yves-rocher.fr",
+   "n_origins": 1
+  }
+ ]
+}
